@@ -62,3 +62,30 @@ BSXScript_*
 # END DazedTL portable translation settings
 
 # Images
+
+# DazedTL selected image patches
+!/img/
+!/img/titles2/
+!/img/titles2/Command_0.png_
+!/img/titles2/Command_1.png_
+!/img/titles2/Command_2.png_
+!/img/pictures/
+!/img/pictures/title/
+!/img/pictures/title/menu/
+!/img/pictures/title/menu/continue.png_
+!/img/pictures/title/menu/endgame.png_
+!/img/pictures/title/menu/item.png_
+!/img/pictures/title/menu/load.png_
+!/img/pictures/title/menu/memory.png_
+!/img/pictures/title/menu/newgame.png_
+!/img/pictures/title/menu/option.png_
+!/img/pictures/title/menu/save.png_
+!/img/pictures/title/selected/
+!/img/pictures/title/selected/continue-s.png_
+!/img/pictures/title/selected/endgame-s.png_
+!/img/pictures/title/selected/item-s.png_
+!/img/pictures/title/selected/load-s.png_
+!/img/pictures/title/selected/memory-s.png_
+!/img/pictures/title/selected/newgame-s.png_
+!/img/pictures/title/selected/option-s.png_
+!/img/pictures/title/selected/save-s.png_

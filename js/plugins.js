@@ -310,4 +310,26 @@ var $plugins = [{
   "status": true,
   "description": "Translation update warning",
   "parameters": {}
+}, {
+  "name": "SV_DisplayFix",
+  "status": true,
+  "description": "Display fixes for the English translation (wrap, fit, stability).",
+  "parameters": {
+    "msgWrap": "true",
+    "toolBreaks": "off",
+    "msgRightMargin": "6",
+    "widowMax": "8",
+    "keepStyleOnNewPage": "true",
+    "labelFit": "true",
+    "maxCompress": "0.25",
+    "minScale": "0.60",
+    "nameInputLatin": "true",
+    "tildeRender": "ascii",
+    "descExtra": "6",
+    "nameBoxAsWritten": "true",
+    "centerCards": "true",
+    "centerMessages": "[\"Map039:EV1:P1#3\",\"Map011:EV5:P3#15\",\"Map011:EV5:P3#17\",\"CE68#0\"]",
+    "pictureGuard": "true",
+    "debugLog": "false"
+  }
 }];
