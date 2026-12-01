@@ -3757,7 +3757,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]\"I have to go... I have to go to the shrine. Someone's\nwaiting for me there...\""
+                                "\\SE[2]\"The shrine... I have to go to the shrine. Someone's waiting\nfor me...\""
                             ],
                             "_original": "\\SE[2]「神社に…神社に行かなくちゃ、俺を待ってくれてるんだ…」"
                         },
