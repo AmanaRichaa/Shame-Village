@@ -3,390 +3,507 @@
     {
         "id": 1,
         "expanded": true,
-        "name": "中央マップ",
+        "name": "Central Map",
         "order": 2,
         "parentId": 0,
         "scrollX": 954.5454545454546,
-        "scrollY": 537.2727272727273
+        "scrollY": 537.2727272727273,
+        "_original": {
+            "name": "中央マップ"
+        }
     },
     {
         "id": 2,
         "expanded": true,
-        "name": "ボロ小屋拠点",
+        "name": "Shabby Hut Base",
         "order": 3,
         "parentId": 1,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ボロ小屋拠点"
+        }
     },
     {
         "id": 3,
         "expanded": true,
-        "name": "個人商店のカフェ",
+        "name": "Private Shop Cafe",
         "order": 56,
         "parentId": 19,
         "scrollX": 875,
         "scrollY": 492.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "個人商店のカフェ"
+        }
     },
     {
         "id": 4,
         "expanded": true,
-        "name": "美容室",
+        "name": "Beauty Salon",
         "order": 13,
         "parentId": 1,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "美容室"
+        }
     },
     {
         "id": 5,
         "expanded": true,
-        "name": "北エリア通路",
+        "name": "North Area Path",
         "order": 15,
         "parentId": 0,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "北エリア通路"
+        }
     },
     {
         "id": 6,
         "expanded": true,
-        "name": "境内",
+        "name": "Shrine Grounds",
         "order": 16,
         "parentId": 5,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "境内"
+        }
     },
     {
         "id": 7,
         "expanded": true,
-        "name": "神社の内側",
+        "name": "Inside the Shrine",
         "order": 17,
         "parentId": 6,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "神社の内側"
+        }
     },
     {
         "id": 8,
         "expanded": true,
-        "name": "西エリア",
+        "name": "West Area",
         "order": 25,
         "parentId": 0,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "西エリア"
+        }
     },
     {
         "id": 9,
         "expanded": true,
-        "name": "学校(教室）",
+        "name": "School (Classroom)",
         "order": 29,
         "parentId": 8,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "学校(教室）"
+        }
     },
     {
         "id": 10,
         "expanded": true,
-        "name": "村役場",
+        "name": "Village Office",
         "order": 59,
         "parentId": 28,
         "scrollX": 1005.3333333333334,
         "scrollY": 457.77777777777777,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "村役場"
+        }
     },
     {
         "id": 11,
         "expanded": false,
-        "name": "倉庫",
+        "name": "Storehouse",
         "order": 33,
         "parentId": 8,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "倉庫"
+        }
     },
     {
         "id": 12,
         "expanded": true,
-        "name": "東エリア",
+        "name": "East Area",
         "order": 34,
         "parentId": 0,
         "scrollX": 963.2727272727274,
         "scrollY": 646.3636363636364,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "東エリア"
+        }
     },
     {
         "id": 13,
         "expanded": false,
-        "name": "公民館（飲み会）",
+        "name": "Community Center (Drinking Party)",
         "order": 36,
         "parentId": 25,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "公民館（飲み会）"
+        }
     },
     {
         "id": 14,
         "expanded": true,
-        "name": "銭湯",
+        "name": "Bathhouse",
         "order": 47,
         "parentId": 12,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "銭湯"
+        }
     },
     {
         "id": 15,
         "expanded": false,
-        "name": "混浴温泉",
+        "name": "Mixed Hot Spring",
         "order": 52,
         "parentId": 16,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "混浴温泉"
+        }
     },
     {
         "id": 16,
         "expanded": true,
-        "name": "川",
+        "name": "River",
         "order": 50,
         "parentId": 0,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "川"
+        }
     },
     {
         "id": 17,
         "expanded": false,
-        "name": "OP-事故現場",
+        "name": "OP - Accident Site",
         "order": 72,
         "parentId": 40,
         "scrollX": 1177.3333333333333,
         "scrollY": 656.6666666666666,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "OP-事故現場"
+        }
     },
     {
         "id": 18,
         "expanded": false,
-        "name": "川(旧）",
+        "name": "River (Old)",
         "order": 51,
         "parentId": 16,
         "scrollX": 954.5454545454546,
         "scrollY": 643.0909090909091,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "川(旧）"
+        }
     },
     {
         "id": 19,
         "expanded": true,
-        "name": "中央マップ（夜）",
+        "name": "Central Map (Night)",
         "order": 55,
         "parentId": 24,
         "scrollX": 945.7777777777778,
-        "scrollY": 552
+        "scrollY": 552,
+        "_original": {
+            "name": "中央マップ（夜）"
+        }
     },
     {
         "id": 20,
         "expanded": true,
-        "name": "ト",
+        "name": "Tunnel",
         "order": 49,
         "parentId": 0,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ト"
+        }
     },
     {
         "id": 21,
         "expanded": true,
-        "name": "村役場",
+        "name": "Village Office",
         "order": 26,
         "parentId": 8,
         "scrollX": 1166.6666666666667,
         "scrollY": 656.6666666666666,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "村役場"
+        }
     },
     {
         "id": 22,
         "expanded": true,
-        "name": "個人商店のカフェ（夜）",
+        "name": "Private Shop Cafe (Night)",
         "order": 57,
         "parentId": 19,
         "scrollX": 487.1111111111111,
         "scrollY": 352.8888888888889,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "個人商店のカフェ（夜）"
+        }
     },
     {
         "id": 23,
         "expanded": false,
-        "name": "回想",
+        "name": "Recollection",
         "order": 76,
         "parentId": 0,
         "scrollX": 811,
         "scrollY": 456.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "回想"
+        }
     },
     {
         "id": 24,
         "expanded": false,
-        "name": "夜",
+        "name": "Night",
         "order": 54,
         "parentId": 0,
         "scrollX": 875,
         "scrollY": 492.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "夜"
+        }
     },
     {
         "id": 25,
         "expanded": true,
-        "name": "公民館",
+        "name": "Community Center",
         "order": 35,
         "parentId": 12,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "公民館"
+        }
     },
     {
         "id": 26,
         "expanded": true,
-        "name": "個人商店のカフェ（手コキ）",
+        "name": "Private Shop Cafe (Handjob)",
         "order": 12,
         "parentId": 45,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "個人商店のカフェ（手コキ）"
+        }
     },
     {
         "id": 27,
         "expanded": false,
-        "name": "銭湯（手コキ）",
+        "name": "Bathhouse (Handjob)",
         "order": 48,
         "parentId": 14,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "銭湯（手コキ）"
+        }
     },
     {
         "id": 28,
         "expanded": true,
-        "name": "西エリア（夜）",
+        "name": "West Area (Night)",
         "order": 58,
         "parentId": 24,
         "scrollX": 1005.3333333333334,
         "scrollY": 480.8888888888889,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "西エリア（夜）"
+        }
     },
     {
         "id": 29,
         "expanded": false,
-        "name": "東エリア（夜）",
+        "name": "East Area (Night)",
         "order": 63,
         "parentId": 24,
         "scrollX": 875,
         "scrollY": 947.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "東エリア（夜）"
+        }
     },
     {
         "id": 30,
         "expanded": true,
-        "name": "村役場（夜）",
+        "name": "Village Office (Night)",
         "order": 60,
         "parentId": 28,
         "scrollX": 1005.3333333333334,
         "scrollY": 463.1111111111111,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "村役場（夜）"
+        }
     },
     {
         "id": 31,
         "expanded": false,
-        "name": "学校(教室）（夜）",
+        "name": "School (Classroom) (Night)",
         "order": 61,
         "parentId": 28,
         "scrollX": 1005.3333333333334,
         "scrollY": 408,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "学校(教室）（夜）"
+        }
     },
     {
         "id": 32,
         "expanded": false,
-        "name": "倉庫（夜）",
+        "name": "Storehouse (Night)",
         "order": 62,
         "parentId": 28,
         "scrollX": 1005.3333333333334,
         "scrollY": 408,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "倉庫（夜）"
+        }
     },
     {
         "id": 33,
         "expanded": false,
-        "name": "公民館（夜）",
+        "name": "Community Center (Night)",
         "order": 64,
         "parentId": 29,
         "scrollX": 875,
         "scrollY": 492.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "公民館（夜）"
+        }
     },
     {
         "id": 34,
         "expanded": false,
-        "name": "銭湯（夜）",
+        "name": "Bathhouse (Night)",
         "order": 65,
         "parentId": 29,
         "scrollX": 883,
         "scrollY": 707.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "銭湯（夜）"
+        }
     },
     {
         "id": 35,
         "expanded": false,
-        "name": "混浴温泉（夜）",
+        "name": "Mixed Hot Spring (Night)",
         "order": 68,
         "parentId": 36,
         "scrollX": 875,
         "scrollY": 492.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "混浴温泉（夜）"
+        }
     },
     {
         "id": 36,
         "expanded": true,
-        "name": "川（夜）",
+        "name": "River (Night)",
         "order": 67,
         "parentId": 24,
         "scrollX": 875,
         "scrollY": 556.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "川（夜）"
+        }
     },
     {
         "id": 37,
         "expanded": false,
-        "name": "事故現場（夜）",
+        "name": "Accident Site (Night)",
         "order": 69,
         "parentId": 24,
         "scrollX": 1005.3333333333334,
         "scrollY": 408,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "事故現場（夜）"
+        }
     },
     {
         "id": 38,
         "expanded": false,
-        "name": "ト（夜）",
+        "name": "Tunnel (Night)",
         "order": 66,
         "parentId": 24,
         "scrollX": 875,
         "scrollY": 556.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ト（夜）"
+        }
     },
     {
         "id": 39,
         "expanded": true,
-        "name": "OP-崖",
+        "name": "OP - Cliff",
         "order": 71,
         "parentId": 40,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "OP-崖"
+        }
     },
     {
         "id": 40,
@@ -401,357 +518,465 @@
     {
         "id": 41,
         "expanded": false,
-        "name": "OP-ト",
+        "name": "OP - Tunnel",
         "order": 73,
         "parentId": 40,
         "scrollX": 1166.6666666666667,
         "scrollY": 656.6666666666666,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "OP-ト"
+        }
     },
     {
         "id": 42,
         "expanded": false,
-        "name": "事故現場",
+        "name": "Accident Site",
         "order": 53,
         "parentId": 0,
         "scrollX": 954.5454545454546,
         "scrollY": 550.3636363636364,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "事故現場"
+        }
     },
     {
         "id": 43,
         "expanded": false,
-        "name": "OP-中央マップ（夜）",
+        "name": "OP - Central Map (Night)",
         "order": 74,
         "parentId": 40,
         "scrollX": 954.5454545454546,
-        "scrollY": 537.2727272727273
+        "scrollY": 537.2727272727273,
+        "_original": {
+            "name": "OP-中央マップ（夜）"
+        }
     },
     {
         "id": 44,
         "expanded": false,
-        "name": "OP-ボロ小屋拠点（夜）",
+        "name": "OP - Shabby Hut Base (Night)",
         "order": 75,
         "parentId": 40,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "OP-ボロ小屋拠点（夜）"
+        }
     },
     {
         "id": 45,
         "expanded": true,
-        "name": "個人商店のカフェ",
+        "name": "Private Shop Cafe",
         "order": 10,
         "parentId": 1,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "個人商店のカフェ"
+        }
     },
     {
         "id": 46,
         "expanded": true,
-        "name": "個人商店のカフェ（アルバイト）",
+        "name": "Private Shop Cafe (Part-Time Job)",
         "order": 11,
         "parentId": 45,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "個人商店のカフェ（アルバイト）"
+        }
     },
     {
         "id": 47,
         "expanded": true,
-        "name": "美容室（剃毛）",
+        "name": "Beauty Salon (Shaving)",
         "order": 14,
         "parentId": 4,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "美容室（剃毛）"
+        }
     },
     {
         "id": 48,
         "expanded": true,
-        "name": "村役場（電気あんま）",
+        "name": "Village Office (Electric Massage)",
         "order": 27,
         "parentId": 21,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "村役場（電気あんま）"
+        }
     },
     {
         "id": 49,
         "expanded": true,
-        "name": "公民館（まわし）",
+        "name": "Community Center (Loincloth)",
         "order": 37,
         "parentId": 25,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "公民館（まわし）"
+        }
     },
     {
         "id": 50,
         "expanded": true,
-        "name": "公民館（罰ゲーム）",
+        "name": "Community Center (Penalty Game)",
         "order": 38,
         "parentId": 25,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "公民館（罰ゲーム）"
+        }
     },
     {
         "id": 51,
         "expanded": false,
-        "name": "学校(教室）（型取り）",
+        "name": "School (Classroom) (Molding)",
         "order": 30,
         "parentId": 9,
         "scrollX": 534,
         "scrollY": 305.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "学校(教室）（型取り）"
+        }
     },
     null,
     {
         "id": 53,
         "expanded": true,
-        "name": "学校(教室）（あんなED）",
+        "name": "School (Classroom) (Anna Ending)",
         "order": 31,
         "parentId": 9,
         "scrollX": 875,
         "scrollY": 492.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "学校(教室）（あんなED）"
+        }
     },
     {
         "id": 54,
         "expanded": false,
-        "name": "神社の内側（神社侵入）",
+        "name": "Shrine Interior (Shrine Intrusion)",
         "order": 18,
         "parentId": 6,
         "scrollX": 875,
         "scrollY": 492.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "神社の内側（神社侵入）"
+        }
     },
     {
         "id": 55,
         "expanded": true,
-        "name": "公民館（全裸ランニング）",
+        "name": "Community Center (Naked Run)",
         "order": 40,
         "parentId": 25,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "公民館（全裸ランニング）"
+        }
     },
     {
         "id": 56,
         "expanded": true,
-        "name": "北エリア通路（ミニゲーム）",
+        "name": "North Area Path (Minigame)",
         "order": 46,
         "parentId": 71,
         "scrollX": 963.2727272727274,
         "scrollY": 662.7272727272727,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "北エリア通路（ミニゲーム）"
+        }
     },
     {
         "id": 57,
         "expanded": true,
-        "name": "中央マップ（ED分岐）",
+        "name": "Central Map (Ending Branch)",
         "order": 4,
         "parentId": 2,
         "scrollX": 954.5454545454546,
-        "scrollY": 537.2727272727273
+        "scrollY": 537.2727272727273,
+        "_original": {
+            "name": "中央マップ（ED分岐）"
+        }
     },
     {
         "id": 58,
         "expanded": false,
-        "name": "境内（ハジヒメフェラ2）",
+        "name": "Shrine Grounds (Hajihime Blowjob 2)",
         "order": 21,
         "parentId": 69,
         "scrollX": 485.6,
         "scrollY": 446,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "境内（ハジヒメフェラ2）"
+        }
     },
     {
         "id": 59,
         "expanded": true,
-        "name": "神社の内側（ハジヒメフェラ）",
+        "name": "Shrine Interior (Hajihime Blowjob)",
         "order": 20,
         "parentId": 69,
         "scrollX": 875,
         "scrollY": 492.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "神社の内側（ハジヒメフェラ）"
+        }
     },
     {
         "id": 60,
         "expanded": false,
-        "name": "寝室",
+        "name": "Bedroom",
         "order": 1,
         "parentId": 0,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "寝室"
+        }
     },
     {
         "id": 61,
         "expanded": true,
-        "name": "北エリア通路（ハジヒメ散歩）",
+        "name": "North Area Path (Hajihime Walk)",
         "order": 22,
         "parentId": 69,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "北エリア通路（ハジヒメ散歩）"
+        }
     },
     {
         "id": 62,
         "expanded": true,
-        "name": "中央マップ（ハジヒメ散歩）",
+        "name": "Central Map (Hajihime Walk)",
         "order": 23,
         "parentId": 69,
         "scrollX": 819,
-        "scrollY": 492.5
+        "scrollY": 492.5,
+        "_original": {
+            "name": "中央マップ（ハジヒメ散歩）"
+        }
     },
     {
         "id": 63,
         "expanded": true,
-        "name": "ボロ小屋拠点（ED分岐）",
+        "name": "Shabby Hut Base (Ending Branch)",
         "order": 5,
         "parentId": 2,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ボロ小屋拠点（ED分岐）"
+        }
     },
     {
         "id": 64,
         "expanded": true,
-        "name": "村役場（なぎED）",
+        "name": "Village Office (Nagi Ending)",
         "order": 28,
         "parentId": 21,
         "scrollX": 875,
         "scrollY": 492.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "村役場（なぎED）"
+        }
     },
     {
         "id": 65,
         "expanded": true,
-        "name": "ボロ小屋拠点（ことねED）",
+        "name": "Shabby Hut Base (Kotone Ending)",
         "order": 6,
         "parentId": 2,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ボロ小屋拠点（ことねED）"
+        }
     },
     {
         "id": 66,
         "expanded": true,
-        "name": "中央マップ（ED後共通）",
+        "name": "Central Map (Post-Ending Common)",
         "order": 7,
         "parentId": 2,
         "scrollX": 954.5454545454546,
-        "scrollY": 537.2727272727273
+        "scrollY": 537.2727272727273,
+        "_original": {
+            "name": "中央マップ（ED後共通）"
+        }
     },
     {
         "id": 67,
         "expanded": true,
-        "name": "西エリア（ED後共通）",
+        "name": "West Area (Post-Ending Common)",
         "order": 32,
         "parentId": 9,
         "scrollX": 875,
         "scrollY": 492.5,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "西エリア（ED後共通）"
+        }
     },
     {
         "id": 68,
         "expanded": true,
-        "name": "北エリア通路（ED後共通）",
+        "name": "North Area Path (Post-Ending Common)",
         "order": 8,
         "parentId": 66,
         "scrollX": 963.2727272727274,
         "scrollY": 662.7272727272727,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "北エリア通路（ED後共通）"
+        }
     },
     {
         "id": 69,
         "expanded": true,
-        "name": "境内（ハジヒメフェラ）",
+        "name": "Shrine Grounds (Hajihime Blowjob)",
         "order": 19,
         "parentId": 5,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "境内（ハジヒメフェラ）"
+        }
     },
     {
         "id": 70,
         "expanded": true,
-        "name": "公民館（鍵入手）",
+        "name": "Community Center (Key Obtained)",
         "order": 39,
         "parentId": 25,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "公民館（鍵入手）"
+        }
     },
     {
         "id": 71,
         "expanded": true,
-        "name": "ミニゲーム",
+        "name": "Minigame",
         "order": 41,
         "parentId": 55,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "ミニゲーム"
+        }
     },
     {
         "id": 72,
         "expanded": true,
-        "name": "東エリア（ミニゲーム）",
+        "name": "East Area (Minigame)",
         "order": 42,
         "parentId": 71,
         "scrollX": 963.2727272727274,
         "scrollY": 580.9090909090909,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "東エリア（ミニゲーム）"
+        }
     },
     {
         "id": 73,
         "expanded": true,
-        "name": "中央マップ（ミニゲーム）",
+        "name": "Central Map (Minigame)",
         "order": 43,
         "parentId": 71,
         "scrollX": 954.5454545454546,
-        "scrollY": 537.2727272727273
+        "scrollY": 537.2727272727273,
+        "_original": {
+            "name": "中央マップ（ミニゲーム）"
+        }
     },
     {
         "id": 74,
         "expanded": true,
-        "name": "西エリア（ミニゲーム）",
+        "name": "West Area (Minigame)",
         "order": 44,
         "parentId": 71,
         "scrollX": 945.8181818181819,
         "scrollY": 528.5454545454546,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "西エリア（ミニゲーム）"
+        }
     },
     {
         "id": 75,
         "expanded": false,
-        "name": "北エリア（ミニゲーム）",
+        "name": "North Area (Minigame)",
         "order": 45,
         "parentId": 71,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "北エリア（ミニゲーム）"
+        }
     },
     {
         "id": 76,
         "expanded": false,
-        "name": "境内(相撲）",
+        "name": "Shrine Grounds (Sumo)",
         "order": 24,
         "parentId": 5,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "境内(相撲）"
+        }
     },
     {
         "id": 77,
         "expanded": false,
-        "name": "境内（ED後共通）",
+        "name": "Shrine Grounds (Post-Ending Common)",
         "order": 9,
         "parentId": 66,
         "scrollX": 954.5454545454546,
         "scrollY": 537.2727272727273,
-        "quick": false
+        "quick": false,
+        "_original": {
+            "name": "境内（ED後共通）"
+        }
     }
 ]

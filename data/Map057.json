@@ -4002,8 +4002,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「鍵が閉まっているようだ…」"
-                            ]
+                                "\\SE[2]\"Looks like it's locked...\""
+                            ],
+                            "_original": "\\SE[2]「鍵が閉まっているようだ…」"
                         },
                         {
                             "code": 0,
@@ -4080,8 +4081,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -4215,21 +4217,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ことねと添い遂げる準備は良いですか？"
-                            ]
+                                "Are you ready to spend the rest of your life with Kotone?"
+                            ],
+                            "_original": "ことねと添い遂げる準備は良いですか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "添い遂げる準備はできている",
-                                    "添い遂げる準備はできていない"
+                                    "I'm ready to spend my life with her",
+                                    "I'm not ready to spend my life with her"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "添い遂げる準備はできている",
+                                "添い遂げる準備はできていない"
                             ]
                         },
                         {
@@ -4357,8 +4364,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「鍵が閉まっているようだ…」"
-                            ]
+                                "\\SE[2]\"Looks like it's locked...\""
+                            ],
+                            "_original": "\\SE[2]「鍵が閉まっているようだ…」"
                         },
                         {
                             "code": 0,
@@ -4435,8 +4443,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5369,8 +5378,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5604,8 +5614,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5839,8 +5850,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -6074,8 +6086,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -6183,8 +6196,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -6292,8 +6306,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -6401,8 +6416,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -6510,8 +6526,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -6619,8 +6636,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -6728,8 +6746,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -6837,8 +6856,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -7009,8 +7029,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -7181,8 +7202,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -7612,8 +7634,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「神社に向かおう。そこに答えがあるはずだ！」"
-                            ]
+                                "\\SE[2]\"Let's head to the shrine. The answers should be there!\""
+                            ],
+                            "_original": "\\SE[2]「神社に向かおう。そこに答えがあるはずだ！」"
                         },
                         {
                             "code": 357,
@@ -7788,8 +7811,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「よし、ここから崖の方に向かえば道に出られるはず…！」"
-                            ]
+                                "\\SE[2]\"Okay, if I head toward the cliff from here, I should come\nout on the road...!\""
+                            ],
+                            "_original": "\\SE[2]「よし、ここから崖の方に向かえば道に出られるはず…！」"
                         },
                         {
                             "code": 357,
@@ -8362,15 +8386,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「…あれ、お兄さん？」"
-                            ]
+                                "\\SE[7]\"...Huh, Mister?\""
+                            ],
+                            "_original": "\\SE[7]「…あれ、お兄さん？」"
                         },
                         {
                             "code": 101,
@@ -8380,15 +8406,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「神社じゃなくて…こっちに来たんだね」"
-                            ]
+                                "\\SE[1]\"So you came this way...instead of to the shrine.\""
+                            ],
+                            "_original": "\\SE[1]「神社じゃなくて…こっちに来たんだね」"
                         },
                         {
                             "code": 205,
@@ -8467,8 +8495,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ことねちゃん…」"
-                            ]
+                                "\\SE[2]\"Kotone-chan...\""
+                            ],
+                            "_original": "\\SE[2]「ことねちゃん…」"
                         },
                         {
                             "code": 101,
@@ -8478,15 +8507,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…いいよ」"
-                            ]
+                                "\\SE[1]\"...It's okay.\""
+                            ],
+                            "_original": "\\SE[1]「…いいよ」"
                         },
                         {
                             "code": 101,
@@ -8496,15 +8527,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「またいつでも待ってるから」"
-                            ]
+                                "\\SE[2]\"I'll always be waiting for you.\""
+                            ],
+                            "_original": "\\SE[2]「またいつでも待ってるから」"
                         },
                         {
                             "code": 101,
@@ -8521,8 +8554,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…ごめん！」"
-                            ]
+                                "\\SE[2]\"...I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「…ごめん！」"
                         },
                         {
                             "code": 357,
@@ -8827,15 +8861,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「きっとこうじゃない未来もあったのかもね…」"
-                            ]
+                                "\\SE[1]\"Maybe there really was a future where things turned out\ndifferently...\""
+                            ],
+                            "_original": "\\SE[1]「きっとこうじゃない未来もあったのかもね…」"
                         },
                         {
                             "code": 101,
@@ -8845,15 +8881,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「でも、またいつでも待ってるから、このマゾ羞恥村で」"
-                            ]
+                                "\\SE[1]\"But I'll always be waiting for you, here in Masochist Shame\nVillage.\""
+                            ],
+                            "_original": "\\SE[1]「でも、またいつでも待ってるから、このマゾ羞恥村で」"
                         },
                         {
                             "code": 108,
@@ -8895,14 +8933,22 @@
                                 "強制待機文章",
                                 {
                                     "waitSeconds": "3",
-                                    "line1": "　　　　　　　　　　　　　　　　　　　　　　　　\\FS[25]ある1つの結末",
+                                    "line1": "\\FS[25]One Possible Ending",
                                     "line2": "\\FS[25]",
-                                    "line3": "　　　　　　　　　　　　　　　　　　\\FS[35]マゾ羞恥村からの逃走　いおりとのマゾバレ純愛性活の始まり",
+                                    "line3": "\\FS[35]Escape from Masochist Shame Village　The Beginning of a Pure-Love Sex Life with Iori, My Masochism Exposed",
                                     "line4": "",
                                     "background": "2",
                                     "positionType": "1"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "line1": "　　　　　　　　　　　　　　　　　　　　　　　　\\FS[25]ある1つの結末",
+                                        "line3": "　　　　　　　　　　　　　　　　　　\\FS[35]マゾ羞恥村からの逃走　いおりとのマゾバレ純愛性活の始まり"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -9505,22 +9551,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "現在地：村中央部　　北：神社"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左上：小屋　    　　右上：カフェ・雑貨屋"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左下：美容院　　　　右下：公衆トイレ"
-                            ]
+                                "Current Location: Village Center North: Shrine Upper Left:\nHut Upper Right: Cafe / General Store Lower Left: Beauty\nSalon Lower Right: Public Restroom"
+                            ],
+                            "_original": "現在地：村中央部　　北：神社\n左上：小屋　    　　右上：カフェ・雑貨屋\n左下：美容院　　　　右下：公衆トイレ"
                         },
                         {
                             "code": 0,
@@ -9601,8 +9634,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（……空き瓶、いっぱいあるな）"
-                            ]
+                                "\\SE[1](...There are a lot of empty bottles here.)"
+                            ],
+                            "_original": "\\SE[1]（……空き瓶、いっぱいあるな）"
                         },
                         {
                             "code": 101,
@@ -9619,8 +9653,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（これは「精力増強剤」、こっちは「興奮剤」、そっちは「バイアグランド」……？）"
-                            ]
+                                "\\SE[1](This one's \"Stamina Booster,\" that one's \"Arousal Agent,\"\nand that one's \"Viagrand\"...?)"
+                            ],
+                            "_original": "\\SE[1]（これは「精力増強剤」、こっちは「興奮剤」、そっちは「バイアグランド」……？）"
                         },
                         {
                             "code": 101,
@@ -9637,8 +9672,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（なんでこんなものがここに……？）"
-                            ]
+                                "\\SE[1](Why would stuff like this be here...?)"
+                            ],
+                            "_original": "\\SE[1]（なんでこんなものがここに……？）"
                         },
                         {
                             "code": 0,

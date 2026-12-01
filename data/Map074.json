@@ -3687,8 +3687,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -3874,8 +3875,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -4061,8 +4063,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -4248,8 +4251,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -4435,8 +4439,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -4622,8 +4627,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -4885,15 +4891,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「……燗酒のお届けですね。確認いたしました」"
-                            ]
+                                "\\SE[1]\"......A delivery of warm sake. Confirmed.\""
+                            ],
+                            "_original": "\\SE[1]「……燗酒のお届けですね。確認いたしました」"
                         },
                         {
                             "code": 101,
@@ -4910,8 +4918,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「はい……受け取ってもらえますか」"
-                            ]
+                                "\\SE[6]\"Yes...... Could you take it, please?\""
+                            ],
+                            "_original": "\\SE[6]「はい……受け取ってもらえますか」"
                         },
                         {
                             "code": 101,
@@ -4921,15 +4930,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「お受け取りします」"
-                            ]
+                                "\\SE[7]\"I'll accept it.\""
+                            ],
+                            "_original": "\\SE[7]「お受け取りします」"
                         },
                         {
                             "code": 101,
@@ -4939,15 +4950,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…何が、とは言いませんが縮こまってますよ」"
-                            ]
+                                "\\SE[1]\"...I won't say what, but something's shriveled up.\""
+                            ],
+                            "_original": "\\SE[1]「…何が、とは言いませんが縮こまってますよ」"
                         },
                         {
                             "code": 101,
@@ -4964,8 +4977,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「…！これで失礼します！」"
-                            ]
+                                "\\SE[6]\"...! I'll be going now!\""
+                            ],
+                            "_original": "\\SE[6]「…！これで失礼します！」"
                         },
                         {
                             "code": 121,
@@ -5172,15 +5186,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「受け取り済みです。……止まるたびに、よく揺れますね」"
-                            ]
+                                "\\SE[4]\"Received. ...It certainly sways a great deal every time you\nstop.\""
+                            ],
+                            "_original": "\\SE[4]「受け取り済みです。……止まるたびに、よく揺れますね」"
                         },
                         {
                             "code": 101,
@@ -5197,8 +5213,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「そういうこと言わないでください……！」"
-                            ]
+                                "\\SE[6]\"Please don't say things like that...!\""
+                            ],
+                            "_original": "\\SE[6]「そういうこと言わないでください……！」"
                         },
                         {
                             "code": 0,
@@ -5358,15 +5375,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「え～笑また全裸じゃん。なんなの今度は笑」"
-                            ]
+                                "\\SE[8]\"Ehh～ haha, you're butt naked again. What is it this time?\nHaha\""
+                            ],
+                            "_original": "\\SE[8]「え～笑また全裸じゃん。なんなの今度は笑」"
                         },
                         {
                             "code": 101,
@@ -5383,8 +5402,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「村の催しなんで……受け取ってもらえますか」"
-                            ]
+                                "\\SE[6]\"It's a village event, so... would you take this?\""
+                            ],
+                            "_original": "\\SE[6]「村の催しなんで……受け取ってもらえますか」"
                         },
                         {
                             "code": 101,
@@ -5394,15 +5414,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「はいはい笑ちゃんと全員まわってるの、えらいじゃん笑」"
-                            ]
+                                "\\SE[11]\"Yeah, yeah, haha. Going around to every single person? Good\nboy, haha.\""
+                            ],
+                            "_original": "\\SE[11]「はいはい笑ちゃんと全員まわってるの、えらいじゃん笑」"
                         },
                         {
                             "code": 101,
@@ -5412,15 +5434,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「走り回った後に体冷えたら……あ～しが温めてあげよっか笑」"
-                            ]
+                                "\\SE[8]\"If you get cold after all that running around... want me to\nwarm you up? Haha\""
+                            ],
+                            "_original": "\\SE[8]「走り回った後に体冷えたら……あ～しが温めてあげよっか笑」"
                         },
                         {
                             "code": 101,
@@ -5437,8 +5461,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]（それは後で言ってください……！）"
-                            ]
+                                "\\SE[6](Save that for later...!)"
+                            ],
+                            "_original": "\\SE[6]（それは後で言ってください……！）"
                         },
                         {
                             "code": 121,
@@ -5645,15 +5670,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「もらったし。……走るたびぶんぶんしてて笑える」"
-                            ]
+                                "\\SE[1]\"It's mine now. ......It's flopping all over every time you\nrun, too funny.\""
+                            ],
+                            "_original": "\\SE[1]「もらったし。……走るたびぶんぶんしてて笑える」"
                         },
                         {
                             "code": 101,
@@ -5670,8 +5697,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「…もう行きます」"
-                            ]
+                                "\\SE[6]\"...I'm leaving now.\""
+                            ],
+                            "_original": "\\SE[6]「…もう行きます」"
                         },
                         {
                             "code": 0,
@@ -5755,8 +5783,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（あとは北にある神社だ……走れ）"
-                            ]
+                                "\\SE[5](All that's left is the shrine up north... Run!)"
+                            ],
+                            "_original": "\\SE[5]（あとは北にある神社だ……走れ）"
                         },
                         {
                             "code": 214,
@@ -6238,22 +6267,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "現在地：村西部"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左上：学校　　右上：役場"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "　　　　　　　右下：倉庫"
-                            ]
+                                "Current Location: West Village Top Left: School Top Right:\nVillage Office Bottom Right: Storehouse"
+                            ],
+                            "_original": "現在地：村西部\n左上：学校　　右上：役場\n　　　　　　　右下：倉庫"
                         },
                         {
                             "code": 0,

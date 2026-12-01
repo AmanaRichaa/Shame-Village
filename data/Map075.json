@@ -2480,8 +2480,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「ここに用事はない…」"
-                            ]
+                                "\\SE[22]\"I've got no business here...\""
+                            ],
+                            "_original": "\\SE[22]「ここに用事はない…」"
                         },
                         {
                             "code": 0,
@@ -2558,8 +2559,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「ここに用事はない…」"
-                            ]
+                                "\\SE[22]\"I've got no business here...\""
+                            ],
+                            "_original": "\\SE[22]「ここに用事はない…」"
                         },
                         {
                             "code": 0,
@@ -2969,8 +2971,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「ここに用事はない…」"
-                            ]
+                                "\\SE[22]\"I've got no business here...\""
+                            ],
+                            "_original": "\\SE[22]「ここに用事はない…」"
                         },
                         {
                             "code": 0,
@@ -4135,15 +4138,17 @@
                                 0,
                                 0,
                                 2,
-                                "さやこ"
-                            ]
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「ゴールー！全員に届けたね、お疲れ様！」"
-                            ]
+                                "\\SE[4]\"Goooal! You delivered to everyone, great job!\""
+                            ],
+                            "_original": "\\SE[4]「ゴールー！全員に届けたね、お疲れ様！」"
                         },
                         {
                             "code": 101,
@@ -4160,8 +4165,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（……間に合った）"
-                            ]
+                                "\\SE[5](...Made it in time.)"
+                            ],
+                            "_original": "\\SE[5]（……間に合った）"
                         },
                         {
                             "code": 101,
@@ -4178,8 +4184,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「はぁ……やっと終わった……」"
-                            ]
+                                "\\SE[6]\"Haa... It's finally over...\""
+                            ],
+                            "_original": "\\SE[6]「はぁ……やっと終わった……」"
                         },
                         {
                             "code": 101,
@@ -4189,15 +4196,17 @@
                                 0,
                                 0,
                                 2,
-                                "さやこ"
-                            ]
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ちゃんと全員まわれたんだねー！すごいじゃん！」"
-                            ]
+                                "\\SE[2]\"You actually made it around to everyone! That's amazing!\""
+                            ],
+                            "_original": "\\SE[2]「ちゃんと全員まわれたんだねー！すごいじゃん！」"
                         },
                         {
                             "code": 101,
@@ -4207,33 +4216,17 @@
                                 0,
                                 0,
                                 2,
-                                "さやこ"
-                            ]
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「これで今夜の全裸参りは完了だよー！本当にお疲れ！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]（全裸で村中を走り回らされて……凄い伝統だな）"
-                            ]
+                                "\\SE[4]\"That wraps up tonight's Naked Pilgrimage! Seriously, great\nwork!\""
+                            ],
+                            "_original": "\\SE[4]「これで今夜の全裸参りは完了だよー！本当にお疲れ！」"
                         },
                         {
                             "code": 101,
@@ -4250,44 +4243,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「ふぅ…やりきったな…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "さやこ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「それじゃ、最後は村の真ん中に来てね！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "さやこ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「遅くなったらまた走らされちゃうかもよ！」"
-                            ]
+                                "\\SE[5](Making me run all over the village stark naked... What a\ntradition.)"
+                            ],
+                            "_original": "\\SE[5]（全裸で村中を走り回らされて……凄い伝統だな）"
                         },
                         {
                             "code": 101,
@@ -4304,8 +4262,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「ええ…まだ走るの…」"
-                            ]
+                                "\\SE[6]\"Fwhew... I pulled it off...\""
+                            ],
+                            "_original": "\\SE[6]「ふぅ…やりきったな…」"
                         },
                         {
                             "code": 101,
@@ -4315,15 +4274,76 @@
                                 0,
                                 0,
                                 2,
-                                "さやこ"
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Okay, last stop: come to the middle of the village!\""
+                            ],
+                            "_original": "\\SE[2]「それじゃ、最後は村の真ん中に来てね！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"If you're late, they might make you run again!\""
+                            ],
+                            "_original": "\\SE[4]「遅くなったらまた走らされちゃうかもよ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「じゃ、村の真ん中で待ってるからね～」"
-                            ]
+                                "\\SE[6]\"Ehh... More running...?\""
+                            ],
+                            "_original": "\\SE[6]「ええ…まだ走るの…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"See ya, I'll be waiting in the middle of the village～\""
+                            ],
+                            "_original": "\\SE[2]「じゃ、村の真ん中で待ってるからね～」"
                         },
                         {
                             "code": 357,
@@ -4551,8 +4571,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「うへえ…結構しんどい…でも急がないと怒られちゃうらしいし…」"
-                            ]
+                                "\\SE[6]\"Ugh... This is pretty rough... But apparently I'll get\nyelled at if I don't hurry...\""
+                            ],
+                            "_original": "\\SE[6]「うへえ…結構しんどい…でも急がないと怒られちゃうらしいし…」"
                         },
                         {
                             "code": 357,
@@ -4602,10 +4623,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "村の中央に戻る",
+                                    "destination": "Return to the village center",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "村の中央に戻る"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,

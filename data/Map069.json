@@ -3512,8 +3512,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](…やはり神社に何かあるんだ、村人のみんなが集まっている…）"
-                            ]
+                                "\\SE[1](...I knew it, there's something at the shrine. All the\nvillagers are gathering here...)"
+                            ],
+                            "_original": "\\SE[1](…やはり神社に何かあるんだ、村人のみんなが集まっている…）"
                         },
                         {
                             "code": 101,
@@ -3530,8 +3531,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](今までよくしてくれた村の皆…こうしてみるとなんだか別人みたいだ)"
-                            ]
+                                "\\SE[1](Everyone in the village who's been so good to me... Seeing\nthem like this, they almost feel like different people.)"
+                            ],
+                            "_original": "\\SE[1](今までよくしてくれた村の皆…こうしてみるとなんだか別人みたいだ)"
                         },
                         {
                             "code": 101,
@@ -3548,8 +3550,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](早く神社の中にたどり着かないと！)"
-                            ]
+                                "\\SE[1](I have to hurry and get inside the shrine!)"
+                            ],
+                            "_original": "\\SE[1](早く神社の中にたどり着かないと！)"
                         },
                         {
                             "code": 357,
@@ -3831,15 +3834,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「ん…\\N[1]？ここで何してる！」"
-                            ]
+                                "\\SE[5]\"Hm... \\N[1]? What are you doing here?!\""
+                            ],
+                            "_original": "\\SE[5]「ん…\\N[1]？ここで何してる！」"
                         },
                         {
                             "code": 101,
@@ -3856,8 +3861,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ヤバい！見つかった！」"
-                            ]
+                                "\\SE[2]\"Crap! She spotted me!\""
+                            ],
+                            "_original": "\\SE[2]「ヤバい！見つかった！」"
                         },
                         {
                             "code": 101,
@@ -3867,15 +3873,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「皆！こっちだ！\\N[1]が神社に入るぞ！止めろ！」"
-                            ]
+                                "\\SE[8]\"Everyone! Over here! \\N[1] is going into the shrine! Stop him!\""
+                            ],
+                            "_original": "\\SE[8]「皆！こっちだ！\\N[1]が神社に入るぞ！止めろ！」"
                         },
                         {
                             "code": 357,
@@ -4065,8 +4073,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「急げ…！早く…村の真相を暴いてやる！」"
-                            ]
+                                "\\SE[2]\"Hurry...! Faster... I'm gonna expose the truth about this\nvillage!\""
+                            ],
+                            "_original": "\\SE[2]「急げ…！早く…村の真相を暴いてやる！」"
                         },
                         {
                             "code": 108,
@@ -4102,8 +4111,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ここだ！」"
-                            ]
+                                "\\SE[2]\"This is it!\""
+                            ],
+                            "_original": "\\SE[2]「ここだ！」"
                         },
                         {
                             "code": 357,

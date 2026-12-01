@@ -41,10 +41,13 @@
         "traits": [],
         "initialLevel": 1,
         "maxLevel": 99,
-        "name": "いおり",
+        "name": "Iori",
         "nickname": "",
         "note": "",
-        "profile": ""
+        "profile": "",
+        "_original": {
+            "name": "いおり"
+        }
     },
     {
         "id": 3,

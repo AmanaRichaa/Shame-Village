@@ -2480,8 +2480,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -2589,8 +2590,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -2698,8 +2700,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -3409,8 +3412,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「なぎさん…」"
-                            ]
+                                "\\SE[2]\"Nagi-san...\""
+                            ],
+                            "_original": "\\SE[2]「なぎさん…」"
                         },
                         {
                             "code": 205,
@@ -3548,15 +3552,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「来たか」"
-                            ]
+                                "\\SE[1]\"So you came.\""
+                            ],
+                            "_original": "\\SE[1]「来たか」"
                         },
                         {
                             "code": 101,
@@ -3566,15 +3572,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「まさか1番年上の私を選ぶとは思っていなかったぞ」"
-                            ]
+                                "\\SE[11]\"Never thought you'd pick me, the oldest of the bunch.\""
+                            ],
+                            "_original": "\\SE[11]「まさか1番年上の私を選ぶとは思っていなかったぞ」"
                         },
                         {
                             "code": 101,
@@ -3584,15 +3592,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「年上の魅力にやられたか？」"
-                            ]
+                                "\\SE[7]\"Fell for the charms of an older woman, did you?\""
+                            ],
+                            "_original": "\\SE[7]「年上の魅力にやられたか？」"
                         },
                         {
                             "code": 101,
@@ -3602,51 +3612,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「それとも…お前は本当に生粋のマゾなのか？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「…年齢なんて関係ありません、それに…確かに俺はマゾかもしれません」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「しれないではなく確定だぞ」"
-                            ]
+                                "\\SE[8]\"Or... are you really just a born masochist?\""
+                            ],
+                            "_original": "\\SE[8]「それとも…お前は本当に生粋のマゾなのか？」"
                         },
                         {
                             "code": 101,
@@ -3663,8 +3639,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「それでも俺は…なぎさんのことが好きです…」"
-                            ]
+                                "\\SE[2]\"...Age doesn't matter. And... yeah, maybe I am a\nmasochist.\""
+                            ],
+                            "_original": "\\SE[2]「…年齢なんて関係ありません、それに…確かに俺はマゾかもしれません」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Not 'maybe.' It's confirmed.\""
+                            ],
+                            "_original": "\\SE[1]「しれないではなく確定だぞ」"
                         },
                         {
                             "code": 101,
@@ -3681,44 +3678,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「だからこそあなたを選んだんです！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「…はは、告白をされたのはいつぶりかな」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「…でも、こういうのも悪くないな」"
-                            ]
+                                "\\SE[2]\"Even so... I love you, Nagi-san...\""
+                            ],
+                            "_original": "\\SE[2]「それでも俺は…なぎさんのことが好きです…」"
                         },
                         {
                             "code": 101,
@@ -3735,8 +3697,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「なぎさん…！俺の気持ちを受け止めてくれるんですね」"
-                            ]
+                                "\\SE[2]\"That's exactly why I chose you!\""
+                            ],
+                            "_original": "\\SE[2]「だからこそあなたを選んだんです！」"
                         },
                         {
                             "code": 101,
@@ -3746,15 +3709,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ふっ、お前みたいなマゾ、放っておけるはずがないだろう」"
-                            ]
+                                "\\SE[6]\"...Haha. How long has it been since someone confessed to\nme?\""
+                            ],
+                            "_original": "\\SE[6]「…はは、告白をされたのはいつぶりかな」"
                         },
                         {
                             "code": 101,
@@ -3764,51 +3729,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「お前のMさ加減に最初はうんざりしたものだがな」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[14]「しばらく村の皆と接している姿を見ていたら段々と心根の優しさが見えてきた」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「知ってるか？マゾは痛みや恥を知っているからこそマゾになれるんだ」"
-                            ]
+                                "\\SE[7]\"...Still, this sort of thing isn't so bad.\""
+                            ],
+                            "_original": "\\SE[7]「…でも、こういうのも悪くないな」"
                         },
                         {
                             "code": 101,
@@ -3825,8 +3756,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「な、なぎさん…！」"
-                            ]
+                                "\\SE[2]\"Nagi-san...! So you'll accept my feelings?\""
+                            ],
+                            "_original": "\\SE[2]「なぎさん…！俺の気持ちを受け止めてくれるんですね」"
                         },
                         {
                             "code": 101,
@@ -3836,15 +3768,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[14]「…ふん、私もヤキが回ったな、まさかほだされてしまうなんて」"
-                            ]
+                                "\\SE[1]\"Heh. There's no way I could leave a masochist like you\nalone.\""
+                            ],
+                            "_original": "\\SE[1]「ふっ、お前みたいなマゾ、放っておけるはずがないだろう」"
                         },
                         {
                             "code": 101,
@@ -3854,15 +3788,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「さ、時間ももったいないから始めようか」"
-                            ]
+                                "\\SE[1]\"Mind you, at first I was fed up with how much of a maso you\nwere.\""
+                            ],
+                            "_original": "\\SE[1]「お前のMさ加減に最初はうんざりしたものだがな」"
                         },
                         {
                             "code": 101,
@@ -3872,15 +3808,37 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「お前がずっと目で追っていた…私の大きな尻でしごいてやる」"
-                            ]
+                                "\\SE[14]\"But after watching you deal with everyone in the village\nfor a while, I started to see how kind you are at heart.\""
+                            ],
+                            "_original": "\\SE[14]「しばらく村の皆と接している姿を見ていたら段々と心根の優しさが見えてきた」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"You know what? A masochist can only become one because he\nknows pain and shame.\""
+                            ],
+                            "_original": "\\SE[1]「知ってるか？マゾは痛みや恥を知っているからこそマゾになれるんだ」"
                         },
                         {
                             "code": 101,
@@ -3897,8 +3855,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「え、尻って…」"
-                            ]
+                                "\\SE[2]\"N-Nagi-san...!\""
+                            ],
+                            "_original": "\\SE[2]「な、なぎさん…！」"
                         },
                         {
                             "code": 101,
@@ -3908,15 +3867,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「お前にはまだ私のまんこは早いってことだ」"
-                            ]
+                                "\\SE[14]\"...Hmph. I must be losing my edge, letting myself get won\nover like this.\""
+                            ],
+                            "_original": "\\SE[14]「…ふん、私もヤキが回ったな、まさかほだされてしまうなんて」"
                         },
                         {
                             "code": 101,
@@ -3926,15 +3887,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…村で働いて1人前になればその時は認めてやる」"
-                            ]
+                                "\\SE[1]\"Well, no sense wasting time. Let's get started.\""
+                            ],
+                            "_original": "\\SE[1]「さ、時間ももったいないから始めようか」"
                         },
                         {
                             "code": 101,
@@ -3944,15 +3907,96 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"I'll jerk you off with this big ass of mine... the one your\neyes have been following this whole time.\""
+                            ],
+                            "_original": "\\SE[11]「お前がずっと目で追っていた…私の大きな尻でしごいてやる」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「その時まで私が見ていてやる、だからしっかり頑張るんだぞ」"
-                            ]
+                                "\\SE[2]\"Huh, my ass...?\""
+                            ],
+                            "_original": "\\SE[2]「え、尻って…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3]\"Meaning you're not ready for my pussy yet.\""
+                            ],
+                            "_original": "\\SE[3]「お前にはまだ私のまんこは早いってことだ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"...Once you've worked in the village and become a real man,\nI'll give you the okay.\""
+                            ],
+                            "_original": "\\SE[1]「…村で働いて1人前になればその時は認めてやる」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"I'll be watching over you until then, so give it your all,\ngot it?\""
+                            ],
+                            "_original": "\\SE[11]「その時まで私が見ていてやる、だからしっかり頑張るんだぞ」"
                         },
                         {
                             "code": 357,
@@ -4109,15 +4153,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「私にこんな格好させるとはいい度胸だな」"
-                            ]
+                                "\"You've got some nerve, making me dress like this.\""
+                            ],
+                            "_original": "「私にこんな格好させるとはいい度胸だな」"
                         },
                         {
                             "code": 357,
@@ -4153,8 +4199,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ご、ごめんなさい、でもすごく似合ってます！可愛い…」"
-                            ]
+                                "\"S-Sorry, but it looks amazing on you! So cute...\""
+                            ],
+                            "_original": "「ご、ごめんなさい、でもすごく似合ってます！可愛い…」"
                         },
                         {
                             "code": 101,
@@ -4164,15 +4211,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「可愛い…最後に言われたのはいつかな」"
-                            ]
+                                "\"Cute... When was the last time someone called me that?\""
+                            ],
+                            "_original": "「可愛い…最後に言われたのはいつかな」"
                         },
                         {
                             "code": 101,
@@ -4182,15 +4231,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「さすがに私の中の雌の部分がうずいてくるぞ」"
-                            ]
+                                "\"Even I can feel the woman in me starting to ache.\""
+                            ],
+                            "_original": "「さすがに私の中の雌の部分がうずいてくるぞ」"
                         },
                         {
                             "code": 101,
@@ -4200,15 +4251,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほら、お待ちかねのデカい尻だぞ？もう目が釘付けじゃないか」"
-                            ]
+                                "\"There, the big ass you've been waiting for. Your eyes are\nalready glued to it.\""
+                            ],
+                            "_original": "「ほら、お待ちかねのデカい尻だぞ？もう目が釘付けじゃないか」"
                         },
                         {
                             "code": 231,
@@ -4241,8 +4294,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うわぁ、おっき…本当に可愛いお尻です」"
-                            ]
+                                "\"Whoa, it's huge... It's a really cute butt.\""
+                            ],
+                            "_original": "「うわぁ、おっき…本当に可愛いお尻です」"
                         },
                         {
                             "code": 101,
@@ -4252,15 +4306,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふっ、だがこのままじゃちんぽが切ないだろ」"
-                            ]
+                                "\"Heh. But your cock must be aching like this, huh?\""
+                            ],
+                            "_original": "「ふっ、だがこのままじゃちんぽが切ないだろ」"
                         },
                         {
                             "code": 231,
@@ -4286,15 +4342,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ちゃんと自分で腰を動かしてみろ」"
-                            ]
+                                "\"Go on, try moving your hips yourself.\""
+                            ],
+                            "_original": "「ちゃんと自分で腰を動かしてみろ」"
                         },
                         {
                             "code": 101,
@@ -4311,8 +4369,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ…わ、分かりました」"
-                            ]
+                                "\"Ah... O-Okay.\""
+                            ],
+                            "_original": "「あっ…わ、分かりました」"
                         },
                         {
                             "code": 108,
@@ -4348,8 +4407,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んっ…なぎさんのお尻、あったかくて張りがあって…あんっ！少しだけ擦れてます…」"
-                            ]
+                                "\"Nn... Your butt is so warm and firm, Nagi-san... Ahn! It's\nrubbing just a little...\""
+                            ],
+                            "_original": "「んっ…なぎさんのお尻、あったかくて張りがあって…あんっ！少しだけ擦れてます…」"
                         },
                         {
                             "code": 231,
@@ -4375,15 +4435,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほらどうした？そんなんじゃ届かないぞ」"
-                            ]
+                                "\"What's wrong? You won't reach like that.\""
+                            ],
+                            "_original": "「ほらどうした？そんなんじゃ届かないぞ」"
                         },
                         {
                             "code": 101,
@@ -4393,15 +4455,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「念願の尻が目の前にあるんだからしっかり腰を振れよ」"
-                            ]
+                                "\"The ass you've been dreaming of is right in front of you,\nso swing those hips properly.\""
+                            ],
+                            "_original": "「念願の尻が目の前にあるんだからしっかり腰を振れよ」"
                         },
                         {
                             "code": 231,
@@ -4458,8 +4522,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「わ、分かりましたぁ…んっ！あっ！くぅ、ズリズリして気持ちい…」"
-                            ]
+                                "\"O-Okaaay... Nn! Ah! Ngh, the rubbing feels so good...\""
+                            ],
+                            "_original": "「わ、分かりましたぁ…んっ！あっ！くぅ、ズリズリして気持ちい…」"
                         },
                         {
                             "code": 101,
@@ -4469,15 +4534,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「無様な腰振りだな、ちんぽ気持ちよくなりたくて必死だぞ」"
-                            ]
+                                "\"What a pathetic way to hump. You're desperate to make your\ncock feel good.\""
+                            ],
+                            "_original": "「無様な腰振りだな、ちんぽ気持ちよくなりたくて必死だぞ」"
                         },
                         {
                             "code": 101,
@@ -4494,8 +4561,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だ、だってぇ…んんっ！あっ！ちゃんとこすれてきたぁっ」"
-                            ]
+                                "\"B-But... Nnn! Ah! It's really rubbing now!\""
+                            ],
+                            "_original": "「だ、だってぇ…んんっ！あっ！ちゃんとこすれてきたぁっ」"
                         },
                         {
                             "code": 231,
@@ -4545,15 +4613,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「嬉しそうなマゾだな、ほれ、もう少し頑張れ」"
-                            ]
+                                "\"You look like a happy little maso. Come on, try a little\nharder.\""
+                            ],
+                            "_original": "「嬉しそうなマゾだな、ほれ、もう少し頑張れ」"
                         },
                         {
                             "code": 101,
@@ -4570,8 +4640,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あんっ！くぅ…えいっ！えいっ！」"
-                            ]
+                                "\"Ahn! Ngh... Hup! Hup!\""
+                            ],
+                            "_original": "「あんっ！くぅ…えいっ！えいっ！」"
                         },
                         {
                             "code": 101,
@@ -4581,15 +4652,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はは、そんな風に必死だと私も濡れてくるじゃないか」"
-                            ]
+                                "\"Haha, seeing you so desperate is getting me wet, too.\""
+                            ],
+                            "_original": "「はは、そんな風に必死だと私も濡れてくるじゃないか」"
                         },
                         {
                             "code": 231,
@@ -4622,8 +4695,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぁんっ！ぐりぐりって…なぎさんのお尻にちんぽ圧迫されてるぅ…」"
-                            ]
+                                "\"Aahn! It's grinding... my cock's getting squeezed by your\nbutt, Nagi-san...\""
+                            ],
+                            "_original": "「あぁんっ！ぐりぐりって…なぎさんのお尻にちんぽ圧迫されてるぅ…」"
                         },
                         {
                             "code": 101,
@@ -4633,15 +4707,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「何甘い雌声出してんだ、キモマゾが」"
-                            ]
+                                "\"What's with that sweet girly moaning, you creepy maso?\""
+                            ],
+                            "_original": "「何甘い雌声出してんだ、キモマゾが」"
                         },
                         {
                             "code": 231,
@@ -4667,15 +4743,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「休んでる暇があったら腰振れ、ほら、いっちに、さんっしっ！」"
-                            ]
+                                "\"If you've got time to rest, you've got time to hump. Come\non, one, two, three, four!\""
+                            ],
+                            "_original": "「休んでる暇があったら腰振れ、ほら、いっちに、さんっしっ！」"
                         },
                         {
                             "code": 101,
@@ -4692,8 +4770,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！は、早いぃ…腰振り、ついていけないですぅ」"
-                            ]
+                                "\"Ah! T-Too fast... I can't keep up with the humping...\""
+                            ],
+                            "_original": "「あっ！は、早いぃ…腰振り、ついていけないですぅ」"
                         },
                         {
                             "code": 231,
@@ -4719,15 +4798,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なんだ情けない奴だな、もう少しマゾ根性出せ」"
-                            ]
+                                "\"What a pathetic guy. Show a little more maso grit.\""
+                            ],
+                            "_original": "「なんだ情けない奴だな、もう少しマゾ根性出せ」"
                         },
                         {
                             "code": 101,
@@ -4737,15 +4818,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「仕方ない、いつまでもヘコヘコ尻の下で動かれても迷惑だからな、こうやって…」"
-                            ]
+                                "\"Fine. It's a nuisance having you hump around under my ass\nforever, so like this...\""
+                            ],
+                            "_original": "「仕方ない、いつまでもヘコヘコ尻の下で動かれても迷惑だからな、こうやって…」"
                         },
                         {
                             "code": 231,
@@ -4778,8 +4861,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んんっ！きたぁっ！」"
-                            ]
+                                "\"Nnn! Here it comes!\""
+                            ],
+                            "_original": "「んんっ！きたぁっ！」"
                         },
                         {
                             "code": 101,
@@ -4796,8 +4880,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なぎさんのお尻の割れ目に…ちんぽフィットしてるぅっ！」"
-                            ]
+                                "\"My cock's fitting right into the crack of your butt,\nNagi-san!\""
+                            ],
+                            "_original": "「なぎさんのお尻の割れ目に…ちんぽフィットしてるぅっ！」"
                         },
                         {
                             "code": 231,
@@ -4823,15 +4908,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はは、本当に可愛い奴だ、今日は特別に…」"
-                            ]
+                                "\"Haha, you really are a cute one. Today, as a special\ntreat...\""
+                            ],
+                            "_original": "「はは、本当に可愛い奴だ、今日は特別に…」"
                         },
                         {
                             "code": 101,
@@ -4841,15 +4928,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こうして気持ちよくしてやるよ」"
-                            ]
+                                "\"I'll make you feel good like this.\""
+                            ],
+                            "_original": "「こうして気持ちよくしてやるよ」"
                         },
                         {
                             "code": 231,
@@ -4899,15 +4988,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「私を選んでくれたお礼だ、ぐりぐりって上下に擦ってやる」"
-                            ]
+                                "\"Consider it thanks for choosing me. I'll grind you up and\ndown, nice and firm.\""
+                            ],
+                            "_original": "「私を選んでくれたお礼だ、ぐりぐりって上下に擦ってやる」"
                         },
                         {
                             "code": 101,
@@ -4924,8 +5015,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！うぐぅ…すごい…裏筋刺激されてるぅ…！」"
-                            ]
+                                "\"Ah! Ugh... amazing... she's rubbing right on the\nunderside...!\""
+                            ],
+                            "_original": "「あっ！うぐぅ…すごい…裏筋刺激されてるぅ…！」"
                         },
                         {
                             "code": 101,
@@ -4935,15 +5027,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「1日中動いてた蒸れ蒸れの尻だぞ？」"
-                            ]
+                                "\"This ass has been moving around all day, it's nice and\nsweaty, you know?\""
+                            ],
+                            "_original": "「1日中動いてた蒸れ蒸れの尻だぞ？」"
                         },
                         {
                             "code": 231,
@@ -4969,15 +5063,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そうだな…もう少し頑張ったら今度は私のパンツを被せながら生尻コキでもしてやるか」"
-                            ]
+                                "\"Let's see... if you hang in a bit longer, next time maybe\nI'll give you a bare-ass job while you wear my panties over\nyour head.\""
+                            ],
+                            "_original": "「そうだな…もう少し頑張ったら今度は私のパンツを被せながら生尻コキでもしてやるか」"
                         },
                         {
                             "code": 101,
@@ -4994,8 +5090,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うぅ…嬉しくて感動します…」"
-                            ]
+                                "\"Ugh... I'm so happy I could cry...\""
+                            ],
+                            "_original": "「うぅ…嬉しくて感動します…」"
                         },
                         {
                             "code": 101,
@@ -5005,15 +5102,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふっ、本当に可愛らしいマゾだな」"
-                            ]
+                                "\"Heh, you really are an adorable masochist.\""
+                            ],
+                            "_original": "「ふっ、本当に可愛らしいマゾだな」"
                         },
                         {
                             "code": 101,
@@ -5023,15 +5122,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほれ、もう少し頑張れよ？んっ！スピード上げていくぞ」"
-                            ]
+                                "\"Come on, hang in there a little longer, okay? Nn! I'm\npicking up the pace.\""
+                            ],
+                            "_original": "「ほれ、もう少し頑張れよ？んっ！スピード上げていくぞ」"
                         },
                         {
                             "code": 231,
@@ -5064,8 +5165,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぐぅっ！すごい…布越しになぎさんのあったかいアナルとか…おまんこ感じる…！」"
-                            ]
+                                "\"Aguh! Amazing... through the fabric I can feel your warm\nasshole, Nagi-san... and your pussy...!\""
+                            ],
+                            "_original": "「あぐぅっ！すごい…布越しになぎさんのあったかいアナルとか…おまんこ感じる…！」"
                         },
                         {
                             "code": 101,
@@ -5075,15 +5177,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ちんぽに集中してるのか？射精我慢だからな」"
-                            ]
+                                "\"You focusing on your cock? You're holding back your cum,\nremember.\""
+                            ],
+                            "_original": "「ちんぽに集中してるのか？射精我慢だからな」"
                         },
                         {
                             "code": 101,
@@ -5100,8 +5204,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「は、はい…分かってます…でも…ぐぅうぅっ！」"
-                            ]
+                                "\"Y-Yes... I know... but... nguuuh!\""
+                            ],
+                            "_original": "「は、はい…分かってます…でも…ぐぅうぅっ！」"
                         },
                         {
                             "code": 101,
@@ -5111,15 +5216,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なんだ、もう音を上げてるのか？」"
-                            ]
+                                "\"What, giving up already?\""
+                            ],
+                            "_original": "「なんだ、もう音を上げてるのか？」"
                         },
                         {
                             "code": 231,
@@ -5145,15 +5252,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「金玉から精子昇ってきてるんじゃないのか、もっと頑張れ」"
-                            ]
+                                "\"Your cum's climbing up out of your balls, isn't it? Try\nharder.\""
+                            ],
+                            "_original": "「金玉から精子昇ってきてるんじゃないのか、もっと頑張れ」"
                         },
                         {
                             "code": 101,
@@ -5163,15 +5272,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「尻の割れ目に力を入れて…」"
-                            ]
+                                "\"I'll squeeze my ass cheeks together...\""
+                            ],
+                            "_original": "「尻の割れ目に力を入れて…」"
                         },
                         {
                             "code": 101,
@@ -5188,8 +5299,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んくぁぁ！？ま、待ってくださいっ！竿っ！持っていかれちゃうっ！」"
-                            ]
+                                "\"Nkuaah!? W-Wait, please! My shaft! It's gonna get dragged\nalong!\""
+                            ],
+                            "_original": "「んくぁぁ！？ま、待ってくださいっ！竿っ！持っていかれちゃうっ！」"
                         },
                         {
                             "code": 231,
@@ -5215,15 +5327,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ん～？なんだ、竿ごときでわめいて、女じゃないんだから笑」"
-                            ]
+                                "\"Hmm～? What, whining over a mere shaft? You're not a girl,\nhaha.\""
+                            ],
+                            "_original": "「ん～？なんだ、竿ごときでわめいて、女じゃないんだから笑」"
                         },
                         {
                             "code": 101,
@@ -5233,15 +5347,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「まぁ私には到底分からない感覚だけどな笑」"
-                            ]
+                                "\"Well, it's a feeling I could never understand, haha.\""
+                            ],
+                            "_original": "「まぁ私には到底分からない感覚だけどな笑」"
                         },
                         {
                             "code": 231,
@@ -5274,8 +5390,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んあぁ！ちんぽ圧迫されて…おなか…苦しいっ！」"
-                            ]
+                                "\"Nnaah! My cock's getting squeezed... my stomach... it\nhurts!\""
+                            ],
+                            "_original": "「んあぁ！ちんぽ圧迫されて…おなか…苦しいっ！」"
                         },
                         {
                             "code": 101,
@@ -5285,15 +5402,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「このまま尻で押しつぶしてもいいぞ笑」"
-                            ]
+                                "\"I could just crush it with my ass like this, haha.\""
+                            ],
+                            "_original": "「このまま尻で押しつぶしてもいいぞ笑」"
                         },
                         {
                             "code": 231,
@@ -5319,15 +5438,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ちんぽ潰されたらどうなるんだろうな、まぁ女の私にはわからん苦しみだが笑」"
-                            ]
+                                "\"Wonder what happens if your cock gets crushed. Well, as a\nwoman, that's a pain I'll never understand, haha.\""
+                            ],
+                            "_original": "「ちんぽ潰されたらどうなるんだろうな、まぁ女の私にはわからん苦しみだが笑」"
                         },
                         {
                             "code": 101,
@@ -5344,8 +5465,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…なぎさん…も、もう…ダメそうです…」"
-                            ]
+                                "\"Kuh... Nagi-san... I-I think... I can't hold on anymore...\""
+                            ],
+                            "_original": "「くぅ…なぎさん…も、もう…ダメそうです…」"
                         },
                         {
                             "code": 101,
@@ -5355,15 +5477,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なんだよ、もう少し根性見せると思ったんだがな」"
-                            ]
+                                "\"Come on, I thought you'd show a little more guts than\nthat.\""
+                            ],
+                            "_original": "「なんだよ、もう少し根性見せると思ったんだがな」"
                         },
                         {
                             "code": 231,
@@ -5389,15 +5513,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「仕方ない、まあ今日だけは…私と思いが通じ合った特別な日だからな」"
-                            ]
+                                "\"Oh well. Just for today... since it's the special day our\nfeelings finally connected.\""
+                            ],
+                            "_original": "「仕方ない、まあ今日だけは…私と思いが通じ合った特別な日だからな」"
                         },
                         {
                             "code": 101,
@@ -5407,15 +5533,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「許可してやるよ、いつでもびゅーびゅーだらしない射精してみせろ」"
-                            ]
+                                "\"You have my permission. Go ahead and spurt out a sloppy\nload whenever you want.\""
+                            ],
+                            "_original": "「許可してやるよ、いつでもびゅーびゅーだらしない射精してみせろ」"
                         },
                         {
                             "code": 101,
@@ -5425,15 +5553,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「好きな時に…いつでも尻でこかれてどびゅどびゅしろ…！」"
-                            ]
+                                "\"Whenever you like... let my ass jerk you off and blow your\nload...!\""
+                            ],
+                            "_original": "「好きな時に…いつでも尻でこかれてどびゅどびゅしろ…！」"
                         },
                         {
                             "code": 231,
@@ -5466,8 +5596,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぁぁ！？腰振りのスピード早くなってきたぁっ！」"
-                            ]
+                                "\"Aaah!? She's grinding her hips faster!\""
+                            ],
+                            "_original": "「あぁぁ！？腰振りのスピード早くなってきたぁっ！」"
                         },
                         {
                             "code": 101,
@@ -5484,8 +5615,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「無理…こんな巨尻に圧迫されたら…ちんぽもう無理ですぅっ！」"
-                            ]
+                                "\"I can't... squeezed by a huge ass like this... my cock\ncan't take it anymore!\""
+                            ],
+                            "_original": "「無理…こんな巨尻に圧迫されたら…ちんぽもう無理ですぅっ！」"
                         },
                         {
                             "code": 101,
@@ -5502,8 +5634,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「イくっ！イくイくイくイくっ！」"
-                            ]
+                                "\"I'm cumming! Cumming, cumming, cumming, cumming!\""
+                            ],
+                            "_original": "「イくっ！イくイくイくイくっ！」"
                         },
                         {
                             "code": 231,
@@ -5560,8 +5693,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んあぁぁぁぁ～～～～っ！！」"
-                            ]
+                                "\"Nnaaaaah～～～～!!\""
+                            ],
+                            "_original": "「んあぁぁぁぁ～～～～っ！！」"
                         },
                         {
                             "code": 101,
@@ -5571,15 +5705,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うおっ！ものすごい射精量だな、一気に飛び出してきたぞ」"
-                            ]
+                                "\"Whoa! That's a hell of a load. It all shot out at once.\""
+                            ],
+                            "_original": "「うおっ！ものすごい射精量だな、一気に飛び出してきたぞ」"
                         },
                         {
                             "code": 231,
@@ -5612,8 +5748,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぁ…まだ…出ます…もっと出るぅ…！」"
-                            ]
+                                "\"Kuah... there's... more coming... more's coming out...!\""
+                            ],
+                            "_original": "「くぁ…まだ…出ます…もっと出るぅ…！」"
                         },
                         {
                             "code": 231,
@@ -5639,15 +5776,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はは、金玉空っぽって顔になってるぞ、そんなに気持ちよかったのか？」"
-                            ]
+                                "\"Haha, you've got a face that says your balls are totally\nempty. Felt that good, did it?\""
+                            ],
+                            "_original": "「はは、金玉空っぽって顔になってるぞ、そんなに気持ちよかったのか？」"
                         },
                         {
                             "code": 101,
@@ -5664,8 +5803,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はーっ！はーっ！は、はい…金玉がジンジンしてます…」"
-                            ]
+                                "\"Haah! Haah! Y-Yes... my balls are tingling...\""
+                            ],
+                            "_original": "「はーっ！はーっ！は、はい…金玉がジンジンしてます…」"
                         },
                         {
                             "code": 231,
@@ -5691,15 +5831,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふん、私に腰振りさせながら射精するなど大層な身分になったもんだ」"
-                            ]
+                                "\"Hmph. Making me do the hip work while you cum... you've\ngotten awfully full of yourself.\""
+                            ],
+                            "_original": "「ふん、私に腰振りさせながら射精するなど大層な身分になったもんだ」"
                         },
                         {
                             "code": 101,
@@ -5709,15 +5851,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だが…射精する時のお前の恥ずかしそうな顔、見るのは嫌いじゃないぞ」"
-                            ]
+                                "\"But... I don't hate seeing that embarrassed face you make\nwhen you cum.\""
+                            ],
+                            "_original": "「だが…射精する時のお前の恥ずかしそうな顔、見るのは嫌いじゃないぞ」"
                         },
                         {
                             "code": 101,
@@ -5734,8 +5878,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なぎさん…えへへ、これから…たくさん俺の事辱めてほしいです…」"
-                            ]
+                                "\"Nagi-san... ehehe, from now on... I want you to humiliate\nme lots...\""
+                            ],
+                            "_original": "「なぎさん…えへへ、これから…たくさん俺の事辱めてほしいです…」"
                         },
                         {
                             "code": 101,
@@ -5745,15 +5890,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はは、何を言ってるんだ」"
-                            ]
+                                "\"Haha, what are you talking about?\""
+                            ],
+                            "_original": "「はは、何を言ってるんだ」"
                         },
                         {
                             "code": 231,
@@ -5779,15 +5926,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いつも1人で勝手に辱められてるだろう」"
-                            ]
+                                "\"You're always getting humiliated all on your own.\""
+                            ],
+                            "_original": "「いつも1人で勝手に辱められてるだろう」"
                         },
                         {
                             "code": 101,
@@ -5804,8 +5953,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あはは、確かに…そうかもしれません…」"
-                            ]
+                                "\"Ahaha, yeah... maybe you're right...\""
+                            ],
+                            "_original": "「あはは、確かに…そうかもしれません…」"
                         },
                         {
                             "code": 101,
@@ -5822,8 +5972,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「でも俺の事を本当の意味で辱められるのは…」"
-                            ]
+                                "\"But the only one who can truly humiliate me...\""
+                            ],
+                            "_original": "「でも俺の事を本当の意味で辱められるのは…」"
                         },
                         {
                             "code": 101,
@@ -5840,8 +5991,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なぎさん、あなただけですから…」"
-                            ]
+                                "\"is you, Nagi-san...\""
+                            ],
+                            "_original": "「なぎさん、あなただけですから…」"
                         },
                         {
                             "code": 231,
@@ -5867,15 +6019,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…ふん…」"
-                            ]
+                                "\"...Hmph...\""
+                            ],
+                            "_original": "「…ふん…」"
                         },
                         {
                             "code": 122,
@@ -6086,8 +6240,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…ありがとうございました、人生で1番射精したと思います」"
-                            ]
+                                "\\SE[2]\"...Thank you so much. I think that was the most I've ever\ncum in my life.\""
+                            ],
+                            "_original": "\\SE[2]「…ありがとうございました、人生で1番射精したと思います」"
                         },
                         {
                             "code": 357,
@@ -6180,15 +6335,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「はは、当然だ、だが今度は…尻ではないところで射精するように」"
-                            ]
+                                "\\SE[11]\"Haha, of course it was. But next time... you'll cum\nsomewhere other than my ass.\""
+                            ],
+                            "_original": "\\SE[11]「はは、当然だ、だが今度は…尻ではないところで射精するように」"
                         },
                         {
                             "code": 101,
@@ -6205,8 +6362,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「え…そ、それって…！」"
-                            ]
+                                "\\SE[4]\"Huh... d-does that mean...!\""
+                            ],
+                            "_original": "\\SE[4]「え…そ、それって…！」"
                         },
                         {
                             "code": 101,
@@ -6216,15 +6374,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「勘違いするなよ？まだまだ私と恋人関係、対等になるなんて早すぎるぞ」"
-                            ]
+                                "\\SE[3]\"Don't get the wrong idea. It's way too early for you to be\nmy lover, on equal footing with me.\""
+                            ],
+                            "_original": "\\SE[3]「勘違いするなよ？まだまだ私と恋人関係、対等になるなんて早すぎるぞ」"
                         },
                         {
                             "code": 101,
@@ -6234,15 +6394,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「そうだな、まずは村のあちこちにガタが来ている」"
-                            ]
+                                "\\SE[1]\"Let's see... first off, things all over the village are\nfalling apart.\""
+                            ],
+                            "_original": "\\SE[1]「そうだな、まずは村のあちこちにガタが来ている」"
                         },
                         {
                             "code": 101,
@@ -6252,33 +6414,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「今までは私1人で修理していたが…まぁ助手ができたと思うと大分楽になるぞ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「は、はい！もちろん手伝わせてもらいますから！」"
-                            ]
+                                "\\SE[11]\"Up till now I've been fixing it all by myself... but having\nan assistant should make things a lot easier.\""
+                            ],
+                            "_original": "\\SE[11]「今までは私1人で修理していたが…まぁ助手ができたと思うと大分楽になるぞ」"
                         },
                         {
                             "code": 101,
@@ -6295,80 +6441,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「村のためにはもちろんですけど…俺、なぎさんの為に頑張りたいんです！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[14]「…ふっ、お前は本当に変わったやつだよ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「だが…不思議と嫌な気持ちにはならない」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「…お前のようなへにゃちょこ野郎に情が湧くとは自分でも驚きだ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[14]「…私も歳を取ったな…」"
-                            ]
+                                "\\SE[2]\"Y-Yes! Of course, I'll be glad to help!\""
+                            ],
+                            "_original": "\\SE[2]「は、はい！もちろん手伝わせてもらいますから！」"
                         },
                         {
                             "code": 101,
@@ -6385,8 +6460,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「え、それって…」"
-                            ]
+                                "\\SE[2]\"Of course it's for the village too... but I want to work\nhard for you, Nagi-san!\""
+                            ],
+                            "_original": "\\SE[2]「村のためにはもちろんですけど…俺、なぎさんの為に頑張りたいんです！」"
                         },
                         {
                             "code": 101,
@@ -6396,15 +6472,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「なんでもない、いちいち独り言に突っ込んでくるな、金玉1つにするぞ」"
-                            ]
+                                "\\SE[14]\"...Heh, you really are a strange one.\""
+                            ],
+                            "_original": "\\SE[14]「…ふっ、お前は本当に変わったやつだよ」"
                         },
                         {
                             "code": 101,
@@ -6414,15 +6492,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ…ご、ごめんなさいっ！」"
-                            ]
+                                "\\SE[1]\"But... strangely enough, I don't mind it.\""
+                            ],
+                            "_original": "\\SE[1]「だが…不思議と嫌な気持ちにはならない」"
                         },
                         {
                             "code": 101,
@@ -6432,15 +6512,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「…ふふ、どこまでいってもマゾ、逆に清々しいくらいだぞ」"
-                            ]
+                                "\\SE[1]\"...Even I'm surprised I've grown attached to a limp-wristed\nwimp like you.\""
+                            ],
+                            "_original": "\\SE[1]「…お前のようなへにゃちょこ野郎に情が湧くとは自分でも驚きだ」"
                         },
                         {
                             "code": 101,
@@ -6450,87 +6532,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「へへ…なぎさんとずっと一緒にいたらもっとマゾが加速するかもしれません」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[14]「やれやれ、ようやく楽になると思ったのに」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「まぁいい、明日からはずっと忙しくなるぞ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3]「村の見回りや修理、草刈りや集まり…ぼーっとしてる時間はない」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[11]「ビシバシしごいてやるからな、覚悟しておくように」"
-                            ]
+                                "\\SE[14]\"...I must be getting old...\""
+                            ],
+                            "_original": "\\SE[14]「…私も歳を取ったな…」"
                         },
                         {
                             "code": 101,
@@ -6547,8 +6559,186 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「はい！望むところです！！」"
+                                "\\SE[2]\"Huh, does that mean...\""
+                            ],
+                            "_original": "\\SE[2]「え、それって…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"It's nothing. Stop butting in every time I talk to myself,\nor I'll leave you with one ball.\""
+                            ],
+                            "_original": "\\SE[1]「なんでもない、いちいち独り言に突っ込んでくるな、金玉1つにするぞ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Ah... I-I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「あ…ご、ごめんなさいっ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"...Fufu, a masochist through and through. It's almost\nrefreshing.\""
+                            ],
+                            "_original": "\\SE[11]「…ふふ、どこまでいってもマゾ、逆に清々しいくらいだぞ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Hehe... If I stay with you forever, Nagi-san, my masochism\nmight get even worse.\""
+                            ],
+                            "_original": "\\SE[2]「へへ…なぎさんとずっと一緒にいたらもっとマゾが加速するかもしれません」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[14]\"Good grief, and here I thought things would finally get\neasier.\""
+                            ],
+                            "_original": "\\SE[14]「やれやれ、ようやく楽になると思ったのに」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Oh well. Starting tomorrow, you'll be busy nonstop.\""
+                            ],
+                            "_original": "\\SE[1]「まぁいい、明日からはずっと忙しくなるぞ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3]\"Village patrols, repairs, mowing the grass, meetings... no\ntime for spacing out.\""
+                            ],
+                            "_original": "\\SE[3]「村の見回りや修理、草刈りや集まり…ぼーっとしてる時間はない」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"I'm going to work you hard, so be ready for it.\""
+                            ],
+                            "_original": "\\SE[11]「ビシバシしごいてやるからな、覚悟しておくように」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Yes! Bring it on!!\""
+                            ],
+                            "_original": "\\SE[2]「はい！望むところです！！」"
                         },
                         {
                             "code": 108,
@@ -6677,10 +6867,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "儀式のために北の神社へ向かう",
+                                    "destination": "Heading to the shrine in the north for the ritual.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "儀式のために北の神社へ向かう"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -6734,8 +6931,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「俺を…呼んでる声がする…」"
-                            ]
+                                "\\SE[2]\"I hear... a voice calling me...\""
+                            ],
+                            "_original": "\\SE[2]「俺を…呼んでる声がする…」"
                         },
                         {
                             "code": 101,
@@ -6752,8 +6950,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「そうだ、大切な事を忘れてる」"
-                            ]
+                                "\\SE[2]\"That's right, I'm forgetting something important.\""
+                            ],
+                            "_original": "\\SE[2]「そうだ、大切な事を忘れてる」"
                         },
                         {
                             "code": 101,
@@ -6770,8 +6969,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「神社に…神社に行かなくちゃ、俺を待ってくれてるんだ…」"
-                            ]
+                                "\\SE[2]\"The shrine... I have to go to the shrine. Someone's waiting\nfor me...\""
+                            ],
+                            "_original": "\\SE[2]「神社に…神社に行かなくちゃ、俺を待ってくれてるんだ…」"
                         },
                         {
                             "code": 108,

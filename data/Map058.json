@@ -3653,15 +3653,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「皆の者、少々の混乱を招いたがもう安心しなさい」"
-                            ]
+                                "\\SE[1]\"All of you, forgive the commotion, but you may rest easy\nnow.\""
+                            ],
+                            "_original": "\\SE[1]「皆の者、少々の混乱を招いたがもう安心しなさい」"
                         },
                         {
                             "code": 101,
@@ -3671,15 +3673,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「騒ぎの根源はこの通り…すでに私の手の中に堕ちた…」"
-                            ]
+                                "\\SE[7]\"As you can see, the source of the uproar... has already\nfallen into my hands...\""
+                            ],
+                            "_original": "\\SE[7]「騒ぎの根源はこの通り…すでに私の手の中に堕ちた…」"
                         },
                         {
                             "code": 101,
@@ -3689,15 +3693,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ほら、しっかりと立ちなさい、男でしょう？あ、もう違うか…」"
-                            ]
+                                "\\SE[1]\"Come now, stand up straight. You're a man, aren't you? Oh,\nnot anymore, I suppose...\""
+                            ],
+                            "_original": "\\SE[1]「ほら、しっかりと立ちなさい、男でしょう？あ、もう違うか…」"
                         },
                         {
                             "code": 101,
@@ -3714,8 +3720,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「うぅ……」"
-                            ]
+                                "\\SE[6]\"Ugh......\""
+                            ],
+                            "_original": "\\SE[6]「うぅ……」"
                         },
                         {
                             "code": 357,
@@ -3808,15 +3815,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「さすが恥神様、御見それいたしました」"
-                            ]
+                                "\\SE[1]\"As expected of the Goddess of Shame. I'm truly in awe.\""
+                            ],
+                            "_original": "\\SE[1]「さすが恥神様、御見それいたしました」"
                         },
                         {
                             "code": 357,
@@ -3909,15 +3918,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「恥神様に抗おうとするなんて、本当にバカなお兄さん」"
-                            ]
+                                "\\SE[2]\"Trying to defy the Goddess of Shame? You're such an idiot,\nMister.\""
+                            ],
+                            "_original": "\\SE[2]「恥神様に抗おうとするなんて、本当にバカなお兄さん」"
                         },
                         {
                             "code": 357,
@@ -4010,15 +4021,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[10]「恥神様に敵うはずないっしょ～」"
-                            ]
+                                "\\SE[10]\"No way you could ever beat the Goddess of Shame～\""
+                            ],
+                            "_original": "\\SE[10]「恥神様に敵うはずないっしょ～」"
                         },
                         {
                             "code": 357,
@@ -4111,15 +4124,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「この不届き物はこれより生涯私とこの村のペットとなる」"
-                            ]
+                                "\\SE[1]\"From this day forth, this insolent wretch shall be a pet to\nme and to this village for the rest of his life.\""
+                            ],
+                            "_original": "\\SE[1]「この不届き物はこれより生涯私とこの村のペットとなる」"
                         },
                         {
                             "code": 101,
@@ -4129,15 +4144,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「服従の儀として、これよりこの\\N[1]を村で散歩させる」"
-                            ]
+                                "\\SE[1]\"As the Rite of Submission, I shall now take this \\N[1] for a\nwalk through the village.\""
+                            ],
+                            "_original": "\\SE[1]「服従の儀として、これよりこの\\N[1]を村で散歩させる」"
                         },
                         {
                             "code": 101,
@@ -4147,69 +4164,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「皆の者、ついてくるがよい」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「服従の儀って…い、一体何を…あっ！？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「犬畜生が人語を話すのはおかしいでしょう？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「ほら、四つん這いになってしっかりお散歩についてくるのよ」"
-                            ]
+                                "\\SE[1]\"All of you, you may follow.\""
+                            ],
+                            "_original": "\\SE[1]「皆の者、ついてくるがよい」"
                         },
                         {
                             "code": 101,
@@ -4226,8 +4191,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「これから…何させられるんだよ…」"
-                            ]
+                                "\\SE[6]\"Rite of Submission...? Wh-what are you going to... ah!?\""
+                            ],
+                            "_original": "\\SE[6]「服従の儀って…い、一体何を…あっ！？」"
                         },
                         {
                             "code": 101,
@@ -4237,15 +4203,37 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「返事はワンよ」"
-                            ]
+                                "\\SE[1]\"Isn't it strange for a lowly beast to speak human words?\""
+                            ],
+                            "_original": "\\SE[1]「犬畜生が人語を話すのはおかしいでしょう？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Come now, get down on all fours and follow along on your\nwalk like a good boy.\""
+                            ],
+                            "_original": "\\SE[1]「ほら、四つん這いになってしっかりお散歩についてくるのよ」"
                         },
                         {
                             "code": 101,
@@ -4262,8 +4250,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「わ、わん…」"
+                                "\\SE[6]\"What are they... going to make me do now...\""
+                            ],
+                            "_original": "\\SE[6]「これから…何させられるんだよ…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Your answer is 'Woof.'\""
+                            ],
+                            "_original": "\\SE[1]「返事はワンよ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"W-Woof...\""
+                            ],
+                            "_original": "\\SE[6]「わ、わん…」"
                         },
                         {
                             "code": 357,

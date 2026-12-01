@@ -3854,8 +3854,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「どうして…こんな事になってしまったんだ…」"
-                            ]
+                                "\\SE[6]\"How... how did it end up like this...?\""
+                            ],
+                            "_original": "\\SE[6]「どうして…こんな事になってしまったんだ…」"
                         },
                         {
                             "code": 357,
@@ -3948,15 +3949,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「まだ人語を話しているのね？これからは私のペットとして生きていくのよ」"
-                            ]
+                                "\\SE[1]\"Still speaking human words? From now on, you'll live as my\npet.\""
+                            ],
+                            "_original": "\\SE[1]「まだ人語を話しているのね？これからは私のペットとして生きていくのよ」"
                         },
                         {
                             "code": 101,
@@ -3966,87 +3969,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「まずはワン、でしょう？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「お、俺は人間で…あぐっ！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「いおりがどうなってもいいの？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「それにマゾ犬ペットとして射精しながら宣言したのはあなたじゃないの」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「ほら、ワン」"
-                            ]
+                                "\\SE[4]\"First, you say 'Woof,' don't you?\""
+                            ],
+                            "_original": "\\SE[4]「まずはワン、でしょう？」"
                         },
                         {
                             "code": 101,
@@ -4063,8 +3996,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「う、うぅ…わ、わんっ！」"
-                            ]
+                                "\\SE[6]\"I-I'm a human... Agh!\""
+                            ],
+                            "_original": "\\SE[6]「お、俺は人間で…あぐっ！」"
                         },
                         {
                             "code": 101,
@@ -4074,15 +4008,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「くすくす、犬畜生としての生活をしっかりと体に叩き込まないといけないわ」"
-                            ]
+                                "\\SE[1]\"Do you not care what happens to Iori?\""
+                            ],
+                            "_original": "\\SE[1]「いおりがどうなってもいいの？」"
                         },
                         {
                             "code": 101,
@@ -4092,15 +4028,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「手のかかる飼い犬…いえ、マゾ犬ね」"
-                            ]
+                                "\\SE[7]\"Besides, weren't you the one who declared yourself a\nmaso-dog pet while cumming?\""
+                            ],
+                            "_original": "\\SE[7]「それにマゾ犬ペットとして射精しながら宣言したのはあなたじゃないの」"
                         },
                         {
                             "code": 101,
@@ -4110,33 +4048,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（俺はなんて無茶なことを…）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5](あの時の俺はヒーローにでもなったつもりだったのかもしれない)"
-                            ]
+                                "\\SE[1]\"Come now. Woof.\""
+                            ],
+                            "_original": "\\SE[1]「ほら、ワン」"
                         },
                         {
                             "code": 101,
@@ -4153,8 +4075,49 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5](俺とずっと過ごしていきたいと言ってくれたいおりを置いて…)"
-                            ]
+                                "\\SE[6]\"Ngh, uuh... W-Woof!\""
+                            ],
+                            "_original": "\\SE[6]「う、うぅ…わ、わんっ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"Kusukusu. I'll have to drill the life of a lowly dog into\nyour body thoroughly.\""
+                            ],
+                            "_original": "\\SE[4]「くすくす、犬畜生としての生活をしっかりと体に叩き込まないといけないわ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Such a troublesome pet dog... No, a maso-dog.\""
+                            ],
+                            "_original": "\\SE[1]「手のかかる飼い犬…いえ、マゾ犬ね」"
                         },
                         {
                             "code": 101,
@@ -4171,8 +4134,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（あのままいおりと2人で逃げていれば…）"
-                            ]
+                                "\\SE[5](What a reckless thing I did...)"
+                            ],
+                            "_original": "\\SE[5]（俺はなんて無茶なことを…）"
                         },
                         {
                             "code": 101,
@@ -4189,44 +4153,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（でもそんなことをいう勇気が俺には無かった）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「四つん這いで歩く姿がとても似合っているわ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「お利口にしていればご褒美もあげるんだから」"
-                            ]
+                                "\\SE[5](Back then, maybe I thought I'd become some kind of hero.)"
+                            ],
+                            "_original": "\\SE[5](あの時の俺はヒーローにでもなったつもりだったのかもしれない)"
                         },
                         {
                             "code": 101,
@@ -4243,98 +4172,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「ご、ご褒美…ごくっ…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「もうあなたは村の所有物、生涯マゾ犬として過ごしていくのよ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「あら、あんな所に村の皆がいるわ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「まずは犬畜生としてご挨拶しないといけないわね」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「飼い主の私に恥をかかせないようにして頂戴ね？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「って…もうこの姿がすでに恥をかいているようなものね、ふふ…」"
-                            ]
+                                "\\SE[5](Leaving behind Iori, who told me she wanted to spend her\nlife with me...)"
+                            ],
+                            "_original": "\\SE[5](俺とずっと過ごしていきたいと言ってくれたいおりを置いて…)"
                         },
                         {
                             "code": 101,
@@ -4351,8 +4191,206 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「くぅ…恥ずかしい…」"
+                                "\\SE[5](If only Iori and I had just run away together...)"
+                            ],
+                            "_original": "\\SE[5]（あのままいおりと2人で逃げていれば…）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5](But I didn't have the courage to say that.)"
+                            ],
+                            "_original": "\\SE[5]（でもそんなことをいう勇気が俺には無かった）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[7]\"Walking on all fours suits you very well.\""
+                            ],
+                            "_original": "\\SE[7]「四つん這いで歩く姿がとても似合っているわ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"If you behave like a good boy, I'll even give you a\nreward.\""
+                            ],
+                            "_original": "\\SE[1]「お利口にしていればご褒美もあげるんだから」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"A-A reward... *gulp*...\""
+                            ],
+                            "_original": "\\SE[6]「ご、ご褒美…ごくっ…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"You are the village's property now. You'll spend the rest\nof your life as a maso-dog.\""
+                            ],
+                            "_original": "\\SE[1]「もうあなたは村の所有物、生涯マゾ犬として過ごしていくのよ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Oh my, everyone from the village is over there.\""
+                            ],
+                            "_original": "\\SE[1]「あら、あんな所に村の皆がいるわ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"First, you'll need to greet them as a lowly dog.\""
+                            ],
+                            "_original": "\\SE[4]「まずは犬畜生としてご挨拶しないといけないわね」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Be sure not to shame me, your owner, all right?\""
+                            ],
+                            "_original": "\\SE[1]「飼い主の私に恥をかかせないようにして頂戴ね？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"Though... the way you look now is already shameful enough,\nisn't it? Fufu...\""
+                            ],
+                            "_original": "\\SE[4]「って…もうこの姿がすでに恥をかいているようなものね、ふふ…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[8]\"Kuh... This is so embarrassing...\""
+                            ],
+                            "_original": "\\SE[8]「くぅ…恥ずかしい…」"
                         },
                         {
                             "code": 357,

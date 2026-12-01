@@ -1495,15 +1495,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "あなたの名前を入力してください！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "（呼ばれ慣れている名前の方が物語を楽しめます！）"
-                            ]
+                                "Please enter your name! (Using a name you're used to being\ncalled will help you enjoy the story more!)"
+                            ],
+                            "_original": "あなたの名前を入力してください！\n（呼ばれ慣れている名前の方が物語を楽しめます！）"
                         },
                         {
                             "code": 108,

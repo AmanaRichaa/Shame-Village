@@ -3830,8 +3830,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「まずは番台の受付に行かないと…」"
-                            ]
+                                "\\SE[2]\"First, I need to check in at the front counter...\""
+                            ],
+                            "_original": "\\SE[2]「まずは番台の受付に行かないと…」"
                         },
                         {
                             "code": 205,
@@ -3930,8 +3931,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いやいや、お風呂に入らないと」"
-                            ]
+                                "\\SE[2]\"No, no, I've gotta take a bath.\""
+                            ],
+                            "_original": "\\SE[2]「いやいや、お風呂に入らないと」"
                         },
                         {
                             "code": 205,
@@ -4030,8 +4032,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「今ここに用事はない」"
-                            ]
+                                "\\SE[6]\"I've got no business here right now.\""
+                            ],
+                            "_original": "\\SE[6]「今ここに用事はない」"
                         },
                         {
                             "code": 205,
@@ -4130,8 +4133,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はここに用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here right now...\""
+                            ],
+                            "_original": "\\SE[2]「今はここに用事はない…」"
                         },
                         {
                             "code": 205,
@@ -4302,8 +4306,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「まずは番台の受付に行かないと…」"
-                            ]
+                                "\\SE[2]\"First, I need to check in at the front counter...\""
+                            ],
+                            "_original": "\\SE[2]「まずは番台の受付に行かないと…」"
                         },
                         {
                             "code": 205,
@@ -4402,8 +4407,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いやいや、お風呂に入らないと」"
-                            ]
+                                "\\SE[2]\"No, no, I've gotta take a bath.\""
+                            ],
+                            "_original": "\\SE[2]「いやいや、お風呂に入らないと」"
                         },
                         {
                             "code": 205,
@@ -4502,8 +4508,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「今ここに用事はない」"
-                            ]
+                                "\\SE[6]\"I've got no business here right now.\""
+                            ],
+                            "_original": "\\SE[6]「今ここに用事はない」"
                         },
                         {
                             "code": 205,
@@ -4602,8 +4609,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はここに用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here right now...\""
+                            ],
+                            "_original": "\\SE[2]「今はここに用事はない…」"
                         },
                         {
                             "code": 205,
@@ -4774,8 +4782,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「まずは番台の受付に行かないと…」"
-                            ]
+                                "\\SE[2]\"First, I need to check in at the front counter...\""
+                            ],
+                            "_original": "\\SE[2]「まずは番台の受付に行かないと…」"
                         },
                         {
                             "code": 205,
@@ -4874,8 +4883,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いやいや、お風呂に入らないと」"
-                            ]
+                                "\\SE[2]\"No, no, I've gotta take a bath.\""
+                            ],
+                            "_original": "\\SE[2]「いやいや、お風呂に入らないと」"
                         },
                         {
                             "code": 205,
@@ -4974,8 +4984,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「今ここに用事はない」"
-                            ]
+                                "\\SE[6]\"I've got no business here right now.\""
+                            ],
+                            "_original": "\\SE[6]「今ここに用事はない」"
                         },
                         {
                             "code": 205,
@@ -5074,8 +5085,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はここに用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here right now...\""
+                            ],
+                            "_original": "\\SE[2]「今はここに用事はない…」"
                         },
                         {
                             "code": 205,
@@ -5274,8 +5286,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あの、こんにちはー」"
-                            ]
+                                "\\SE[2]\"Um, hello～\""
+                            ],
+                            "_original": "\\SE[2]「あの、こんにちはー」"
                         },
                         {
                             "code": 357,
@@ -5368,15 +5381,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あら、よう来てくれはりましたねぇ…今日はお客さんも少ないですさかい、のんびりしはって下さい」"
-                            ]
+                                "\\SE[2]\"My, how good of you to come... There aren't many guests\ntoday, so please do take your time and relax.\""
+                            ],
+                            "_original": "\\SE[2]「あら、よう来てくれはりましたねぇ…今日はお客さんも少ないですさかい、のんびりしはって下さい」"
                         },
                         {
                             "code": 101,
@@ -5393,8 +5408,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、つばきさん、お世話になります」"
-                            ]
+                                "\\SE[2]\"Ah, Tsubaki-san, thanks for having me.\""
+                            ],
+                            "_original": "\\SE[2]「あ、つばきさん、お世話になります」"
                         },
                         {
                             "code": 101,
@@ -5411,8 +5427,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](つばきさんが番台してるんだ、貸し切り状態って事かな)"
-                            ]
+                                "\\SE[1](So Tsubaki-san's at the front desk. Does that mean I've\nbasically got the place to myself?)"
+                            ],
+                            "_original": "\\SE[1](つばきさんが番台してるんだ、貸し切り状態って事かな)"
                         },
                         {
                             "code": 101,
@@ -5422,15 +5439,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「ふふ、\\N[1]はんが来てくれて嬉しいわぁ」"
-                            ]
+                                "\\SE[5]\"Fufu, I'm ever so glad you came, \\N[1]-han.\""
+                            ],
+                            "_original": "\\SE[5]「ふふ、\\N[1]はんが来てくれて嬉しいわぁ」"
                         },
                         {
                             "code": 101,
@@ -5440,15 +5459,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今の時間は貸し切り状態、ゆっくり入って下さいねぇ」"
-                            ]
+                                "\\SE[2]\"At this hour you've the whole bath to yourself, so do take\nyour time soaking.\""
+                            ],
+                            "_original": "\\SE[2]「今の時間は貸し切り状態、ゆっくり入って下さいねぇ」"
                         },
                         {
                             "code": 101,
@@ -5465,8 +5486,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ありがとうございます！」"
-                            ]
+                                "\\SE[2]\"Thank you!\""
+                            ],
+                            "_original": "\\SE[2]「ありがとうございます！」"
                         },
                         {
                             "code": 357,
@@ -5502,10 +5524,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "脱衣所で服を脱ぐ",
+                                    "destination": "Undress in the changing room",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "脱衣所で服を脱ぐ"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -5680,8 +5709,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](ヒノキの香りがする、銭湯ってなかなか来ないからな)"
-                            ]
+                                "\\SE[1](It smells like hinoki cypress. I hardly ever get to go to a\npublic bathhouse.)"
+                            ],
+                            "_original": "\\SE[1](ヒノキの香りがする、銭湯ってなかなか来ないからな)"
                         },
                         {
                             "code": 101,
@@ -5698,8 +5728,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](貴重な体験ができて嬉しいな)"
-                            ]
+                                "\\SE[1](I'm glad I get to have such a rare experience.)"
+                            ],
+                            "_original": "\\SE[1](貴重な体験ができて嬉しいな)"
                         },
                         {
                             "code": 101,
@@ -5716,8 +5747,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](うわ、こんな体重計見たことないよ、それに扇風機も全部レトロな感じ)"
-                            ]
+                                "\\SE[1](Whoa, I've never seen a scale like this before. And the\nelectric fans all look so retro, too.)"
+                            ],
+                            "_original": "\\SE[1](うわ、こんな体重計見たことないよ、それに扇風機も全部レトロな感じ)"
                         },
                         {
                             "code": 101,
@@ -5734,8 +5766,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](…いおりと混浴だったらもっと嬉しいんだけど)"
-                            ]
+                                "\\SE[1](...I'd be even happier if it were a mixed bath with Iori,\nthough.)"
+                            ],
+                            "_original": "\\SE[1](…いおりと混浴だったらもっと嬉しいんだけど)"
                         },
                         {
                             "code": 101,
@@ -5752,8 +5785,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](おっといけない、また変な事考えちゃった、早く入ろう…)"
-                            ]
+                                "\\SE[1](Whoops, there I go thinking weird stuff again. Better hurry\nup and get in...)"
+                            ],
+                            "_original": "\\SE[1](おっといけない、また変な事考えちゃった、早く入ろう…)"
                         },
                         {
                             "code": 357,
@@ -6071,15 +6105,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ぬぎぬぎするの、お手伝いしましょうか？」"
-                            ]
+                                "\\SE[2]\"Shall I help you get all undressed?\""
+                            ],
+                            "_original": "\\SE[2]「ぬぎぬぎするの、お手伝いしましょうか？」"
                         },
                         {
                             "code": 205,
@@ -6127,8 +6163,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うわぁっ！い、いつの間に…！」"
-                            ]
+                                "\\SE[2]\"Whoa! S-since when were you there...?!\""
+                            ],
+                            "_original": "\\SE[2]「うわぁっ！い、いつの間に…！」"
                         },
                         {
                             "code": 101,
@@ -6138,51 +6175,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「せっかくうちの銭湯に入ってくれるんやから、少しはサービスせえへんとと思って」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「だ、大丈夫ですから！ありがとうございます」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "つばき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「くす…どうしはったん…？はよう脱がへんと、冷えてしまいますえ？」"
-                            ]
+                                "\\SE[2]\"Seein' as you've come all this way to bathe at my\nbathhouse, I thought I ought to offer a little service.\""
+                            ],
+                            "_original": "\\SE[2]「せっかくうちの銭湯に入ってくれるんやから、少しはサービスせえへんとと思って」"
                         },
                         {
                             "code": 101,
@@ -6199,8 +6202,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、い、今脱ぐところだったんです…」"
-                            ]
+                                "\\SE[2]\"I-I'm fine, really! Thank you, though.\""
+                            ],
+                            "_original": "\\SE[2]「だ、大丈夫ですから！ありがとうございます」"
                         },
                         {
                             "code": 101,
@@ -6210,33 +6214,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ふふ、安心しはってください、人の裸は慣れていますさかい…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3](つばきさん、なんだか妖艶でいやらしい雰囲気…)"
-                            ]
+                                "\\SE[5]\"Hehe... Whatever is the matter...? If you don't hurry and\nundress, you'll catch a chill, you know?\""
+                            ],
+                            "_original": "\\SE[5]「くす…どうしはったん…？はよう脱がへんと、冷えてしまいますえ？」"
                         },
                         {
                             "code": 101,
@@ -6253,8 +6241,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3](っていかんいかん！また変な方向に思考が向かってる)"
-                            ]
+                                "\\SE[2]\"Ah, I-I was just about to undress...\""
+                            ],
+                            "_original": "\\SE[2]「あ、い、今脱ぐところだったんです…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Fufu, do set your mind at ease. I'm quite used to seein'\nfolks in the nude, after all...\""
+                            ],
+                            "_original": "\\SE[2]「ふふ、安心しはってください、人の裸は慣れていますさかい…」"
                         },
                         {
                             "code": 101,
@@ -6271,8 +6280,47 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](さっさと湯舟に浸かってしまおう)"
+                                "\\SE[3](Tsubaki-san has this alluring, kind of naughty air about\nher...)"
+                            ],
+                            "_original": "\\SE[3](つばきさん、なんだか妖艶でいやらしい雰囲気…)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3](No, no, stop it! My thoughts are heading in a weird\ndirection again.)"
+                            ],
+                            "_original": "\\SE[3](っていかんいかん！また変な方向に思考が向かってる)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](I'll just hurry up and get in the bath.)"
+                            ],
+                            "_original": "\\SE[1](さっさと湯舟に浸かってしまおう)"
                         },
                         {
                             "code": 357,
@@ -6383,8 +6431,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「あ…お、お風呂いただきます！」"
-                            ]
+                                "\\SE[6]\"Ah... I-I'll be taking my bath now, thank you!\""
+                            ],
+                            "_original": "\\SE[6]「あ…お、お風呂いただきます！」"
                         },
                         {
                             "code": 357,
@@ -6477,15 +6526,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ごゆっくり～」"
-                            ]
+                                "\\SE[2]\"Take your time～\""
+                            ],
+                            "_original": "\\SE[2]「ごゆっくり～」"
                         },
                         {
                             "code": 357,
@@ -6587,10 +6638,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "湯舟に入る前に体を洗う",
+                                    "destination": "Wash up before getting into the bath",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "湯舟に入る前に体を洗う"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -6803,8 +6861,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「うわー、本格的な銭湯、昔ながらの雰囲気抜群だな」"
-                            ]
+                                "\\SE[6]\"Wow, a real old-fashioned bathhouse. The traditional\natmosphere is amazing.\""
+                            ],
+                            "_original": "\\SE[6]「うわー、本格的な銭湯、昔ながらの雰囲気抜群だな」"
                         },
                         {
                             "code": 101,
@@ -6821,8 +6880,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「いおりにもあとで教えてあげなくちゃ！」"
-                            ]
+                                "\\SE[6]\"I've gotta tell Iori about this later!\""
+                            ],
+                            "_original": "\\SE[6]「いおりにもあとで教えてあげなくちゃ！」"
                         },
                         {
                             "code": 101,
@@ -6839,8 +6899,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「でも湯舟に浸かる前に体を綺麗にしなくちゃ」"
-                            ]
+                                "\\SE[6]\"But I need to wash up before I get in the tub.\""
+                            ],
+                            "_original": "\\SE[6]「でも湯舟に浸かる前に体を綺麗にしなくちゃ」"
                         },
                         {
                             "code": 101,
@@ -6857,8 +6918,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「ええと…まずは…」"
-                            ]
+                                "\\SE[6]\"Let's see... first...\""
+                            ],
+                            "_original": "\\SE[6]「ええと…まずは…」"
                         },
                         {
                             "code": 357,
@@ -7246,15 +7308,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「お背中、流しましょうか？」"
-                            ]
+                                "\\SE[2]\"Shall I wash your back for you?\""
+                            ],
+                            "_original": "\\SE[2]「お背中、流しましょうか？」"
                         },
                         {
                             "code": 205,
@@ -7302,8 +7366,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「うわぁっ！つ、つばきさん！？」"
-                            ]
+                                "\\SE[8]\"Whoa! T-Tsubaki-san!?\""
+                            ],
+                            "_original": "\\SE[8]「うわぁっ！つ、つばきさん！？」"
                         },
                         {
                             "code": 101,
@@ -7313,33 +7378,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「ふふ、せっかくのお客さんですさかい、これくらいのサービスは受けてもらわへんと」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[8]「あ…じゃ、じゃあお願い…します…」"
-                            ]
+                                "\\SE[5]\"Fufu, you're a guest who's come all this way, so you simply\nmust accept a little service like this.\""
+                            ],
+                            "_original": "\\SE[5]「ふふ、せっかくのお客さんですさかい、これくらいのサービスは受けてもらわへんと」"
                         },
                         {
                             "code": 101,
@@ -7356,8 +7405,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7](…まいったな…まさかこんな綺麗な人に背中を流してもらうなんて…)"
-                            ]
+                                "\\SE[8]\"Ah... th-then, please... go ahead...\""
+                            ],
+                            "_original": "\\SE[8]「あ…じゃ、じゃあお願い…します…」"
                         },
                         {
                             "code": 101,
@@ -7374,26 +7424,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7](うぅ…体が勝手に反応してしまう…！)"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "つばき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「じゃあこっちの方もキレイキレイしましょうねぇ…」"
-                            ]
+                                "\\SE[7](...Oh man... I never imagined someone this beautiful would\nbe washing my back...)"
+                            ],
+                            "_original": "\\SE[7](…まいったな…まさかこんな綺麗な人に背中を流してもらうなんて…)"
                         },
                         {
                             "code": 101,
@@ -7410,8 +7443,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「あっ！ち、ちょっと…！」"
-                            ]
+                                "\\SE[7](Ugh... my body's reacting all on its own...!)"
+                            ],
+                            "_original": "\\SE[7](うぅ…体が勝手に反応してしまう…！)"
                         },
                         {
                             "code": 101,
@@ -7421,15 +7455,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「\\N[1]はんのここも綺麗にしてほしい言うとりますえ…」"
-                            ]
+                                "\\SE[2]\"Well then, let's get this part all nice and clean too,\nshall we...?\""
+                            ],
+                            "_original": "\\SE[2]「じゃあこっちの方もキレイキレイしましょうねぇ…」"
                         },
                         {
                             "code": 101,
@@ -7446,8 +7482,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「そ、そんなっ…！」"
+                                "\\SE[8]\"Ah! W-wait a sec...!\""
+                            ],
+                            "_original": "\\SE[8]「あっ！ち、ちょっと…！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"Why, this part of you is sayin' it wants to be cleaned too,\n\\N[1]-han...\""
+                            ],
+                            "_original": "\\SE[5]「\\N[1]はんのここも綺麗にしてほしい言うとりますえ…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[8]\"Y-you can't...!\""
+                            ],
+                            "_original": "\\SE[8]「そ、そんなっ…！」"
                         },
                         {
                             "code": 357,
@@ -7542,15 +7618,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あらあら、もう元気になってはりますなぁ…」"
-                            ]
+                                "\"My, my, it's already gone and perked right up...\""
+                            ],
+                            "_original": "「あらあら、もう元気になってはりますなぁ…」"
                         },
                         {
                             "code": 357,
@@ -7598,8 +7676,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…だ、だめですって…ばぁ…」"
-                            ]
+                                "\"Ah... I-I said you can't... come on...\""
+                            ],
+                            "_original": "「あ…だ、だめですって…ばぁ…」"
                         },
                         {
                             "code": 101,
@@ -7609,15 +7688,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ホンマに…？だって\\N[1]はん、背中流してる時も期待満々でしたやろ…？」"
-                            ]
+                                "\"Truly...? Why, \\N[1]-han, weren't you brimmin' with anticipation\nwhile I was washin' your back...?\""
+                            ],
+                            "_original": "「ホンマに…？だって\\N[1]はん、背中流してる時も期待満々でしたやろ…？」"
                         },
                         {
                             "code": 101,
@@ -7627,15 +7708,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こぉんなにガッチガチ…ホンマたくましいわぁ…」"
-                            ]
+                                "\"So very, very hard... how truly manly...\""
+                            ],
+                            "_original": "「こぉんなにガッチガチ…ホンマたくましいわぁ…」"
                         },
                         {
                             "code": 231,
@@ -7668,8 +7751,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(うぅ…ヤバい…この番台さんの手つき…ホントに上手だ…)"
-                            ]
+                                "(Ugh... this is bad... the way this bathhouse lady uses her\nhands... she's really good...)"
+                            ],
+                            "_original": "(うぅ…ヤバい…この番台さんの手つき…ホントに上手だ…)"
                         },
                         {
                             "code": 101,
@@ -7686,8 +7770,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(絡みつくようにちんぽを撫でてきてぇ…)"
-                            ]
+                                "(She's stroking my cock like she's coiling around it...)"
+                            ],
+                            "_original": "(絡みつくようにちんぽを撫でてきてぇ…)"
                         },
                         {
                             "code": 231,
@@ -7720,8 +7805,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(全身の力、抜けそうになる…)"
-                            ]
+                                "(All the strength is draining out of my body...)"
+                            ],
+                            "_original": "(全身の力、抜けそうになる…)"
                         },
                         {
                             "code": 101,
@@ -7731,15 +7817,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ、そうそう、素直が一番…気持ちよさに身を任せて…？」"
-                            ]
+                                "\"Fufu, that's it, honesty is best... just give yourself over\nto the pleasure, won't you...?\""
+                            ],
+                            "_original": "「ふふ、そうそう、素直が一番…気持ちよさに身を任せて…？」"
                         },
                         {
                             "code": 101,
@@ -7756,8 +7844,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…でもぉ…はぁんっ…」"
-                            ]
+                                "\"Kuh... but... haahn...\""
+                            ],
+                            "_original": "「くぅ…でもぉ…はぁんっ…」"
                         },
                         {
                             "code": 231,
@@ -7783,15 +7872,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くちゅくちゅいやらしい音、銭湯中に響いてはりますよ…」"
-                            ]
+                                "\"Those lewd squelchy sounds are echoin' all through the\nbathhouse...\""
+                            ],
+                            "_original": "「くちゅくちゅいやらしい音、銭湯中に響いてはりますよ…」"
                         },
                         {
                             "code": 101,
@@ -7801,15 +7892,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「先っぽもなでなで…」"
-                            ]
+                                "\"A little pat-pat on the tip too...\""
+                            ],
+                            "_original": "「先っぽもなでなで…」"
                         },
                         {
                             "code": 231,
@@ -7842,8 +7935,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぅんっ！くぅ…」"
-                            ]
+                                "\"Hauhn! Kuh...\""
+                            ],
+                            "_original": "「はぅんっ！くぅ…」"
                         },
                         {
                             "code": 101,
@@ -7853,33 +7947,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あら可愛い…乳首もキレイキレイせんとあきまへんなぁ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「ひぅっ！？ち、乳首は弱い…ですから…」"
-                            ]
+                                "\"My, how cute... I'd best get your nipples all nice and\nclean too.\""
+                            ],
+                            "_original": "「あら可愛い…乳首もキレイキレイせんとあきまへんなぁ」"
                         },
                         {
                             "code": 101,
@@ -7896,8 +7974,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(乳首…優しく乳輪をなぞられて…こんなの鳥肌立っちゃうよ…)"
-                            ]
+                                "\"Hyuh!? M-my nipples are... sensitive, so...\""
+                            ],
+                            "_original": "「ひぅっ！？ち、乳首は弱い…ですから…」"
                         },
                         {
                             "code": 101,
@@ -7907,15 +7986,36 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「可愛い…ずっと\\N[1]はんの事、綺麗にしてあげたい思てましたんえ…」"
-                            ]
+                                "(My nipples... she's gently tracing around them... this is\ngiving me goosebumps...)"
+                            ],
+                            "_original": "(乳首…優しく乳輪をなぞられて…こんなの鳥肌立っちゃうよ…)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"So cute... I've been wantin' to clean you up all this time,\n\\N[1]-han...\""
+                            ],
+                            "_original": "「可愛い…ずっと\\N[1]はんの事、綺麗にしてあげたい思てましたんえ…」"
                         },
                         {
                             "code": 231,
@@ -7948,8 +8048,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅっ！きた…乳首…きたぁ…」"
-                            ]
+                                "\"Auh! It's... my nipples... it's hitting...\""
+                            ],
+                            "_original": "「あぅっ！きた…乳首…きたぁ…」"
                         },
                         {
                             "code": 101,
@@ -7959,15 +8060,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほーら…かりかりかり…気持ちええどすかぁ…？」"
-                            ]
+                                "\"There now... scritch, scritch, scritch... does that feel\ngood...?\""
+                            ],
+                            "_original": "「ほーら…かりかりかり…気持ちええどすかぁ…？」"
                         },
                         {
                             "code": 101,
@@ -7984,8 +8087,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「は、いぃ…んっ！あぁんっ！」"
-                            ]
+                                "\"Y-yes... nn! Aahn!\""
+                            ],
+                            "_original": "「は、いぃ…んっ！あぁんっ！」"
                         },
                         {
                             "code": 101,
@@ -7995,15 +8099,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「乳首もビンビンに勃起してぇ…ホンマに可愛い子…」"
-                            ]
+                                "\"Your nipples are standin' up all stiff too... what a truly\ndarling boy...\""
+                            ],
+                            "_original": "「乳首もビンビンに勃起してぇ…ホンマに可愛い子…」"
                         },
                         {
                             "code": 231,
@@ -8029,15 +8135,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もう亀頭がパンパンになってますえ…？金玉も…ぼってりしてておいしそ…」"
-                            ]
+                                "\"Your head's swollen tight already, isn't it...? And your\nballs... so plump and heavy, they look delicious...\""
+                            ],
+                            "_original": "「もう亀頭がパンパンになってますえ…？金玉も…ぼってりしてておいしそ…」"
                         },
                         {
                             "code": 101,
@@ -8054,8 +8162,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(耳元でささやかれてる…それに乳首とちんぽ、両方同時はホントにヤバすぎる…！)"
-                            ]
+                                "(She's whispering right in my ear... and my nipples and my\ncock at the same time is way too much...!)"
+                            ],
+                            "_original": "(耳元でささやかれてる…それに乳首とちんぽ、両方同時はホントにヤバすぎる…！)"
                         },
                         {
                             "code": 101,
@@ -8072,8 +8181,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(脳みそに直接ささやきかけられてるみたい…この番台さん、プロだ…！)"
-                            ]
+                                "(It's like she's whispering straight into my brain... this\nbathhouse lady is a pro...!)"
+                            ],
+                            "_original": "(脳みそに直接ささやきかけられてるみたい…この番台さん、プロだ…！)"
                         },
                         {
                             "code": 231,
@@ -8099,15 +8209,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あーあー…もうとろけたアクメ顏になってはりますね…」"
-                            ]
+                                "\"Oh dear, oh dear... you've already got that melted orgasm\nface...\""
+                            ],
+                            "_original": "「あーあー…もうとろけたアクメ顏になってはりますね…」"
                         },
                         {
                             "code": 101,
@@ -8117,15 +8229,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「今ちんぽ汁びゅーびゅーしたら気持ちええやろなぁ…」"
-                            ]
+                                "\"I bet it'd feel so good to spurt out all that cock juice\nright now...\""
+                            ],
+                            "_original": "「今ちんぽ汁びゅーびゅーしたら気持ちええやろなぁ…」"
                         },
                         {
                             "code": 101,
@@ -8135,15 +8249,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「でも…だーめ…」"
-                            ]
+                                "\"But... no, you don't...\""
+                            ],
+                            "_original": "「でも…だーめ…」"
                         },
                         {
                             "code": 101,
@@ -8160,8 +8276,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ、あぅぅ…」"
-                            ]
+                                "\"Ah, auuu...\""
+                            ],
+                            "_original": "「あ、あぅぅ…」"
                         },
                         {
                             "code": 101,
@@ -8171,15 +8288,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ、切ない表情になってはりますよ？」"
-                            ]
+                                "\"Fufu, you're makin' such a desperate face.\""
+                            ],
+                            "_original": "「ふふ、切ない表情になってはりますよ？」"
                         },
                         {
                             "code": 231,
@@ -8205,15 +8324,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もっとその切ない表情が見たいどすなぁ…ふーっ…」"
-                            ]
+                                "\"I'd like to see more of that desperate face... fuuu...\""
+                            ],
+                            "_original": "「もっとその切ない表情が見たいどすなぁ…ふーっ…」"
                         },
                         {
                             "code": 101,
@@ -8230,8 +8351,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あんっ！！」"
-                            ]
+                                "\"Ahn!!\""
+                            ],
+                            "_original": "「あんっ！！」"
                         },
                         {
                             "code": 231,
@@ -8257,15 +8379,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「耳が弱いんどすか…？ふっ…ふぅ…」"
-                            ]
+                                "\"Are your ears sensitive...? Fuh... fuuu...\""
+                            ],
+                            "_original": "「耳が弱いんどすか…？ふっ…ふぅ…」"
                         },
                         {
                             "code": 101,
@@ -8282,8 +8406,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…息…吹きかけられたらゾクゾクします…」"
-                            ]
+                                "\"Kuh... when you blow on them... it sends shivers through\nme...\""
+                            ],
+                            "_original": "「くぅ…息…吹きかけられたらゾクゾクします…」"
                         },
                         {
                             "code": 101,
@@ -8293,15 +8418,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もうイきたいよぉ…どびゅどびゅしたいよぉ…ちんぽが言うとりますなぁ…」"
-                            ]
+                                "\"'I wanna cum already... I wanna shoot it all out...' That's\nwhat your cock's sayin'...\""
+                            ],
+                            "_original": "「もうイきたいよぉ…どびゅどびゅしたいよぉ…ちんぽが言うとりますなぁ…」"
                         },
                         {
                             "code": 101,
@@ -8311,15 +8438,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「金玉もみもみしながら…激しくシコシコしたら…」"
-                            ]
+                                "\"If I knead your balls... and stroke you hard...\""
+                            ],
+                            "_original": "「金玉もみもみしながら…激しくシコシコしたら…」"
                         },
                         {
                             "code": 101,
@@ -8336,8 +8465,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…も、もう限界…出ちゃい…ます…」"
-                            ]
+                                "\"Kuh... I-I'm at my limit... I'm gonna... cum...\""
+                            ],
+                            "_original": "「くぅ…も、もう限界…出ちゃい…ます…」"
                         },
                         {
                             "code": 101,
@@ -8347,15 +8477,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ…じゃあ…待て」"
-                            ]
+                                "\"Fufu... well then... wait.\""
+                            ],
+                            "_original": "「ふふ…じゃあ…待て」"
                         },
                         {
                             "code": 231,
@@ -8388,8 +8520,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！？い、今イきそうだったのに…」"
-                            ]
+                                "\"Ah!? B-but I was just about to cum...\""
+                            ],
+                            "_original": "「あっ！？い、今イきそうだったのに…」"
                         },
                         {
                             "code": 101,
@@ -8399,51 +8532,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「我慢した方が気持ちええやろぉ…？ほら、またしーこしーこ…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「あぅっ！それ…ヤバいぃ…！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "つばき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「もうちんぽパンパン…我慢汁でどろどろになってはりますねぇ…？」"
-                            ]
+                                "\"Holdin' back feels better, don't it...? There now, stroke,\nstroke again...\""
+                            ],
+                            "_original": "「我慢した方が気持ちええやろぉ…？ほら、またしーこしーこ…」"
                         },
                         {
                             "code": 101,
@@ -8460,8 +8559,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…また…も、もう今度こそ…！」"
+                                "\"Aahn! That's... way too much...!\""
+                            ],
+                            "_original": "「あぅっ！それ…ヤバいぃ…！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"Your cock's swollen fit to burst... all slick and dripping\nwith precum now, ain't it...?\""
+                            ],
+                            "_original": "「もうちんぽパンパン…我慢汁でどろどろになってはりますねぇ…？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"Ah... again... th-this time for sure...!\""
+                            ],
+                            "_original": "「あ…また…も、もう今度こそ…！」"
                         },
                         {
                             "code": 231,
@@ -8487,15 +8626,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はい、だーめ」"
-                            ]
+                                "\"Mm, no～ you don't.\""
+                            ],
+                            "_original": "「はい、だーめ」"
                         },
                         {
                             "code": 101,
@@ -8512,8 +8653,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えぇっ！？う…くぅぅんっ！」"
-                            ]
+                                "\"Wha!? Ngh... kuuuhn!\""
+                            ],
+                            "_original": "「えぇっ！？う…くぅぅんっ！」"
                         },
                         {
                             "code": 101,
@@ -8523,15 +8665,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ、その表情見せられたらゾクゾクが止まりまへんわぁ…」"
-                            ]
+                                "\"Fufu, when you show me a face like that, I can't stop\nshiverin'...\""
+                            ],
+                            "_original": "「ふふ、その表情見せられたらゾクゾクが止まりまへんわぁ…」"
                         },
                         {
                             "code": 101,
@@ -8541,15 +8685,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なら…ちゃんとお願いできはります？」"
-                            ]
+                                "\"Then... can you ask me properly?\""
+                            ],
+                            "_original": "「なら…ちゃんとお願いできはります？」"
                         },
                         {
                             "code": 101,
@@ -8559,15 +8705,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「金玉汁情けなくどびゅどびゅさせて下さいって…」"
-                            ]
+                                "\"'Please let my balls squirt out their juice all\npathetic-like'...\""
+                            ],
+                            "_original": "「金玉汁情けなくどびゅどびゅさせて下さいって…」"
                         },
                         {
                             "code": 231,
@@ -8600,8 +8748,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う、うぅ…分かりました…」"
-                            ]
+                                "\"Ugh, uuh... all right...\""
+                            ],
+                            "_original": "「う、うぅ…分かりました…」"
                         },
                         {
                             "code": 101,
@@ -8618,8 +8767,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お、お願いします…金玉汁…情けなくどびゅどびゅさせて下さい…」"
-                            ]
+                                "\"P-please... let my balls... squirt out their juice all\npathetic-like...\""
+                            ],
+                            "_original": "「お、お願いします…金玉汁…情けなくどびゅどびゅさせて下さい…」"
                         },
                         {
                             "code": 101,
@@ -8636,8 +8786,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「頼みますから…ちんぽシコシコして…射精させてくださいっ！」"
-                            ]
+                                "\"I'm begging you... stroke my cock... and let me cum!\""
+                            ],
+                            "_original": "「頼みますから…ちんぽシコシコして…射精させてくださいっ！」"
                         },
                         {
                             "code": 101,
@@ -8647,15 +8798,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「よく言えましたぁ、なら…はい、くちゅくちゅぅ…」"
-                            ]
+                                "\"Well said～ Then... here we go, squish, squelch...\""
+                            ],
+                            "_original": "「よく言えましたぁ、なら…はい、くちゅくちゅぅ…」"
                         },
                         {
                             "code": 101,
@@ -8672,8 +8825,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅっ！出るっ！もう…無理ぃっ！イっぐぅぅ！！」"
-                            ]
+                                "\"Aahn! It's coming! I can't... take it! I'm cuuumming!!\""
+                            ],
+                            "_original": "「あぅっ！出るっ！もう…無理ぃっ！イっぐぅぅ！！」"
                         },
                         {
                             "code": 251,
@@ -8723,15 +8877,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あーあー、すっごい…金玉空っぽになるみたいな射精してはりますよぉ…？」"
-                            ]
+                                "\"My, my, look at that... you're cummin' like you mean to\nempty those balls right out...\""
+                            ],
+                            "_original": "「あーあー、すっごい…金玉空っぽになるみたいな射精してはりますよぉ…？」"
                         },
                         {
                             "code": 231,
@@ -8764,8 +8920,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…ずっと…イくぅ…！」"
-                            ]
+                                "\"Nngh... I can't... stop cumming...!\""
+                            ],
+                            "_original": "「くぅ…ずっと…イくぅ…！」"
                         },
                         {
                             "code": 101,
@@ -8775,15 +8932,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ…いっぱい出してくださいね…」"
-                            ]
+                                "\"Fufu... let it all out now...\""
+                            ],
+                            "_original": "「ふふ…いっぱい出してくださいね…」"
                         },
                         {
                             "code": 101,
@@ -8800,8 +8959,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふぅ…はぁ…ふぅ…」"
-                            ]
+                                "\"Hoo... hah... hoo...\""
+                            ],
+                            "_original": "「ふぅ…はぁ…ふぅ…」"
                         },
                         {
                             "code": 101,
@@ -8811,15 +8971,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ、気持ち良かった？」"
-                            ]
+                                "\"Fufu, did that feel good?\""
+                            ],
+                            "_original": "「ふふ、気持ち良かった？」"
                         },
                         {
                             "code": 101,
@@ -8829,15 +8991,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「この後もごゆっくりしてってくださいね～」"
-                            ]
+                                "\"Do take your time and relax for the rest of your stay～\""
+                            ],
+                            "_original": "「この後もごゆっくりしてってくださいね～」"
                         },
                         {
                             "code": 122,
@@ -9065,8 +9229,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7](…はぁ…すごい体験しちゃったな…)"
-                            ]
+                                "\\SE[7](...Hah... that was an incredible experience...)"
+                            ],
+                            "_original": "\\SE[7](…はぁ…すごい体験しちゃったな…)"
                         },
                         {
                             "code": 101,
@@ -9083,8 +9248,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7](いおりの手コキと全然違う、大人の射精の導き方だった…)"
-                            ]
+                                "\\SE[7](Totally different from Iori's handjobs... that was a grown\nwoman's way of leading me to cum...)"
+                            ],
+                            "_original": "\\SE[7](いおりの手コキと全然違う、大人の射精の導き方だった…)"
                         },
                         {
                             "code": 101,
@@ -9101,8 +9267,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7](気持ちよすぎてしばらく放心状態になっちゃったもん)"
-                            ]
+                                "\\SE[7](It felt so good I was spaced out for a while afterward.)"
+                            ],
+                            "_original": "\\SE[7](気持ちよすぎてしばらく放心状態になっちゃったもん)"
                         },
                         {
                             "code": 101,
@@ -9119,8 +9286,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7](精子の片づけまでさせちゃって、おまけにホントに背中まで流してくれるなんて…)"
-                            ]
+                                "\\SE[7](She even cleaned up my cum, and then she actually washed my\nback too...)"
+                            ],
+                            "_original": "\\SE[7](精子の片づけまでさせちゃって、おまけにホントに背中まで流してくれるなんて…)"
                         },
                         {
                             "code": 101,
@@ -9137,8 +9305,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7](うぅ…まだ腰の辺りがジンジンしてる…)"
-                            ]
+                                "\\SE[7](Ugh... my hips are still tingling...)"
+                            ],
+                            "_original": "\\SE[7](うぅ…まだ腰の辺りがジンジンしてる…)"
                         },
                         {
                             "code": 101,
@@ -9155,8 +9324,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（…そろそろ上がるか、のぼせそうだし）"
-                            ]
+                                "\\SE[5](...Guess I should get out soon, before I get light-headed.)"
+                            ],
+                            "_original": "\\SE[5]（…そろそろ上がるか、のぼせそうだし）"
                         },
                         {
                             "code": 357,
@@ -9192,10 +9362,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "脱衣所で服を着る",
+                                    "destination": "Get dressed in the changing room",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "脱衣所で服を着る"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -9351,8 +9528,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（ここで着替えてっと…）"
-                            ]
+                                "\\SE[5](I'll just change in here...)"
+                            ],
+                            "_original": "\\SE[5]（ここで着替えてっと…）"
                         },
                         {
                             "code": 357,
@@ -9463,10 +9641,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "銭湯を出る前につばきに話しかける",
+                                    "destination": "Talk to Tsubaki before leaving the bathhouse",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "銭湯を出る前につばきに話しかける"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -9691,15 +9876,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらぁ…お湯加減の方はいかがでした？」"
-                            ]
+                                "\\SE[2]\"My, my... and how did you find the water?\""
+                            ],
+                            "_original": "\\SE[2]「あらぁ…お湯加減の方はいかがでした？」"
                         },
                         {
                             "code": 101,
@@ -9716,8 +9903,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「あ、さ、最高でした、なんだかタイムスリップしたみたいな感じで…」"
-                            ]
+                                "\\SE[4]\"Ah, i-it was wonderful. It felt kind of like I'd slipped\nback in time...\""
+                            ],
+                            "_original": "\\SE[4]「あ、さ、最高でした、なんだかタイムスリップしたみたいな感じで…」"
                         },
                         {
                             "code": 101,
@@ -9727,15 +9915,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「ふふ、古い銭湯でっしゃろ？」"
-                            ]
+                                "\\SE[5]\"Fufu, it's an old bathhouse, isn't it?\""
+                            ],
+                            "_original": "\\SE[5]「ふふ、古い銭湯でっしゃろ？」"
                         },
                         {
                             "code": 101,
@@ -9745,15 +9935,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ただその感じが村の人には受け入れられてますさかい」"
-                            ]
+                                "\\SE[2]\"Still, that old feel is just what the village folk have\ncome to love.\""
+                            ],
+                            "_original": "\\SE[2]「ただその感じが村の人には受け入れられてますさかい」"
                         },
                         {
                             "code": 101,
@@ -9763,33 +9955,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「よかったらまた入りにきておくれやす」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「え、えぇ是非！」"
-                            ]
+                                "\\SE[2]\"Do come by for another soak, if you like.\""
+                            ],
+                            "_original": "\\SE[2]「よかったらまた入りにきておくれやす」"
                         },
                         {
                             "code": 101,
@@ -9806,44 +9982,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](なんだ…あの時とは違って今度は柔らかい表情になってる…)"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "つばき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「それに…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "つばき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「誰もいない時なら…今度はもっとすごいサービスもありますさかい…」"
-                            ]
+                                "\\SE[2]\"Y-yes, I'd love to!\""
+                            ],
+                            "_original": "\\SE[2]「え、えぇ是非！」"
                         },
                         {
                             "code": 101,
@@ -9860,8 +10001,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「え…えぇっ！もっとすごいって…」"
-                            ]
+                                "\\SE[1](Huh... Unlike that time before, her expression's so soft\nnow...)"
+                            ],
+                            "_original": "\\SE[1](なんだ…あの時とは違って今度は柔らかい表情になってる…)"
                         },
                         {
                             "code": 101,
@@ -9871,15 +10013,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「くす、ホンマにおちんぽの事になると食いつきがええですなぁ」"
-                            ]
+                                "\\SE[2]\"And what's more...\""
+                            ],
+                            "_original": "\\SE[2]「それに…」"
                         },
                         {
                             "code": 101,
@@ -9889,87 +10033,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「あ、い、いやその！す…すいません…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "つばき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「ふふ、元気な証拠やさかい、気にせんでええですよぉ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "つばき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「それに、サービスもホンマの事ですからね」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "つばき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「\\N[1]はん、反応がええからもっとシてあげたいって気持ちになりますさかい」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "つばき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「人がいない時を見計らって…是非」"
-                            ]
+                                "\\SE[5]\"When there's nobody else about... I've an even better\nservice to offer next time...\""
+                            ],
+                            "_original": "\\SE[5]「誰もいない時なら…今度はもっとすごいサービスもありますさかい…」"
                         },
                         {
                             "code": 101,
@@ -9986,8 +10060,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「あ、ありがとうございます…」"
-                            ]
+                                "\\SE[4]\"Wh... Whaaat?! Even better...?\""
+                            ],
+                            "_original": "\\SE[4]「え…えぇっ！もっとすごいって…」"
                         },
                         {
                             "code": 101,
@@ -9997,15 +10072,155 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Hehe, my, you truly do bite quick whenever it's about your\ncock.\""
+                            ],
+                            "_original": "\\SE[2]「くす、ホンマにおちんぽの事になると食いつきがええですなぁ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「それではまた…」"
+                                "\\SE[4]\"Ah, n-no, that's not...! S... Sorry...\""
+                            ],
+                            "_original": "\\SE[4]「あ、い、いやその！す…すいません…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"Fufu, it only shows you're full of vigor, so don't you fret\nnow.\""
+                            ],
+                            "_original": "\\SE[5]「ふふ、元気な証拠やさかい、気にせんでええですよぉ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Besides, I meant it about the service, truly.\""
+                            ],
+                            "_original": "\\SE[2]「それに、サービスもホンマの事ですからね」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"You react so nicely, \\N[1]-han, it makes me want to do even more\nfor you.\""
+                            ],
+                            "_original": "\\SE[2]「\\N[1]はん、反応がええからもっとシてあげたいって気持ちになりますさかい」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"So do pick a time when no one's about... and come see me.\""
+                            ],
+                            "_original": "\\SE[5]「人がいない時を見計らって…是非」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"Th-thank you very much...\""
+                            ],
+                            "_original": "\\SE[4]「あ、ありがとうございます…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Until next time, then...\""
+                            ],
+                            "_original": "\\SE[2]「それではまた…」"
                         },
                         {
                             "code": 357,
@@ -10048,10 +10263,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "村を探索し、満足したら小屋に戻る",
+                                    "destination": "Explore the village, and return to the hut once you're satisfied.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "村を探索し、満足したら小屋に戻る"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -10345,15 +10567,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うちはここを掃除してますさかいに、気にせずごゆっくり～」"
-                            ]
+                                "\\SE[2]\"I'll just be tidyin' up around here, so don't mind me. Take\nyour time and relax～\""
+                            ],
+                            "_original": "\\SE[2]「うちはここを掃除してますさかいに、気にせずごゆっくり～」"
                         },
                         {
                             "code": 0,
@@ -10497,15 +10721,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ごゆっくりどうぞ～」"
-                            ]
+                                "\\SE[2]\"Do take your time and relax～\""
+                            ],
+                            "_original": "\\SE[2]「ごゆっくりどうぞ～」"
                         },
                         {
                             "code": 0,
@@ -10626,15 +10852,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ふふ、また来ておくれやす」"
-                            ]
+                                "\\SE[2]\"Fufu, do come again, won't you?\""
+                            ],
+                            "_original": "\\SE[2]「ふふ、また来ておくれやす」"
                         },
                         {
                             "code": 0,
@@ -10789,15 +11017,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -10807,15 +11037,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -10832,8 +11064,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -11008,15 +11241,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -11026,15 +11261,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -11051,8 +11288,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -11227,15 +11465,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -11245,15 +11485,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -11270,8 +11512,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -11446,15 +11689,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -11464,15 +11709,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -11489,8 +11736,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -11674,15 +11922,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -11692,15 +11942,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -11717,8 +11969,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -11893,15 +12146,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -11911,15 +12166,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -11936,8 +12193,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -12112,15 +12370,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -12130,15 +12390,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -12155,8 +12417,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -12331,15 +12594,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -12349,15 +12614,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -12374,8 +12641,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -12559,15 +12827,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -12577,15 +12847,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -12602,8 +12874,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -12778,15 +13051,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -12796,15 +13071,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -12821,8 +13098,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -12997,15 +13275,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -13015,15 +13295,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -13040,8 +13322,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -13216,15 +13499,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
-                            ]
+                                "\\SE[2]\"My, my, \\N[1]-han, are you feelin' a touch frustrated?\""
+                            ],
+                            "_original": "\\SE[2]「あらあ、\\N[1]はん、欲求不満なんどす？」"
                         },
                         {
                             "code": 101,
@@ -13234,15 +13519,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うちがお相手してもいいんですけど…」"
-                            ]
+                                "\\SE[5]\"I wouldn't mind keepin' you company myself, mind...\""
+                            ],
+                            "_original": "\\SE[5]「うちがお相手してもいいんですけど…」"
                         },
                         {
                             "code": 101,
@@ -13259,8 +13546,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、間違えました！すみません！」"
-                            ]
+                                "\\SE[2]\"W-Wrong room! I'm sorry!\""
+                            ],
+                            "_original": "\\SE[2]「ま、間違えました！すみません！」"
                         },
                         {
                             "code": 205,
@@ -14302,8 +14590,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はここに用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here right now...\""
+                            ],
+                            "_original": "\\SE[2]「今はここに用事はない…」"
                         },
                         {
                             "code": 0,
@@ -14422,8 +14711,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はここに用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here right now...\""
+                            ],
+                            "_original": "\\SE[2]「今はここに用事はない…」"
                         },
                         {
                             "code": 205,
@@ -14531,8 +14821,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はここに用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here right now...\""
+                            ],
+                            "_original": "\\SE[2]「今はここに用事はない…」"
                         },
                         {
                             "code": 0,
@@ -14651,8 +14942,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はここに用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here right now...\""
+                            ],
+                            "_original": "\\SE[2]「今はここに用事はない…」"
                         },
                         {
                             "code": 205,
@@ -14760,8 +15052,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「まずは番台の受付に行かないと…」"
-                            ]
+                                "\\SE[2]\"First, I need to check in at the front counter...\""
+                            ],
+                            "_original": "\\SE[2]「まずは番台の受付に行かないと…」"
                         },
                         {
                             "code": 205,
@@ -14911,8 +15204,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「まずは着替えないと…」"
-                            ]
+                                "\\SE[2]\"First, I need to get changed...\""
+                            ],
+                            "_original": "\\SE[2]「まずは着替えないと…」"
                         },
                         {
                             "code": 205,

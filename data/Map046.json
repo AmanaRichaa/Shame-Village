@@ -2434,15 +2434,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「あ、2人で来てくれたんだ～！」"
-                            ]
+                                "\\SE[1]\"Oh, you came together～!\""
+                            ],
+                            "_original": "\\SE[1]「あ、2人で来てくれたんだ～！」"
                         },
                         {
                             "code": 101,
@@ -2459,8 +2461,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ちょっと寄ってみました」"
-                            ]
+                                "\\SE[2]\"We just thought we'd drop by.\""
+                            ],
+                            "_original": "\\SE[2]「ちょっと寄ってみました」"
                         },
                         {
                             "code": 101,
@@ -2470,15 +2473,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「ちょうどよかった～、いおりちゃんにも話があるんだよね～」"
-                            ]
+                                "\\SE[3]\"Perfect timing～. I've got something to talk to Iori-chan\nabout too～.\""
+                            ],
+                            "_original": "\\SE[3]「ちょうどよかった～、いおりちゃんにも話があるんだよね～」"
                         },
                         {
                             "code": 101,
@@ -2495,8 +2500,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いおりに？」"
-                            ]
+                                "\\SE[2]\"To Iori?\""
+                            ],
+                            "_original": "\\SE[2]「いおりに？」"
                         },
                         {
                             "code": 101,
@@ -2506,15 +2512,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「うん、せっかくだから聞いてみてよ～」"
-                            ]
+                                "\\SE[1]\"Yup. Since you're here, you should hear it too～.\""
+                            ],
+                            "_original": "\\SE[1]「うん、せっかくだから聞いてみてよ～」"
                         },
                         {
                             "code": 0,
@@ -2672,15 +2680,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「今日は本当にありがとうね～」"
-                            ]
+                                "\\SE[3]\"Thanks so much for today～\""
+                            ],
+                            "_original": "\\SE[3]「今日は本当にありがとうね～」"
                         },
                         {
                             "code": 101,
@@ -2697,8 +2707,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「色々ありましたけど……」"
-                            ]
+                                "\\SE[2]\"A lot happened, but......\""
+                            ],
+                            "_original": "\\SE[2]「色々ありましたけど……」"
                         },
                         {
                             "code": 101,
@@ -2708,15 +2719,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「あはは～、また手伝いに来てよ～」"
-                            ]
+                                "\\SE[1]\"Ahaha～, come help out again sometime～\""
+                            ],
+                            "_original": "\\SE[1]「あはは～、また手伝いに来てよ～」"
                         },
                         {
                             "code": 101,
@@ -2733,8 +2746,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「また全裸はないですよね……」"
-                            ]
+                                "\\SE[2]\"I won't have to be naked again, right......?\""
+                            ],
+                            "_original": "\\SE[2]「また全裸はないですよね……」"
                         },
                         {
                             "code": 101,
@@ -2744,15 +2758,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「さあ～どうかな～？」"
-                            ]
+                                "\\SE[1]\"Hmm～ who knows～?\""
+                            ],
+                            "_original": "\\SE[1]「さあ～どうかな～？」"
                         },
                         {
                             "code": 0,
@@ -4055,15 +4071,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ちょっとずつこの村にも慣れてきたよね」"
-                            ]
+                                "\\SE[2]\"We're slowly getting used to this village, huh?\""
+                            ],
+                            "_original": "\\SE[2]「ちょっとずつこの村にも慣れてきたよね」"
                         },
                         {
                             "code": 101,
@@ -4080,8 +4098,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん、色々あったけど」"
-                            ]
+                                "\\SE[2]\"Yeah, even though a lot has happened.\""
+                            ],
+                            "_original": "\\SE[2]「うん、色々あったけど」"
                         },
                         {
                             "code": 101,
@@ -4091,15 +4110,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「あ…あはは、確かに…普段見られないところ見ちゃってる…かも…」"
-                            ]
+                                "\\SE[7]\"Ah... ahaha, true... I guess I've been seeing parts I don't\nnormally get to see...\""
+                            ],
+                            "_original": "\\SE[7]「あ…あはは、確かに…普段見られないところ見ちゃってる…かも…」"
                         },
                         {
                             "code": 101,
@@ -4109,51 +4130,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「でもさ、ちょっと悪いと思わない？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「あー、確かに、なんだかただで住まわせてもらってる感じはしてたかも」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「何かこの村で私たちにできる事ってないのかな」"
-                            ]
+                                "\\SE[2]\"But hey, don't you feel kinda bad?\""
+                            ],
+                            "_original": "\\SE[2]「でもさ、ちょっと悪いと思わない？」"
                         },
                         {
                             "code": 101,
@@ -4170,8 +4157,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うーん、何か特技があるわけじゃないからなぁ…」"
+                                "\\SE[2]\"Ah, yeah, I guess it did kinda feel like we've been living\nhere for free.\""
+                            ],
+                            "_original": "\\SE[2]「あー、確かに、なんだかただで住まわせてもらってる感じはしてたかも」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"I wonder if there's anything we can do for this village.\""
+                            ],
+                            "_original": "\\SE[2]「何かこの村で私たちにできる事ってないのかな」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Hmm, it's not like I've got any special skills...\""
+                            ],
+                            "_original": "\\SE[2]「うーん、何か特技があるわけじゃないからなぁ…」"
                         },
                         {
                             "code": 357,
@@ -4391,15 +4418,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「え～、そんな風に思ってくれてるの～？」"
-                            ]
+                                "\\SE[1]\"Ehh～, you two really feel that way～?\""
+                            ],
+                            "_original": "\\SE[1]「え～、そんな風に思ってくれてるの～？」"
                         },
                         {
                             "code": 101,
@@ -4409,15 +4438,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「嬉しいな～、それじゃよかったらうちのお店、手伝ってくれない～？」"
-                            ]
+                                "\\SE[3]\"That makes me happy～ Then if you'd like, how about helping\nout at my shop～?\""
+                            ],
+                            "_original": "\\SE[3]「嬉しいな～、それじゃよかったらうちのお店、手伝ってくれない～？」"
                         },
                         {
                             "code": 205,
@@ -4496,8 +4527,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「えっ？このカフェのお手伝いですか？」"
-                            ]
+                                "\\SE[2]\"Huh? Helping out here at the cafe?\""
+                            ],
+                            "_original": "\\SE[2]「えっ？このカフェのお手伝いですか？」"
                         },
                         {
                             "code": 101,
@@ -4507,15 +4539,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「そう～、人手が足りないなって思ってたからさ～」"
-                            ]
+                                "\\SE[1]\"Yep～, I've been thinking we're a bit short-handed～\""
+                            ],
+                            "_original": "\\SE[1]「そう～、人手が足りないなって思ってたからさ～」"
                         },
                         {
                             "code": 101,
@@ -4525,33 +4559,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「2人がいいなら是非手伝ってほしいよ～」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「もちろんお手伝いさせて下さい！」"
-                            ]
+                                "\\SE[3]\"If you two are up for it, I'd really love the help～\""
+                            ],
+                            "_original": "\\SE[3]「2人がいいなら是非手伝ってほしいよ～」"
                         },
                         {
                             "code": 101,
@@ -4568,44 +4586,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「難しい事はできないですけど…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ゆめ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「そんな事ないから安心して～？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ゆめ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3]「それじゃ早速移動しよっか～」"
-                            ]
+                                "\\SE[2]\"Of course, please let us help!\""
+                            ],
+                            "_original": "\\SE[2]「もちろんお手伝いさせて下さい！」"
                         },
                         {
                             "code": 101,
@@ -4622,8 +4605,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「どこかに行くんですか？」"
-                            ]
+                                "\\SE[2]\"We can't do anything too difficult, though...\""
+                            ],
+                            "_original": "\\SE[2]「難しい事はできないですけど…」"
                         },
                         {
                             "code": 101,
@@ -4633,15 +4617,76 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Don't worry, it won't be like that～\""
+                            ],
+                            "_original": "\\SE[1]「そんな事ないから安心して～？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3]\"Then let's head over right away～\""
+                            ],
+                            "_original": "\\SE[3]「それじゃ早速移動しよっか～」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「うん～、近くで作業するからちょっと待ってて～」"
-                            ]
+                                "\\SE[2]\"Are we going somewhere?\""
+                            ],
+                            "_original": "\\SE[2]「どこかに行くんですか？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Mm-hmm～, we'll be working nearby, so wait here a sec～\""
+                            ],
+                            "_original": "\\SE[1]「うん～、近くで作業するからちょっと待ってて～」"
                         },
                         {
                             "code": 357,
@@ -4734,15 +4779,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「私、カフェでアルバイトしたいなって思ってたんだ」"
-                            ]
+                                "\\SE[2]\"I always kind of wanted to work part-time at a cafe.\""
+                            ],
+                            "_original": "\\SE[2]「私、カフェでアルバイトしたいなって思ってたんだ」"
                         },
                         {
                             "code": 101,
@@ -4752,15 +4799,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「まさかこんな形で夢がかなうなんて！」"
-                            ]
+                                "\\SE[5]\"I can't believe my dream's coming true like this!\""
+                            ],
+                            "_original": "\\SE[5]「まさかこんな形で夢がかなうなんて！」"
                         },
                         {
                             "code": 101,
@@ -4777,8 +4826,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](いおり、可愛らしい夢があったんだな…)"
-                            ]
+                                "\\SE[1](So Iori had such a cute dream...)"
+                            ],
+                            "_original": "\\SE[1](いおり、可愛らしい夢があったんだな…)"
                         },
                         {
                             "code": 357,
@@ -4871,15 +4921,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「お待たせ～じゃあ今から手伝ってくれる？ついてきて～」"
-                            ]
+                                "\\SE[1]\"Sorry for the wait～ So, ready to help out now? Follow me～\""
+                            ],
+                            "_original": "\\SE[1]「お待たせ～じゃあ今から手伝ってくれる？ついてきて～」"
                         },
                         {
                             "code": 101,
@@ -4896,8 +4948,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](この村唯一の雑貨屋兼カフェ、『SHAME』の店長のゆめさん)"
-                            ]
+                                "\\SE[1](Yume-san, the manager of \"SHAME,\" the village's only\ngeneral store and cafe.)"
+                            ],
+                            "_original": "\\SE[1](この村唯一の雑貨屋兼カフェ、『SHAME』の店長のゆめさん)"
                         },
                         {
                             "code": 101,
@@ -4914,8 +4967,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](皆によくしてもらってるんだ、頑張って恩返ししなくちゃな！)"
-                            ]
+                                "\\SE[1](Everyone's been so good to us. I've gotta do my best to pay\nthem back!)"
+                            ],
+                            "_original": "\\SE[1](皆によくしてもらってるんだ、頑張って恩返ししなくちゃな！)"
                         },
                         {
                             "code": 357,
@@ -5064,10 +5118,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "ゆめについていき、南の川へ向かう",
+                                    "destination": "Follow Yume and head to the southern river.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "ゆめについていき、南の川へ向かう"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -5275,21 +5336,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "いおりに話しかけますか？"
-                            ]
+                                "Talk to Iori?"
+                            ],
+                            "_original": "いおりに話しかけますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "いおりに話しかける",
-                                    "いおりに話しかけない"
+                                    "Talk to Iori",
+                                    "Don't talk to Iori"
                                 ],
                                 1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "いおりに話しかける",
+                                "いおりに話しかけない"
                             ]
                         },
                         {
@@ -5481,15 +5547,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ねえ、このカフェ居心地よくない？」"
-                            ]
+                                "\\SE[2]\"Hey, isn't this cafe really cozy?\""
+                            ],
+                            "_original": "\\SE[2]「ねえ、このカフェ居心地よくない？」"
                         },
                         {
                             "code": 101,
@@ -5506,8 +5574,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「確かに、また来たくなるな」"
-                            ]
+                                "\\SE[2]\"Yeah, it makes me want to come back.\""
+                            ],
+                            "_original": "\\SE[2]「確かに、また来たくなるな」"
                         },
                         {
                             "code": 101,
@@ -5517,15 +5586,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「せっかくだし、もっとこの村ゆっくりしたいよね」"
-                            ]
+                                "\\SE[2]\"Since we're here anyway, I kinda want to take it easy in\nthis village a bit longer.\""
+                            ],
+                            "_original": "\\SE[2]「せっかくだし、もっとこの村ゆっくりしたいよね」"
                         },
                         {
                             "code": 0,

@@ -3687,8 +3687,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（次は西の方へ……時間がない）"
-                            ]
+                                "\\SE[5](Next, I'll head west... I'm running out of time.)"
+                            ],
+                            "_original": "\\SE[5]（次は西の方へ……時間がない）"
                         },
                         {
                             "code": 214,
@@ -3828,8 +3829,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -4015,8 +4017,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -4202,8 +4205,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -5151,8 +5155,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -5338,8 +5343,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -5525,8 +5531,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -5865,22 +5872,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "現在地：村中央部　　北：神社"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左上：小屋　    　　右上：カフェ・雑貨屋"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左下：美容院　　　　右下：公衆トイレ"
-                            ]
+                                "Current Location: Village Center North: Shrine Upper Left:\nHut Upper Right: Cafe / General Store Lower Left: Beauty\nSalon Lower Right: Public Restroom"
+                            ],
+                            "_original": "現在地：村中央部　　北：神社\n左上：小屋　    　　右上：カフェ・雑貨屋\n左下：美容院　　　　右下：公衆トイレ"
                         },
                         {
                             "code": 0,
@@ -6040,15 +6034,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「……また全裸じゃん。今度は何してるの？」"
-                            ]
+                                "\\SE[1]\"......Naked again? What are you up to this time?\""
+                            ],
+                            "_original": "\\SE[1]「……また全裸じゃん。今度は何してるの？」"
                         },
                         {
                             "code": 101,
@@ -6065,8 +6061,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「村の催しで……酒を配って回ってるんだ、受け取ってもらえる？」"
-                            ]
+                                "\\SE[6]\"It's a village event... I'm going around handing out sake.\nWould you take one?\""
+                            ],
+                            "_original": "\\SE[6]「村の催しで……酒を配って回ってるんだ、受け取ってもらえる？」"
                         },
                         {
                             "code": 101,
@@ -6076,15 +6073,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「またそういうやつ……はいはい、受け取るよ」"
-                            ]
+                                "\\SE[1]\"One of those again... Okay, okay, I'll take it.\""
+                            ],
+                            "_original": "\\SE[1]「またそういうやつ……はいはい、受け取るよ」"
                         },
                         {
                             "code": 101,
@@ -6094,15 +6093,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「……それにしてもほんとに、この村来てから何回全裸になってるんだろうね笑」"
-                            ]
+                                "\\SE[5]\"......Seriously though, how many times have you been naked\nsince we got to this village? Haha.\""
+                            ],
+                            "_original": "\\SE[5]「……それにしてもほんとに、この村来てから何回全裸になってるんだろうね笑」"
                         },
                         {
                             "code": 101,
@@ -6119,8 +6120,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（俺だって数えたくないよ……）"
-                            ]
+                                "\\SE[5](I don't even want to count...)"
+                            ],
+                            "_original": "\\SE[5]（俺だって数えたくないよ……）"
                         },
                         {
                             "code": 121,
@@ -6346,15 +6348,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「もう渡したって。……あ、なんか揺れてる笑」"
-                            ]
+                                "\\SE[2]\"I already gave it to you. ...Oh, something's swaying,\nhaha.\""
+                            ],
+                            "_original": "\\SE[2]「もう渡したって。……あ、なんか揺れてる笑」"
                         },
                         {
                             "code": 101,
@@ -6371,8 +6375,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「見るなよ！」"
-                            ]
+                                "\\SE[6]\"Don't look!\""
+                            ],
+                            "_original": "\\SE[6]「見るなよ！」"
                         },
                         {
                             "code": 0,
@@ -6652,15 +6657,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「……またお前か。今度は何だ」"
-                            ]
+                                "\\SE[1]\"......You again. What is it this time?\""
+                            ],
+                            "_original": "\\SE[1]「……またお前か。今度は何だ」"
                         },
                         {
                             "code": 101,
@@ -6677,8 +6684,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「村の催しで……これ受け取ってもらえますか」"
-                            ]
+                                "\\SE[6]\"It's for a village event... Would you accept this?\""
+                            ],
+                            "_original": "\\SE[6]「村の催しで……これ受け取ってもらえますか」"
                         },
                         {
                             "code": 101,
@@ -6688,15 +6696,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……村の習わしか。分かった、もらっておく」"
-                            ]
+                                "\\SE[2]\"......A village custom, huh. Fine, I'll take it.\""
+                            ],
+                            "_original": "\\SE[2]「……村の習わしか。分かった、もらっておく」"
                         },
                         {
                             "code": 101,
@@ -6706,15 +6716,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「早く行け。時間がないだろう」"
-                            ]
+                                "\\SE[5]\"Hurry up and go. You don't have time, right?\""
+                            ],
+                            "_original": "\\SE[5]「早く行け。時間がないだろう」"
                         },
                         {
                             "code": 101,
@@ -6731,8 +6743,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（こういう時だけ助かる……あかねさんのドライさ）"
-                            ]
+                                "\\SE[5](Akane-san's dryness is a lifesaver at times like this...)"
+                            ],
+                            "_original": "\\SE[5]（こういう時だけ助かる……あかねさんのドライさ）"
                         },
                         {
                             "code": 121,
@@ -6958,15 +6971,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「終わってる。……止まると余計目立つぞ」"
-                            ]
+                                "\\SE[2]\"It's done. ......Standing there just makes it stand out\nmore.\""
+                            ],
+                            "_original": "\\SE[2]「終わってる。……止まると余計目立つぞ」"
                         },
                         {
                             "code": 101,
@@ -6983,8 +6998,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「っ…もう行きます…！」"
-                            ]
+                                "\\SE[6]\"Ngh... I-I'm going...!\""
+                            ],
+                            "_original": "\\SE[6]「っ…もう行きます…！」"
                         },
                         {
                             "code": 0,
@@ -7144,15 +7160,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「わ～！全裸で燗酒持ってきてくれたんだ～！」"
-                            ]
+                                "\\SE[3]\"Wow～! You brought me warm sake totally naked～!\""
+                            ],
+                            "_original": "\\SE[3]「わ～！全裸で燗酒持ってきてくれたんだ～！」"
                         },
                         {
                             "code": 101,
@@ -7169,8 +7187,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「受け取ってもらえますか……早く次に行かないといけないんで」"
-                            ]
+                                "\\SE[6]\"Could you just take it...? I need to hurry on to the next\nplace.\""
+                            ],
+                            "_original": "\\SE[6]「受け取ってもらえますか……早く次に行かないといけないんで」"
                         },
                         {
                             "code": 101,
@@ -7180,15 +7199,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「もちろんだよ～。なんか嬉しいんだよね～、こういうの」"
-                            ]
+                                "\\SE[1]\"Of course～. I dunno, stuff like this makes me kinda happy～\""
+                            ],
+                            "_original": "\\SE[1]「もちろんだよ～。なんか嬉しいんだよね～、こういうの」"
                         },
                         {
                             "code": 101,
@@ -7198,15 +7219,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「全裸で酒持ってきてくれるって……なんかすごく縁起よさそうだよね～」"
-                            ]
+                                "\\SE[3]\"Someone bringing me sake stark naked... it feels super\nlucky somehow～\""
+                            ],
+                            "_original": "\\SE[3]「全裸で酒持ってきてくれるって……なんかすごく縁起よさそうだよね～」"
                         },
                         {
                             "code": 101,
@@ -7223,8 +7246,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（どんな縁起だ）"
-                            ]
+                                "\\SE[5](Lucky how?)"
+                            ],
+                            "_original": "\\SE[5]（どんな縁起だ）"
                         },
                         {
                             "code": 121,
@@ -7450,15 +7474,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「もらったよ〜。……ぷらぷらしてて可愛いね〜」"
-                            ]
+                                "\\SE[1]\"Got 'em～. ......It's all dangly, how cute～\""
+                            ],
+                            "_original": "\\SE[1]「もらったよ〜。……ぷらぷらしてて可愛いね〜」"
                         },
                         {
                             "code": 101,
@@ -7475,8 +7501,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「か、可愛いって……！」"
-                            ]
+                                "\\SE[8]\"C-Cute...?!\""
+                            ],
+                            "_original": "\\SE[8]「か、可愛いって……！」"
                         },
                         {
                             "code": 0,
@@ -7680,8 +7707,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,

@@ -980,8 +980,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「剃毛してもらわないと…」"
-                            ]
+                                "\\SE[2]\"I have to get shaved...\""
+                            ],
+                            "_original": "\\SE[2]「剃毛してもらわないと…」"
                         },
                         {
                             "code": 205,
@@ -1211,8 +1212,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…あ、あの…すみませーん」"
-                            ]
+                                "\\SE[2]\"...U-um... excuse me～\""
+                            ],
+                            "_original": "\\SE[2]「…あ、あの…すみませーん」"
                         },
                         {
                             "code": 357,
@@ -1305,15 +1307,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…見ない顔だな」"
-                            ]
+                                "\\SE[2]\"...Haven't seen your face before.\""
+                            ],
+                            "_original": "\\SE[2]「…見ない顔だな」"
                         },
                         {
                             "code": 101,
@@ -1330,8 +1334,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、えっと…ちょっとこの村にお世話になっている」"
-                            ]
+                                "\\SE[2]\"Oh, uh... I'm staying in this village for a bit.\""
+                            ],
+                            "_original": "\\SE[2]「あ、えっと…ちょっとこの村にお世話になっている」"
                         },
                         {
                             "code": 101,
@@ -1341,15 +1346,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「あぁ、\\N[1]か、噂には聞いていた」"
-                            ]
+                                "\\SE[5]\"Ah, so you're \\N[1]. I've heard the rumors.\""
+                            ],
+                            "_original": "\\SE[5]「あぁ、\\N[1]か、噂には聞いていた」"
                         },
                         {
                             "code": 101,
@@ -1359,69 +1366,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「神技の為に剃りに来たんだろう、その、下の毛を」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「あ…え、えぇ…なんだかすみません」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「ふん、慣れたものだ、私は長い事剃毛処理をしているからな」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「別になんてことはない」"
-                            ]
+                                "\\SE[2]\"You came to get shaved for the Sacred Games, right? Your,\nuh... hair down there.\""
+                            ],
+                            "_original": "\\SE[2]「神技の為に剃りに来たんだろう、その、下の毛を」"
                         },
                         {
                             "code": 101,
@@ -1438,8 +1393,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](クールで綺麗な女性だ…そうだよな、男のあそこを見る事なんてなんとも思ってないんだ)"
-                            ]
+                                "\\SE[2]\"Ah... y-yeah... sorry about this.\""
+                            ],
+                            "_original": "\\SE[2]「あ…え、えぇ…なんだかすみません」"
                         },
                         {
                             "code": 101,
@@ -1449,15 +1405,37 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「私も忙しい、すぐに剃毛してしまおう」"
-                            ]
+                                "\\SE[5]\"Hmph. I'm used to it. I've been doing shaving work for a\nlong time.\""
+                            ],
+                            "_original": "\\SE[5]「ふん、慣れたものだ、私は長い事剃毛処理をしているからな」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"It's no big deal.\""
+                            ],
+                            "_original": "\\SE[2]「別になんてことはない」"
                         },
                         {
                             "code": 101,
@@ -1474,8 +1452,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「わ、分かりました！」"
-                            ]
+                                "\\SE[1](She's a cool, beautiful woman... Right, seeing a guy's\nprivates doesn't mean a thing to her.)"
+                            ],
+                            "_original": "\\SE[1](クールで綺麗な女性だ…そうだよな、男のあそこを見る事なんてなんとも思ってないんだ)"
                         },
                         {
                             "code": 101,
@@ -1485,15 +1464,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「そこの真ん中の青い椅子に座っていてくれ」"
-                            ]
+                                "\\SE[2]\"I'm busy too. Let's get you shaved right away.\""
+                            ],
+                            "_original": "\\SE[2]「私も忙しい、すぐに剃毛してしまおう」"
                         },
                         {
                             "code": 101,
@@ -1503,15 +1484,56 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「私は準備をしてしまう」"
-                            ]
+                                "\\SE[2]\"O-okay!\""
+                            ],
+                            "_original": "\\SE[2]「わ、分かりました！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Sit in the blue chair there in the middle.\""
+                            ],
+                            "_original": "\\SE[2]「そこの真ん中の青い椅子に座っていてくれ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"I'll get things ready.\""
+                            ],
+                            "_original": "\\SE[2]「私は準備をしてしまう」"
                         },
                         {
                             "code": 357,
@@ -1683,8 +1705,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](い、行っちゃった、でも知らない女の人にあそこの毛を剃られるなんて…)"
-                            ]
+                                "\\SE[1](Sh-she left... but having some woman I don't know shave my\npubes...)"
+                            ],
+                            "_original": "\\SE[1](い、行っちゃった、でも知らない女の人にあそこの毛を剃られるなんて…)"
                         },
                         {
                             "code": 101,
@@ -1701,8 +1724,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](…変な気持ちになっちゃだめだっ)"
-                            ]
+                                "\\SE[1](...I can't start getting weird feelings!)"
+                            ],
+                            "_original": "\\SE[1](…変な気持ちになっちゃだめだっ)"
                         },
                         {
                             "code": 101,
@@ -1719,8 +1743,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](体が変に反応してしまったらそれこそ失礼にあたるぞ…）"
-                            ]
+                                "\\SE[1](If my body reacts strangely, that'd be seriously rude to\nher...)"
+                            ],
+                            "_original": "\\SE[1](体が変に反応してしまったらそれこそ失礼にあたるぞ…）"
                         },
                         {
                             "code": 117,
@@ -2136,15 +2161,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「準備できたぞ…って…その状態じゃ剃れないだろう」"
-                            ]
+                                "\\SE[7]\"I'm ready... wait... I can't shave you like that.\""
+                            ],
+                            "_original": "\\SE[7]「準備できたぞ…って…その状態じゃ剃れないだろう」"
                         },
                         {
                             "code": 101,
@@ -2154,15 +2181,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…全部脱いで横になってくれ」"
-                            ]
+                                "\\SE[2]\"...Strip everything off and lie down.\""
+                            ],
+                            "_original": "\\SE[2]「…全部脱いで横になってくれ」"
                         },
                         {
                             "code": 101,
@@ -2179,8 +2208,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「わ、分かりました…っ…！」"
-                            ]
+                                "\\SE[2]\"O-Okay...!\""
+                            ],
+                            "_original": "\\SE[2]「わ、分かりました…っ…！」"
                         },
                         {
                             "code": 357,
@@ -2256,15 +2286,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…では剃毛処理を始める」"
-                            ]
+                                "\"...Then I'll begin the shaving.\""
+                            ],
+                            "_original": "「…では剃毛処理を始める」"
                         },
                         {
                             "code": 357,
@@ -2300,8 +2332,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お、お願いします…」"
-                            ]
+                                "\"P-Please go ahead...\""
+                            ],
+                            "_original": "「お、お願いします…」"
                         },
                         {
                             "code": 101,
@@ -2318,8 +2351,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(手際がいいな…やっぱり言ってた通り慣れてるんだろう)"
-                            ]
+                                "(She's really efficient... I guess she's used to this, just\nlike she said.)"
+                            ],
+                            "_original": "(手際がいいな…やっぱり言ってた通り慣れてるんだろう)"
                         },
                         {
                             "code": 101,
@@ -2336,8 +2370,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「って…うわっ！」"
-                            ]
+                                "\"Wait... whoa!\""
+                            ],
+                            "_original": "「って…うわっ！」"
                         },
                         {
                             "code": 231,
@@ -2363,15 +2398,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「暴れるな、クリームを塗らなければカミソリ負けしてしまうぞ」"
-                            ]
+                                "\"Hold still. If I don't put cream on, you'll get razor\nburn.\""
+                            ],
+                            "_original": "「暴れるな、クリームを塗らなければカミソリ負けしてしまうぞ」"
                         },
                         {
                             "code": 101,
@@ -2388,8 +2425,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ、ごめんなさい、慣れてなくて…」"
-                            ]
+                                "\"Ah, sorry, I'm just not used to this...\""
+                            ],
+                            "_original": "「あ、ごめんなさい、慣れてなくて…」"
                         },
                         {
                             "code": 231,
@@ -2422,8 +2460,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…ふぁ…っ」"
-                            ]
+                                "\"Ah... fwah...\""
+                            ],
+                            "_original": "「あ…ふぁ…っ」"
                         },
                         {
                             "code": 101,
@@ -2433,33 +2472,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…いちいち声を出すな」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「ご、ごめんなさいっ！！」"
-                            ]
+                                "\"...Stop making noises every time.\""
+                            ],
+                            "_original": "「…いちいち声を出すな」"
                         },
                         {
                             "code": 101,
@@ -2476,8 +2499,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(ふわふわのクリームが俺のあそこの周りに塗られていく)"
-                            ]
+                                "\"S-Sorry!!\""
+                            ],
+                            "_original": "「ご、ごめんなさいっ！！」"
                         },
                         {
                             "code": 101,
@@ -2494,8 +2518,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(く…ダメだ、これは神技の為の準備なんだ！)"
-                            ]
+                                "(Fluffy cream is being spread all around my privates.)"
+                            ],
+                            "_original": "(ふわふわのクリームが俺のあそこの周りに塗られていく)"
                         },
                         {
                             "code": 101,
@@ -2512,8 +2537,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(不埒な考えを持っていたらこの人にも迷惑が掛かってしまう…)"
-                            ]
+                                "(Ngh... No, this is preparation for the Sacred Games!)"
+                            ],
+                            "_original": "(く…ダメだ、これは神技の為の準備なんだ！)"
                         },
                         {
                             "code": 101,
@@ -2530,8 +2556,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(冷静に…冷静に…素数を数えよう)"
+                                "(If I start having dirty thoughts, I'll just cause trouble\nfor her too...)"
+                            ],
+                            "_original": "(不埒な考えを持っていたらこの人にも迷惑が掛かってしまう…)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(Stay calm... stay calm... let's count prime numbers.)"
+                            ],
+                            "_original": "(冷静に…冷静に…素数を数えよう)"
                         },
                         {
                             "code": 231,
@@ -2557,8 +2603,9 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
@@ -2582,8 +2629,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…？あれ、どうしたんですか？クリームは塗り終わった…」"
-                            ]
+                                "\"...? Huh, what's wrong? You're done with the cream...\""
+                            ],
+                            "_original": "「…？あれ、どうしたんですか？クリームは塗り終わった…」"
                         },
                         {
                             "code": 101,
@@ -2593,15 +2641,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「わ、わかっている、ちょっと考え事をしていただけだっ」"
-                            ]
+                                "\"I-I know that. I was just thinking about something.\""
+                            ],
+                            "_original": "「わ、わかっている、ちょっと考え事をしていただけだっ」"
                         },
                         {
                             "code": 101,
@@ -2629,15 +2679,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「大分陰毛が長い、最初は不要な部分をカットしていく」"
-                            ]
+                                "\"Your pubic hair is pretty long. First I'll trim off the\nexcess.\""
+                            ],
+                            "_original": "「大分陰毛が長い、最初は不要な部分をカットしていく」"
                         },
                         {
                             "code": 101,
@@ -2647,33 +2699,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…動くと大事な部分にまで傷がついてしまうからな」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「ひっ…わ、分かりました…」"
-                            ]
+                                "\"...If you move, I'll end up nicking something important.\""
+                            ],
+                            "_original": "「…動くと大事な部分にまで傷がついてしまうからな」"
                         },
                         {
                             "code": 101,
@@ -2690,26 +2726,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…うっ…は…あぁ…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「…だからいちいち声を漏らすなっ…」"
-                            ]
+                                "\"Eek... O-Okay...\""
+                            ],
+                            "_original": "「ひっ…わ、分かりました…」"
                         },
                         {
                             "code": 101,
@@ -2726,8 +2745,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「す、すみませ…」"
-                            ]
+                                "\"...Ugh... hah... aah...\""
+                            ],
+                            "_original": "「…うっ…は…あぁ…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"...I told you to stop moaning every time...\""
+                            ],
+                            "_original": "「…だからいちいち声を漏らすなっ…」"
                         },
                         {
                             "code": 101,
@@ -2744,8 +2784,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(そんな事言われても…体が言う事を効かない…)"
-                            ]
+                                "\"S-Sorr...\""
+                            ],
+                            "_original": "「す、すみませ…」"
                         },
                         {
                             "code": 101,
@@ -2762,8 +2803,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(それに…この人の細い指がさっきからずっと竿の部分に当たって…)"
+                                "(Easy for her to say... my body won't listen to me...)"
+                            ],
+                            "_original": "(そんな事言われても…体が言う事を効かない…)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(Besides... her slender fingers keep brushing against my\nshaft...)"
+                            ],
+                            "_original": "(それに…この人の細い指がさっきからずっと竿の部分に当たって…)"
                         },
                         {
                             "code": 231,
@@ -2789,15 +2850,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…どうしてだ」"
-                            ]
+                                "\"...Why?\""
+                            ],
+                            "_original": "「…どうしてだ」"
                         },
                         {
                             "code": 101,
@@ -2814,8 +2877,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…はい…？」"
-                            ]
+                                "\"...Huh...?\""
+                            ],
+                            "_original": "「…はい…？」"
                         },
                         {
                             "code": 101,
@@ -2825,15 +2889,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だから…どうして…」"
-                            ]
+                                "\"I said... why...\""
+                            ],
+                            "_original": "「だから…どうして…」"
                         },
                         {
                             "code": 101,
@@ -2843,33 +2909,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…ここ、大きくしてるんだ…っ！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「あっ…ご、ごめんなさいっ！」"
-                            ]
+                                "\"...is this getting bigger...!?\""
+                            ],
+                            "_original": "「…ここ、大きくしてるんだ…っ！」"
                         },
                         {
                             "code": 101,
@@ -2886,26 +2936,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「その、緊張してるのかな、はは…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「…緊張なんてレベルじゃないぞ…」"
-                            ]
+                                "\"Ah... I-I'm sorry!\""
+                            ],
+                            "_original": "「あっ…ご、ごめんなさいっ！」"
                         },
                         {
                             "code": 101,
@@ -2922,8 +2955,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(まずい…こんな綺麗な人の前で…勃起してしまうなんて…！)"
-                            ]
+                                "\"I guess, um, I'm just nervous, haha...\""
+                            ],
+                            "_original": "「その、緊張してるのかな、はは…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"...This is way past nervous...\""
+                            ],
+                            "_original": "「…緊張なんてレベルじゃないぞ…」"
                         },
                         {
                             "code": 101,
@@ -2940,8 +2994,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(恥ずかしくて穴があったら入りたいよ)"
-                            ]
+                                "(Crap... getting a boner in front of such a beautiful\nwoman...!)"
+                            ],
+                            "_original": "(まずい…こんな綺麗な人の前で…勃起してしまうなんて…！)"
                         },
                         {
                             "code": 101,
@@ -2958,26 +3013,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(でももう処理も始まってしまってるし、ここは冷静に、鎮めるしかない…)"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「…つ、次は…カミソリで細かい毛を剃毛していくからな」"
-                            ]
+                                "(I'm so embarrassed I want to crawl into a hole and die.)"
+                            ],
+                            "_original": "(恥ずかしくて穴があったら入りたいよ)"
                         },
                         {
                             "code": 101,
@@ -2994,8 +3032,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お願い…します…」"
+                                "(But she's already started, so all I can do is stay calm and\nsettle down...)"
+                            ],
+                            "_original": "(でももう処理も始まってしまってるし、ここは冷静に、鎮めるしかない…)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"...N-Next... I'll shave off the fine hairs with the razor.\""
+                            ],
+                            "_original": "「…つ、次は…カミソリで細かい毛を剃毛していくからな」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"Please... go ahead...\""
+                            ],
+                            "_original": "「お願い…します…」"
                         },
                         {
                             "code": 250,
@@ -3024,8 +3102,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(…どうしたんだろ、この人…)"
-                            ]
+                                "(...What's up with her...?)"
+                            ],
+                            "_original": "(…どうしたんだろ、この人…)"
                         },
                         {
                             "code": 101,
@@ -3042,8 +3121,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(始めた時よりも顔が赤い、それになんか集中力がないような)"
-                            ]
+                                "(Her face is redder than when she started, and she seems\nkind of distracted.)"
+                            ],
+                            "_original": "(始めた時よりも顔が赤い、それになんか集中力がないような)"
                         },
                         {
                             "code": 231,
@@ -3069,15 +3149,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…ええいっ…邪魔だっ…」"
-                            ]
+                                "\"...Argh... it's in the way...!\""
+                            ],
+                            "_original": "「…ええいっ…邪魔だっ…」"
                         },
                         {
                             "code": 101,
@@ -3094,8 +3176,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅっ！」"
-                            ]
+                                "\"Owh!\""
+                            ],
+                            "_original": "「あぅっ！」"
                         },
                         {
                             "code": 101,
@@ -3105,33 +3188,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…すまない、だが…その…ど、どうにかできないのか？大きすぎて…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「す、すぐに抑えますから！」"
-                            ]
+                                "\"...Sorry, but... um... c-can't you do something about it?\nIt's too big...\""
+                            ],
+                            "_original": "「…すまない、だが…その…ど、どうにかできないのか？大きすぎて…」"
                         },
                         {
                             "code": 101,
@@ -3148,8 +3215,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(びっくりしちゃった…まさか竿を叩かれるなんて…)"
-                            ]
+                                "\"I-I'll get it down right away!\""
+                            ],
+                            "_original": "「す、すぐに抑えますから！」"
                         },
                         {
                             "code": 101,
@@ -3166,8 +3234,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(ジンジンしてまだ熱くなってる、くぅ…早く収まれ…！)"
-                            ]
+                                "(That startled me... I never thought she'd smack my\nshaft...)"
+                            ],
+                            "_original": "(びっくりしちゃった…まさか竿を叩かれるなんて…)"
                         },
                         {
                             "code": 101,
@@ -3177,15 +3246,36 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…もういい、こういう場面も何度も私は経験している」"
-                            ]
+                                "(It's throbbing and still hot. Ngh... calm down already...!)"
+                            ],
+                            "_original": "(ジンジンしてまだ熱くなってる、くぅ…早く収まれ…！)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"...Forget it. I've dealt with this kind of situation plenty\nof times.\""
+                            ],
+                            "_original": "「…もういい、こういう場面も何度も私は経験している」"
                         },
                         {
                             "code": 231,
@@ -3211,15 +3301,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いちいち騒ぐようなものでもないからな、気にせず続ける」"
-                            ]
+                                "\"It's nothing worth making a fuss over. I'll just keep\ngoing.\""
+                            ],
+                            "_original": "「いちいち騒ぐようなものでもないからな、気にせず続ける」"
                         },
                         {
                             "code": 101,
@@ -3236,8 +3328,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うぅ…すみません…」"
-                            ]
+                                "\"Uuu... I'm sorry...\""
+                            ],
+                            "_original": "「うぅ…すみません…」"
                         },
                         {
                             "code": 101,
@@ -3254,8 +3347,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(恥ずかしすぎる…どうしていう事を聞いてくれないんだ)"
-                            ]
+                                "(This is way too embarrassing... why won't it listen to me?)"
+                            ],
+                            "_original": "(恥ずかしすぎる…どうしていう事を聞いてくれないんだ)"
                         },
                         {
                             "code": 101,
@@ -3272,8 +3366,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(あれ…でもこの人…さっきから俺のを…)"
-                            ]
+                                "(Huh... but this woman... she keeps looking at my...)"
+                            ],
+                            "_original": "(あれ…でもこの人…さっきから俺のを…)"
                         },
                         {
                             "code": 101,
@@ -3283,8 +3378,9 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
@@ -3308,8 +3404,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(チラチラ竿の部分を見ている気がする…)"
-                            ]
+                                "(I feel like she keeps sneaking glances at my shaft...)"
+                            ],
+                            "_original": "(チラチラ竿の部分を見ている気がする…)"
                         },
                         {
                             "code": 101,
@@ -3326,8 +3423,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あの、もしかして恥ずかしいですか…？」"
-                            ]
+                                "\"Um, are you maybe embarrassed...?\""
+                            ],
+                            "_original": "「あの、もしかして恥ずかしいですか…？」"
                         },
                         {
                             "code": 231,
@@ -3353,15 +3451,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…！なっ！そ、そんなわけないだろう！」"
-                            ]
+                                "\"...! Wha―! O-of course not!\""
+                            ],
+                            "_original": "「…！なっ！そ、そんなわけないだろう！」"
                         },
                         {
                             "code": 101,
@@ -3371,15 +3471,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「おちんちんなんて何本も見ているんだ！」"
-                            ]
+                                "\"I've seen plenty of willies before!\""
+                            ],
+                            "_original": "「おちんちんなんて何本も見ているんだ！」"
                         },
                         {
                             "code": 101,
@@ -3389,15 +3491,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「恥ずかしい気持ちなど…とうに忘れた…！」"
-                            ]
+                                "\"I forgot what embarrassment was... a long time ago...!\""
+                            ],
+                            "_original": "「恥ずかしい気持ちなど…とうに忘れた…！」"
                         },
                         {
                             "code": 231,
@@ -3430,8 +3534,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そ、それならよかったです…」"
-                            ]
+                                "\"I-I'm glad to hear it, then...\""
+                            ],
+                            "_original": "「そ、それならよかったです…」"
                         },
                         {
                             "code": 101,
@@ -3441,15 +3546,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「……よし、では最後の仕上げだ」"
-                            ]
+                                "\"......Right, now for the finishing touch.\""
+                            ],
+                            "_original": "「……よし、では最後の仕上げだ」"
                         },
                         {
                             "code": 101,
@@ -3459,15 +3566,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「カミソリで剃毛していく」"
-                            ]
+                                "\"I'm going to shave you with a razor.\""
+                            ],
+                            "_original": "「カミソリで剃毛していく」"
                         },
                         {
                             "code": 101,
@@ -3477,15 +3586,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ここは本当に危険だから絶対に動くんじゃないぞ」"
-                            ]
+                                "\"This part's really dangerous, so don't you dare move.\""
+                            ],
+                            "_original": "「ここは本当に危険だから絶対に動くんじゃないぞ」"
                         },
                         {
                             "code": 101,
@@ -3502,8 +3613,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「分かりました…」"
-                            ]
+                                "\"Understood...\""
+                            ],
+                            "_original": "「分かりました…」"
                         },
                         {
                             "code": 250,
@@ -3532,8 +3644,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(ま、またクリームを塗りなおしてる…)"
-                            ]
+                                "(Sh-she's putting the cream on again...)"
+                            ],
+                            "_original": "(ま、またクリームを塗りなおしてる…)"
                         },
                         {
                             "code": 101,
@@ -3550,8 +3663,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(こんな綺麗な人が…俺の竿の周りを指でなぞって…)"
-                            ]
+                                "(A woman this beautiful... tracing her fingers around my\nshaft...)"
+                            ],
+                            "_original": "(こんな綺麗な人が…俺の竿の周りを指でなぞって…)"
                         },
                         {
                             "code": 101,
@@ -3568,8 +3682,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(うぅ、考えちゃだめって思えば思うほど意識してしまうっ！！)"
-                            ]
+                                "(Ugh, the harder I try not to think about it, the more I\nnotice it!!)"
+                            ],
+                            "_original": "(うぅ、考えちゃだめって思えば思うほど意識してしまうっ！！)"
                         },
                         {
                             "code": 231,
@@ -3595,15 +3710,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「……はぁ…何か…垂れてきてるぞ」"
-                            ]
+                                "\"......Hah... Something's... dripping out.\""
+                            ],
+                            "_original": "「……はぁ…何か…垂れてきてるぞ」"
                         },
                         {
                             "code": 101,
@@ -3620,8 +3737,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「え…あぁっ！？こ、これは違うんです！」"
-                            ]
+                                "\"Huh... Aah?! Th-this isn't what it looks like!\""
+                            ],
+                            "_original": "「え…あぁっ！？こ、これは違うんです！」"
                         },
                         {
                             "code": 101,
@@ -3631,33 +3749,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…おかしな事を考えるんじゃない…！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「うぅ…すみません、すみません…」"
-                            ]
+                                "\"...Stop thinking weird thoughts...!\""
+                            ],
+                            "_original": "「…おかしな事を考えるんじゃない…！」"
                         },
                         {
                             "code": 101,
@@ -3674,8 +3776,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(勃起して謝るなんて…恥ずかしすぎてもう消えたい…)"
+                                "\"Ugh... I'm sorry, I'm sorry...\""
+                            ],
+                            "_original": "「うぅ…すみません、すみません…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(Apologizing with a hard-on... This is so embarrassing I\njust want to vanish...)"
+                            ],
+                            "_original": "(勃起して謝るなんて…恥ずかしすぎてもう消えたい…)"
                         },
                         {
                             "code": 231,
@@ -3701,15 +3823,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…もう少しだ」"
-                            ]
+                                "\"...Almost done.\""
+                            ],
+                            "_original": "「…もう少しだ」"
                         },
                         {
                             "code": 101,
@@ -3726,8 +3850,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はい…」"
-                            ]
+                                "\"Okay...\""
+                            ],
+                            "_original": "「はい…」"
                         },
                         {
                             "code": 250,
@@ -3756,8 +3881,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(我慢しろ…我慢しろ俺…)"
-                            ]
+                                "(Hold it in... Hold it in, me...)"
+                            ],
+                            "_original": "(我慢しろ…我慢しろ俺…)"
                         },
                         {
                             "code": 101,
@@ -3774,8 +3900,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(でも…指が細くて柔らかい…竿や玉にちょんちょん当たる刺激が気持ちいい…)"
-                            ]
+                                "(But... her fingers are so slender and soft... the way they\nkeep brushing my shaft and balls feels so good...)"
+                            ],
+                            "_original": "(でも…指が細くて柔らかい…竿や玉にちょんちょん当たる刺激が気持ちいい…)"
                         },
                         {
                             "code": 101,
@@ -3792,8 +3919,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(これじゃ俺、ホントの変態じゃないか…)"
-                            ]
+                                "(At this rate I'm a total pervert...)"
+                            ],
+                            "_original": "(これじゃ俺、ホントの変態じゃないか…)"
                         },
                         {
                             "code": 101,
@@ -3810,8 +3938,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(この人が真剣に剃毛してくれてるのに…)"
-                            ]
+                                "(And she's taking her shaving so seriously, too...)"
+                            ],
+                            "_original": "(この人が真剣に剃毛してくれてるのに…)"
                         },
                         {
                             "code": 101,
@@ -3821,8 +3950,9 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
@@ -3846,8 +3976,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(なんだろ…やっぱり耳まで真っ赤になってる)"
-                            ]
+                                "(What is it... she really has gone red all the way to her\nears.)"
+                            ],
+                            "_original": "(なんだろ…やっぱり耳まで真っ赤になってる)"
                         },
                         {
                             "code": 101,
@@ -3864,8 +3995,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(慣れてるって言ってたけど…男の人のあそこを見るのが恥ずかしいのかな…)"
-                            ]
+                                "(She said she was used to it... but maybe looking at a guy's\nprivates embarrasses her...)"
+                            ],
+                            "_original": "(慣れてるって言ってたけど…男の人のあそこを見るのが恥ずかしいのかな…)"
                         },
                         {
                             "code": 101,
@@ -3882,8 +4014,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(こんな手慣れてない人にいじられてるって思うだけで…)"
-                            ]
+                                "(Just thinking that someone this inexperienced is touching\nme down there...)"
+                            ],
+                            "_original": "(こんな手慣れてない人にいじられてるって思うだけで…)"
                         },
                         {
                             "code": 101,
@@ -3900,8 +4033,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(変なものがこみあげてくる…ダメだ…っ…)"
-                            ]
+                                "(Something weird is welling up... No... don't...)"
+                            ],
+                            "_original": "(変なものがこみあげてくる…ダメだ…っ…)"
                         },
                         {
                             "code": 231,
@@ -3927,15 +4061,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…よし、剃毛完了」"
-                            ]
+                                "\"...Right, shaving complete.\""
+                            ],
+                            "_original": "「…よし、剃毛完了」"
                         },
                         {
                             "code": 101,
@@ -3945,15 +4081,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「まったく、一体何を考えてこんなに大きくしたんだ」"
-                            ]
+                                "\"Honestly, what on earth were you thinking about to get this\nbig?\""
+                            ],
+                            "_original": "「まったく、一体何を考えてこんなに大きくしたんだ」"
                         },
                         {
                             "code": 101,
@@ -3970,8 +4108,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぐっ！？ま、待って…出…っ！」"
-                            ]
+                                "\"Hngh?! W-wait... I'm cumm―!\""
+                            ],
+                            "_original": "「はぐっ！？ま、待って…出…っ！」"
                         },
                         {
                             "code": 231,
@@ -4014,15 +4153,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えっ…？きゃぁぁぁっ！」"
-                            ]
+                                "\"Huh...? Kyaaaaah!\""
+                            ],
+                            "_original": "「えっ…？きゃぁぁぁっ！」"
                         },
                         {
                             "code": 101,
@@ -4039,8 +4180,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う”っ！あぐっ！止まんないっ…！」"
-                            ]
+                                "\"Ngh! Agh! It won't stop...!\""
+                            ],
+                            "_original": "「う”っ！あぐっ！止まんないっ…！」"
                         },
                         {
                             "code": 231,
@@ -4066,15 +4208,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う、うそ…射精…しちゃった…？」"
-                            ]
+                                "\"N-no way... did you just... cum...?\""
+                            ],
+                            "_original": "「う、うそ…射精…しちゃった…？」"
                         },
                         {
                             "code": 101,
@@ -4091,8 +4235,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…ご、ごめんなさいっ…」"
-                            ]
+                                "\"...I-I'm so sorry...\""
+                            ],
+                            "_original": "「…ご、ごめんなさいっ…」"
                         },
                         {
                             "code": 231,
@@ -4118,15 +4263,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…次からは自分でコントロールしてくれ…」"
-                            ]
+                                "\"...Keep yourself under control next time...\""
+                            ],
+                            "_original": "「…次からは自分でコントロールしてくれ…」"
                         },
                         {
                             "code": 101,
@@ -4136,51 +4283,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こ、こっちも驚いてしまうからな…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「はい…本当に…すみません…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「…仕方ない、拭いてやるからじっとしてな」"
-                            ]
+                                "\"I-it startles me too, you know...\""
+                            ],
+                            "_original": "「こ、こっちも驚いてしまうからな…」"
                         },
                         {
                             "code": 101,
@@ -4197,8 +4310,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！自分で拭きますからっ！」"
-                            ]
+                                "\"Yes... I'm really... sorry...\""
+                            ],
+                            "_original": "「はい…本当に…すみません…」"
                         },
                         {
                             "code": 101,
@@ -4208,33 +4322,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…これも仕事だ、動くんじゃない」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「全て綺麗にするまでが剃毛だからな」"
-                            ]
+                                "\"...Can't be helped. I'll wipe you off, so stay still.\""
+                            ],
+                            "_original": "「…仕方ない、拭いてやるからじっとしてな」"
                         },
                         {
                             "code": 101,
@@ -4251,8 +4349,49 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(うぅ…飛び散った精子の後片付けまでさせてしまうなんて…)"
-                            ]
+                                "\"Ah! I can wipe it myself!\""
+                            ],
+                            "_original": "「あっ！自分で拭きますからっ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"...This is part of the job. Don't move.\""
+                            ],
+                            "_original": "「…これも仕事だ、動くんじゃない」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"A shave isn't done until everything's clean.\""
+                            ],
+                            "_original": "「全て綺麗にするまでが剃毛だからな」"
                         },
                         {
                             "code": 101,
@@ -4269,8 +4408,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(どれだけ興奮したんだって思われてるに違いない…)"
-                            ]
+                                "(Ugh... I'm even making her clean up the cum I sprayed\neverywhere...)"
+                            ],
+                            "_original": "(うぅ…飛び散った精子の後片付けまでさせてしまうなんて…)"
                         },
                         {
                             "code": 101,
@@ -4287,8 +4427,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(変態って思われちゃったかな、最悪だ…)"
+                                "(She must be wondering just how turned on I got...)"
+                            ],
+                            "_original": "(どれだけ興奮したんだって思われてるに違いない…)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(She probably thinks I'm a pervert now. This is the\nworst...)"
+                            ],
+                            "_original": "(変態って思われちゃったかな、最悪だ…)"
                         },
                         {
                             "code": 122,
@@ -4384,8 +4544,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あの…えっと、料金は…」"
-                            ]
+                                "\\SE[2]\"Um... so, about the fee...\""
+                            ],
+                            "_original": "\\SE[2]「あの…えっと、料金は…」"
                         },
                         {
                             "code": 357,
@@ -4478,15 +4639,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「必要ない、もう村長からもらっているからな」"
-                            ]
+                                "\\SE[5]\"Not necessary. I've already been paid by the Village\nChief.\""
+                            ],
+                            "_original": "\\SE[5]「必要ない、もう村長からもらっているからな」"
                         },
                         {
                             "code": 101,
@@ -4503,8 +4666,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「えぇ、そんな…じゃあこれは迷惑料として受け取っておいてください！」"
-                            ]
+                                "\\SE[2]\"Eh, but... then please take this as compensation for the\ntrouble!\""
+                            ],
+                            "_original": "\\SE[2]「えぇ、そんな…じゃあこれは迷惑料として受け取っておいてください！」"
                         },
                         {
                             "code": 101,
@@ -4514,69 +4678,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…必要ない」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「そんな…俺の精子まで処理してもらったのに…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「…ふっ…外では我慢するんだぞ？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「そうじゃないと笑われてしまうぞ」"
-                            ]
+                                "\\SE[2]\"...Not necessary.\""
+                            ],
+                            "_original": "\\SE[2]「…必要ない」"
                         },
                         {
                             "code": 101,
@@ -4593,8 +4705,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うっ…」"
-                            ]
+                                "\\SE[2]\"But... you even cleaned up my cum...\""
+                            ],
+                            "_original": "\\SE[2]「そんな…俺の精子まで処理してもらったのに…」"
                         },
                         {
                             "code": 101,
@@ -4604,15 +4717,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「刺激を受けていないのに射精する変態だと思われるからな」"
-                            ]
+                                "\\SE[2]\"...Heh... Hold it in when you're out in public, got it?\""
+                            ],
+                            "_original": "\\SE[2]「…ふっ…外では我慢するんだぞ？」"
                         },
                         {
                             "code": 101,
@@ -4622,33 +4737,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うぐっ…！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1](や、やっぱり…そんな風に思ってるんだ…！)"
-                            ]
+                                "\\SE[5]\"Otherwise people will laugh at you.\""
+                            ],
+                            "_original": "\\SE[5]「そうじゃないと笑われてしまうぞ」"
                         },
                         {
                             "code": 101,
@@ -4665,8 +4764,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](思ってなかったら出ない言葉だよ…)"
-                            ]
+                                "\\SE[2]\"Ugh...\""
+                            ],
+                            "_original": "\\SE[2]「うっ…」"
                         },
                         {
                             "code": 101,
@@ -4676,51 +4776,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…剃毛痕は痛くないか？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「あぅ…は、はい…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「…どうしたんだ？涙目になっているぞ」"
-                            ]
+                                "\\SE[1]\"They'll think you're a pervert who cums without even being\ntouched.\""
+                            ],
+                            "_original": "\\SE[1]「刺激を受けていないのに射精する変態だと思われるからな」"
                         },
                         {
                             "code": 101,
@@ -4737,26 +4803,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ…い、いえ…なんでもありませんっ！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「…？変なやつだな、射精して泣きそうになるなんて」"
-                            ]
+                                "\\SE[2]\"Urgh...!\""
+                            ],
+                            "_original": "\\SE[2]「うぐっ…！」"
                         },
                         {
                             "code": 101,
@@ -4773,8 +4822,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「う、うぅっ！し、失礼します！！」"
-                            ]
+                                "\\SE[1](I-I knew it... That's what she thinks of me...!)"
+                            ],
+                            "_original": "\\SE[1](や、やっぱり…そんな風に思ってるんだ…！)"
                         },
                         {
                             "code": 101,
@@ -4791,8 +4841,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](…はぁ…あんな綺麗な人の前で出してしまうなんて…)"
-                            ]
+                                "\\SE[1](She wouldn't say something like that if she didn't think\nit...)"
+                            ],
+                            "_original": "\\SE[1](思ってなかったら出ない言葉だよ…)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"...Does the shaved area hurt?\""
+                            ],
+                            "_original": "\\SE[2]「…剃毛痕は痛くないか？」"
                         },
                         {
                             "code": 101,
@@ -4809,8 +4880,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](しかも何もしてないのにっ！)"
-                            ]
+                                "\\SE[2]\"Auu... Y-Yes, I mean, no...\""
+                            ],
+                            "_original": "\\SE[2]「あぅ…は、はい…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"...What's wrong? Your eyes are tearing up.\""
+                            ],
+                            "_original": "\\SE[2]「…どうしたんだ？涙目になっているぞ」"
                         },
                         {
                             "code": 101,
@@ -4827,8 +4919,105 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](…もう合わせる顔がないよ)"
+                                "\\SE[2]\"Ah... N-No... It's nothing!\""
+                            ],
+                            "_original": "\\SE[2]「あ…い、いえ…なんでもありませんっ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"...? You're a strange one. Almost crying after you cum.\""
+                            ],
+                            "_original": "\\SE[1]「…？変なやつだな、射精して泣きそうになるなんて」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"U-Uuugh! E-Excuse me!!\""
+                            ],
+                            "_original": "\\SE[4]「う、うぅっ！し、失礼します！！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](...Haa... I came in front of such a beautiful woman...)"
+                            ],
+                            "_original": "\\SE[1](…はぁ…あんな綺麗な人の前で出してしまうなんて…)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](And she didn't even do anything!)"
+                            ],
+                            "_original": "\\SE[1](しかも何もしてないのにっ！)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](...I can never face her again.)"
+                            ],
+                            "_original": "\\SE[1](…もう合わせる顔がないよ)"
                         },
                         {
                             "code": 357,
@@ -4902,10 +5091,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "村を探索し、満足したら小屋に戻る",
+                                    "destination": "Explore the village, and return to the hut once you're satisfied.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "村を探索し、満足したら小屋に戻る"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -5199,15 +5395,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[2]「真ん中の青い椅子に座って待っていてくれ」"
-                            ]
+                                "\\SE[2]\"Sit in the blue chair in the middle and wait.\""
+                            ],
+                            "_original": "\\SE[2]「真ん中の青い椅子に座って待っていてくれ」"
                         },
                         {
                             "code": 101,
@@ -5224,8 +5422,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[2]「は、はい…」"
-                            ]
+                                "\\SE[2]\"O-Okay...\""
+                            ],
+                            "_original": "\\SE[2]「は、はい…」"
                         },
                         {
                             "code": 101,
@@ -5242,8 +5441,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（凄い威圧感だ…きっと俺のちんこの毛を剃ることなんてなんとも思ってないんだろうな）"
-                            ]
+                                "\\SE[1](She's so intimidating... Shaving my dick hair probably\nmeans nothing at all to her.)"
+                            ],
+                            "_original": "\\SE[1]（凄い威圧感だ…きっと俺のちんこの毛を剃ることなんてなんとも思ってないんだろうな）"
                         },
                         {
                             "code": 357,
@@ -5381,15 +5581,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[2]「…準備中だ…」"
-                            ]
+                                "\\SE[2]\"...I'm getting things ready...\""
+                            ],
+                            "_original": "\\SE[2]「…準備中だ…」"
                         },
                         {
                             "code": 101,
@@ -5406,8 +5608,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[2]「は、はい…」"
-                            ]
+                                "\\SE[2]\"O-Okay...\""
+                            ],
+                            "_original": "\\SE[2]「は、はい…」"
                         },
                         {
                             "code": 357,
@@ -5631,15 +5834,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…ふっ…外では我慢するんだぞ？」"
-                            ]
+                                "\\SE[2]\"...Heh... You'll hold it in when you're out in public, got\nit?\""
+                            ],
+                            "_original": "\\SE[2]「…ふっ…外では我慢するんだぞ？」"
                         },
                         {
                             "code": 101,
@@ -5649,15 +5854,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「そうじゃないと笑われてしまうぞ」"
-                            ]
+                                "\\SE[5]\"Otherwise people are gonna laugh at you.\""
+                            ],
+                            "_original": "\\SE[5]「そうじゃないと笑われてしまうぞ」"
                         },
                         {
                             "code": 101,
@@ -5674,8 +5881,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うっ…」"
-                            ]
+                                "\\SE[2]\"Ugh...\""
+                            ],
+                            "_original": "\\SE[2]「うっ…」"
                         },
                         {
                             "code": 0,

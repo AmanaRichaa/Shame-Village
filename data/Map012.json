@@ -6685,8 +6685,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「鍵が閉まっているようだ…」"
-                            ]
+                                "\\SE[2]\"Looks like it's locked...\""
+                            ],
+                            "_original": "\\SE[2]「鍵が閉まっているようだ…」"
                         },
                         {
                             "code": 117,
@@ -6789,8 +6790,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（ここが銭湯か…この村には温泉や銭湯がたくさんあるんだな）"
-                            ]
+                                "\\SE[1](So this is the bathhouse... This village sure has a lot of\nhot springs and bathhouses.)"
+                            ],
+                            "_original": "\\SE[1]（ここが銭湯か…この村には温泉や銭湯がたくさんあるんだな）"
                         },
                         {
                             "code": 101,
@@ -6807,8 +6809,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（せっかくだし、雰囲気も良さそう、入ってみる事にするか…）"
-                            ]
+                                "\\SE[1](Since I'm here anyway, and it seems like a nice place, I\nguess I'll go in...)"
+                            ],
+                            "_original": "\\SE[1]（せっかくだし、雰囲気も良さそう、入ってみる事にするか…）"
                         },
                         {
                             "code": 357,
@@ -7033,8 +7036,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「鍵が閉まっているようだ…」"
-                            ]
+                                "\\SE[2]\"Looks like it's locked...\""
+                            ],
+                            "_original": "\\SE[2]「鍵が閉まっているようだ…」"
                         },
                         {
                             "code": 117,
@@ -7256,8 +7260,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「鍵が閉まっているようだ…」"
-                            ]
+                                "\\SE[2]\"Looks like it's locked...\""
+                            ],
+                            "_original": "\\SE[2]「鍵が閉まっているようだ…」"
                         },
                         {
                             "code": 117,
@@ -7416,8 +7421,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「鍵が閉まっているようだ…」"
-                            ]
+                                "\\SE[2]\"Looks like it's locked...\""
+                            ],
+                            "_original": "\\SE[2]「鍵が閉まっているようだ…」"
                         },
                         {
                             "code": 117,
@@ -7513,8 +7519,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（準備のために公民館に来たけど、村の皆は相撲の準備でかなり忙しいみたいだな）"
-                            ]
+                                "\\SE[1](I came to the Community Center to get ready, but it looks\nlike everyone in the village is pretty busy preparing for\nthe sumo.)"
+                            ],
+                            "_original": "\\SE[1]（準備のために公民館に来たけど、村の皆は相撲の準備でかなり忙しいみたいだな）"
                         },
                         {
                             "code": 101,
@@ -7531,8 +7538,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（相撲の準備をするって言われたけど、一体何をするんだろう）"
-                            ]
+                                "\\SE[1](They told me I'd be helping get ready for the sumo, but\nwhat exactly am I supposed to do?)"
+                            ],
+                            "_original": "\\SE[1]（相撲の準備をするって言われたけど、一体何をするんだろう）"
                         },
                         {
                             "code": 101,
@@ -7549,8 +7557,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（村は狭いって言ってもまだ会った事のない子もいるみたいだし、楽しみだな）"
-                            ]
+                                "\\SE[1](Small as the village is, it seems there are still girls I\nhaven't met yet. I'm looking forward to it.)"
+                            ],
+                            "_original": "\\SE[1]（村は狭いって言ってもまだ会った事のない子もいるみたいだし、楽しみだな）"
                         },
                         {
                             "code": 357,
@@ -7586,21 +7595,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "公民館に入りますか？"
-                            ]
+                                "Enter the Community Center?"
+                            ],
+                            "_original": "公民館に入りますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "公民館に入る",
-                                    "公民館に入らない"
+                                    "Enter the Community Center",
+                                    "Don't enter the Community Center"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "公民館に入る",
+                                "公民館に入らない"
                             ]
                         },
                         {
@@ -7719,8 +7733,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「神社に行かなきゃ…」"
-                            ]
+                                "\\SE[22]\"I have to get to the shrine...\""
+                            ],
+                            "_original": "\\SE[22]「神社に行かなきゃ…」"
                         },
                         {
                             "code": 205,
@@ -7833,8 +7848,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、そうだ」"
-                            ]
+                                "\\SE[2]\"Oh, right.\""
+                            ],
+                            "_original": "\\SE[2]「あ、そうだ」"
                         },
                         {
                             "code": 101,
@@ -7851,8 +7867,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「最後に忘れ物だけないかチェックしておこう」"
-                            ]
+                                "\\SE[2]\"Before I go, I should check that I haven't forgotten\nanything.\""
+                            ],
+                            "_original": "\\SE[2]「最後に忘れ物だけないかチェックしておこう」"
                         },
                         {
                             "code": 357,
@@ -7888,21 +7905,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "公民館に入りますか？"
-                            ]
+                                "Enter the Community Center?"
+                            ],
+                            "_original": "公民館に入りますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "公民館に入る",
-                                    "公民館に入らない"
+                                    "Enter the Community Center",
+                                    "Don't enter the Community Center"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "公民館に入る",
+                                "公民館に入らない"
                             ]
                         },
                         {
@@ -8959,15 +8981,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "現在地：村東部"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左下：銭湯　　右下：公民館"
-                            ]
+                                "Current Location: East Village Bottom Left: Bathhouse Bottom\nRight: Community Center"
+                            ],
+                            "_original": "現在地：村東部\n左下：銭湯　　右下：公民館"
                         },
                         {
                             "code": 0,
@@ -9404,8 +9420,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（なんだか怪しげな本が落ちてるぞ）"
-                            ]
+                                "\\SE[1](Huh, there's some shady-looking book lying here.)"
+                            ],
+                            "_original": "\\SE[1]（なんだか怪しげな本が落ちてるぞ）"
                         },
                         {
                             "code": 101,
@@ -9422,8 +9439,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（どれどれ……）"
-                            ]
+                                "\\SE[1](Let's see......)"
+                            ],
+                            "_original": "\\SE[1]（どれどれ……）"
                         },
                         {
                             "code": 101,
@@ -9440,8 +9458,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（「HAJI NOTE 恥×辱」……？なんだこれ）"
-                            ]
+                                "\\SE[1](\"HAJI NOTE: Shame × Disgrace\"......? What is this?)"
+                            ],
+                            "_original": "\\SE[1]（「HAJI NOTE 恥×辱」……？なんだこれ）"
                         },
                         {
                             "code": 357,
@@ -9477,21 +9496,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「HAJI NOTE 恥×辱」を読みますか？"
-                            ]
+                                "Read \"HAJI NOTE: Shame × Disgrace\"?"
+                            ],
+                            "_original": "「HAJI NOTE 恥×辱」を読みますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "HAJI NOTE 恥×辱を読む",
-                                    "HAJI NOTE 恥×辱を読まない"
+                                    "Read HAJI NOTE: Shame × Disgrace",
+                                    "Don't read HAJI NOTE: Shame × Disgrace"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "HAJI NOTE 恥×辱を読む",
+                                "HAJI NOTE 恥×辱を読まない"
                             ]
                         },
                         {
@@ -9566,8 +9590,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「どれどれ……」"
-                            ]
+                                "\"Let's see......\""
+                            ],
+                            "_original": "「どれどれ……」"
                         },
                         {
                             "code": 101,
@@ -9584,8 +9609,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（へー……名前を書かれると、恥をかいてしまうノートがある、って話なのか）"
-                            ]
+                                "(Huh...... So it's a story about a notebook that humiliates\nanyone whose name gets written in it.)"
+                            ],
+                            "_original": "（へー……名前を書かれると、恥をかいてしまうノートがある、って話なのか）"
                         },
                         {
                             "code": 108,
@@ -9625,8 +9651,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（女友達に、オナニーしてるとこ写真撮られちゃうのか……）"
-                            ]
+                                "(His female friend snaps a photo of him while he's jerking\noff......)"
+                            ],
+                            "_original": "（女友達に、オナニーしてるとこ写真撮られちゃうのか……）"
                         },
                         {
                             "code": 101,
@@ -9643,8 +9670,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（その流れで、女友達のヌードモデルにさせられたり……）"
-                            ]
+                                "(Then, from there, he gets made into a nude model for his\nfemale friends......)"
+                            ],
+                            "_original": "（その流れで、女友達のヌードモデルにさせられたり……）"
                         },
                         {
                             "code": 101,
@@ -9661,8 +9689,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（裸になって、ポーズ取らされたり……）"
-                            ]
+                                "(Getting stripped naked and forced to pose......)"
+                            ],
+                            "_original": "（裸になって、ポーズ取らされたり……）"
                         },
                         {
                             "code": 108,
@@ -9702,8 +9731,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（保健体育の授業で、ちんぽ出させられて検査されるシーンもあるのか……）"
-                            ]
+                                "(There's even a scene where he's made to whip out his dick\nand get examined in health class......)"
+                            ],
+                            "_original": "（保健体育の授業で、ちんぽ出させられて検査されるシーンもあるのか……）"
                         },
                         {
                             "code": 101,
@@ -9720,8 +9750,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（みんなの前で、勃起したりするシーンも……）"
-                            ]
+                                "(And a scene where he gets a boner in front of\neveryone......)"
+                            ],
+                            "_original": "（みんなの前で、勃起したりするシーンも……）"
                         },
                         {
                             "code": 108,
@@ -9761,8 +9792,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（大学の飲み会で、女の子たちに脱がされるシーンもあるし……）"
-                            ]
+                                "(There's also one where girls strip him at a university\ndrinking party......)"
+                            ],
+                            "_original": "（大学の飲み会で、女の子たちに脱がされるシーンもあるし……）"
                         },
                         {
                             "code": 101,
@@ -9779,8 +9811,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（全部で20シチュエーション以上あるのか、これ……すごいボリュームだな）"
-                            ]
+                                "(There are over twenty situations in this thing...... That's\na ton of content.)"
+                            ],
+                            "_original": "（全部で20シチュエーション以上あるのか、これ……すごいボリュームだな）"
                         },
                         {
                             "code": 101,
@@ -9797,8 +9830,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（次から次へと、ひどい目に遭ってるな、この主人公……）"
-                            ]
+                                "(This protagonist gets put through one awful thing after\nanother......)"
+                            ],
+                            "_original": "（次から次へと、ひどい目に遭ってるな、この主人公……）"
                         },
                         {
                             "code": 101,
@@ -9815,8 +9849,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（……まさか俺も、こんな呪いのノートに名前書かれてないよな……？）"
-                            ]
+                                "(......There's no way my name's written in some cursed\nnotebook like this too...... right?)"
+                            ],
+                            "_original": "（……まさか俺も、こんな呪いのノートに名前書かれてないよな……？）"
                         },
                         {
                             "code": 101,
@@ -9833,8 +9868,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（いや、考えすぎか……）"
-                            ]
+                                "(Nah, I'm overthinking it......)"
+                            ],
+                            "_original": "（いや、考えすぎか……）"
                         },
                         {
                             "code": 101,
@@ -9851,8 +9887,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（こういう世界も、あるんだな……ちょっと気になるかも）"
-                            ]
+                                "(So there's a world like this out there too...... I'm kinda\ncurious.)"
+                            ],
+                            "_original": "（こういう世界も、あるんだな……ちょっと気になるかも）"
                         },
                         {
                             "code": 235,
@@ -9896,8 +9933,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（……いや、やめとこう）"
-                            ]
+                                "\\SE[1](......Nah, better not.)"
+                            ],
+                            "_original": "\\SE[1]（……いや、やめとこう）"
                         },
                         {
                             "code": 0,
@@ -10035,15 +10073,17 @@
                                 0,
                                 0,
                                 2,
-                                "なな"
-                            ]
+                                "Nana"
+                            ],
+                            "_original": "なな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そういえば、この村って都会みたいな風俗とかないよね」"
-                            ]
+                                "\"Come to think of it, this village doesn't have any sex\nshops or brothels like in the city, huh?\""
+                            ],
+                            "_original": "「そういえば、この村って都会みたいな風俗とかないよね」"
                         },
                         {
                             "code": 101,
@@ -10053,15 +10093,17 @@
                                 0,
                                 0,
                                 2,
-                                "なな"
-                            ]
+                                "Nana"
+                            ],
+                            "_original": "なな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「この村に来た男の子って、ムラムラしたらどうしてるんだろうね」"
-                            ]
+                                "\"I wonder what guys who come to this village do when they\nget horny.\""
+                            ],
+                            "_original": "「この村に来た男の子って、ムラムラしたらどうしてるんだろうね」"
                         },
                         {
                             "code": 101,
@@ -10071,15 +10113,17 @@
                                 0,
                                 0,
                                 2,
-                                "なな"
-                            ]
+                                "Nana"
+                            ],
+                            "_original": "なな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ねえねえ、君はどうしてるの？」"
-                            ]
+                                "\"Hey, hey, what do you do about it?\""
+                            ],
+                            "_original": "「ねえねえ、君はどうしてるの？」"
                         },
                         {
                             "code": 0,
@@ -10251,15 +10295,17 @@
                                 0,
                                 0,
                                 2,
-                                "こゆき"
-                            ]
+                                "Koyuki"
+                            ],
+                            "_original": "こゆき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「外から来た人って、ちんちんのサイズも違ったりするのかな」"
-                            ]
+                                "\"I wonder if people from outside have different-sized\nweenies...\""
+                            ],
+                            "_original": "「外から来た人って、ちんちんのサイズも違ったりするのかな」"
                         },
                         {
                             "code": 101,
@@ -10269,15 +10315,17 @@
                                 0,
                                 0,
                                 2,
-                                "こゆき"
-                            ]
+                                "Koyuki"
+                            ],
+                            "_original": "こゆき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「気になるなぁ……今度こっそり見てみようかな」"
-                            ]
+                                "\"Now I'm curious... Maybe I'll sneak a peek sometime.\""
+                            ],
+                            "_original": "「気になるなぁ……今度こっそり見てみようかな」"
                         },
                         {
                             "code": 0,
@@ -10500,15 +10548,17 @@
                                 0,
                                 0,
                                 2,
-                                "あおい"
-                            ]
+                                "Aoi"
+                            ],
+                            "_original": "あおい"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ねえ、知ってる？」"
-                            ]
+                                "\"Hey, have you heard?\""
+                            ],
+                            "_original": "「ねえ、知ってる？」"
                         },
                         {
                             "code": 101,
@@ -10518,15 +10568,17 @@
                                 0,
                                 0,
                                 2,
-                                "あおい"
-                            ]
+                                "Aoi"
+                            ],
+                            "_original": "あおい"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うちの村には、男の子が1人で夜歩いてると、丸裸にしちゃう悪い妖怪の昔話があるんだよ」"
-                            ]
+                                "\"There's an old story in our village about a wicked yokai\nthat strips boys stark naked if they're out walking alone at\nnight.\""
+                            ],
+                            "_original": "「うちの村には、男の子が1人で夜歩いてると、丸裸にしちゃう悪い妖怪の昔話があるんだよ」"
                         },
                         {
                             "code": 101,
@@ -10536,15 +10588,17 @@
                                 0,
                                 0,
                                 2,
-                                "あおい"
-                            ]
+                                "Aoi"
+                            ],
+                            "_original": "あおい"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だから、あんまり出歩かない方がいいよ、男の子は」"
-                            ]
+                                "\"So you'd better not wander around too much. Boys\nespecially.\""
+                            ],
+                            "_original": "「だから、あんまり出歩かない方がいいよ、男の子は」"
                         },
                         {
                             "code": 0,
@@ -10769,15 +10823,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あら、いらっしゃいませ。昼は準備中なんですよ、夜から開きますさかい」"
-                            ]
+                                "\\SE[2]\"Oh my, welcome. We're still getting ready during the day,\nyou see. We open come nightfall.\""
+                            ],
+                            "_original": "\\SE[2]「あら、いらっしゃいませ。昼は準備中なんですよ、夜から開きますさかい」"
                         },
                         {
                             "code": 101,
@@ -10794,8 +10850,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「そうなんですね、また夜に来ます」"
-                            ]
+                                "\\SE[2]\"Oh, I see. I'll come back tonight, then.\""
+                            ],
+                            "_original": "\\SE[2]「そうなんですね、また夜に来ます」"
                         },
                         {
                             "code": 101,
@@ -10805,15 +10862,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「ふふ、お待ちしてますよ」"
-                            ]
+                                "\\SE[5]\"Fufu, I'll be waiting for you.\""
+                            ],
+                            "_original": "\\SE[5]「ふふ、お待ちしてますよ」"
                         },
                         {
                             "code": 117,
@@ -10909,8 +10968,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「銭湯か…また今度都合が合うときに行こう」"
-                            ]
+                                "\\SE[2]\"The bathhouse, huh... I'll go some other time when it works\nout.\""
+                            ],
+                            "_original": "\\SE[2]「銭湯か…また今度都合が合うときに行こう」"
                         },
                         {
                             "code": 205,
@@ -11030,15 +11090,17 @@
                                 0,
                                 0,
                                 2,
-                                "貼り紙"
-                            ]
+                                "Notice"
+                            ],
+                            "_original": "貼り紙"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「銭湯は夜からの営業になります」"
-                            ]
+                                "\"The bathhouse opens at night.\""
+                            ],
+                            "_original": "「銭湯は夜からの営業になります」"
                         },
                         {
                             "code": 205,
@@ -11165,8 +11227,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いおりと混浴に行く約束してたし……行くか」"
-                            ]
+                                "\\SE[2]\"I did promise Iori we'd go to the mixed bath together...\nGuess I'll head over.\""
+                            ],
+                            "_original": "\\SE[2]「いおりと混浴に行く約束してたし……行くか」"
                         },
                         {
                             "code": 205,
@@ -11293,8 +11356,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今日はもうお風呂入ったし、銭湯はいいかな」"
-                            ]
+                                "\\SE[2]\"I already took a bath today, so I'll skip the bathhouse.\""
+                            ],
+                            "_original": "\\SE[2]「今日はもうお風呂入ったし、銭湯はいいかな」"
                         },
                         {
                             "code": 205,
@@ -11414,15 +11478,17 @@
                                 0,
                                 0,
                                 2,
-                                "貼り紙"
-                            ]
+                                "Notice"
+                            ],
+                            "_original": "貼り紙"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「銭湯は夜からの営業になります」"
-                            ]
+                                "\"The bathhouse opens at night.\""
+                            ],
+                            "_original": "「銭湯は夜からの営業になります」"
                         },
                         {
                             "code": 205,
@@ -11593,15 +11659,17 @@
                                 0,
                                 0,
                                 2,
-                                "貼り紙"
-                            ]
+                                "Notice"
+                            ],
+                            "_original": "貼り紙"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「銭湯は夜からの営業になります」"
-                            ]
+                                "\"The bathhouse opens at night.\""
+                            ],
+                            "_original": "「銭湯は夜からの営業になります」"
                         },
                         {
                             "code": 205,
@@ -11857,15 +11925,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…外から来た人か。こんな時間に」"
-                            ]
+                                "\\SE[2]\"...You're from outside the village, huh. At this hour.\""
+                            ],
+                            "_original": "\\SE[2]「…外から来た人か。こんな時間に」"
                         },
                         {
                             "code": 101,
@@ -11882,8 +11952,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「こんばんは。」"
-                            ]
+                                "\\SE[2]\"Good evening.\""
+                            ],
+                            "_original": "\\SE[2]「こんばんは。」"
                         },
                         {
                             "code": 101,
@@ -11893,15 +11964,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「…働いた後の一風呂は格別だな」"
-                            ]
+                                "\\SE[5]\"...Nothing beats a good soak after work.\""
+                            ],
+                            "_original": "\\SE[5]「…働いた後の一風呂は格別だな」"
                         },
                         {
                             "code": 101,
@@ -11911,15 +11984,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「夜風も気持ちいいしな」"
-                            ]
+                                "\\SE[2]\"And the night breeze feels nice too.\""
+                            ],
+                            "_original": "\\SE[2]「夜風も気持ちいいしな」"
                         },
                         {
                             "code": 117,
@@ -12135,15 +12210,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「銭湯あるじゃん、入りたいな～」"
-                            ]
+                                "\\SE[2]\"Oh, there's a bathhouse! I wanna go in～\""
+                            ],
+                            "_original": "\\SE[2]「銭湯あるじゃん、入りたいな～」"
                         },
                         {
                             "code": 101,
@@ -12160,8 +12237,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……そうだな」"
-                            ]
+                                "\\SE[2]\"......Yeah.\""
+                            ],
+                            "_original": "\\SE[2]「……そうだな」"
                         },
                         {
                             "code": 101,
@@ -12171,15 +12249,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「なんか元気ないじゃん、大丈夫？」"
-                            ]
+                                "\\SE[7]\"You seem kinda down. You okay?\""
+                            ],
+                            "_original": "\\SE[7]「なんか元気ないじゃん、大丈夫？」"
                         },
                         {
                             "code": 101,
@@ -12196,8 +12276,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（いおりにちんぽの毛を剃られたなんて……言えないよな）"
-                            ]
+                                "\\SE[1](There's no way I can tell Iori... that my dick got\nshaved...)"
+                            ],
+                            "_original": "\\SE[1]（いおりにちんぽの毛を剃られたなんて……言えないよな）"
                         },
                         {
                             "code": 117,
@@ -12422,15 +12503,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「おっ、まだいたのか」"
-                            ]
+                                "\\SE[3]\"Oh, you're still here?\""
+                            ],
+                            "_original": "\\SE[3]「おっ、まだいたのか」"
                         },
                         {
                             "code": 101,
@@ -12447,8 +12530,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、なぎさん……」"
-                            ]
+                                "\\SE[2]\"Ah, Nagi-san...\""
+                            ],
+                            "_original": "\\SE[2]「あ、なぎさん……」"
                         },
                         {
                             "code": 101,
@@ -12458,69 +12542,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「飲み会、楽しかったか？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「まあ……はい」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「そうかそうか。でももう夜だ、さっさと戻れ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[11]「私はまだ見回りがある。ではな」"
-                            ]
+                                "\\SE[11]\"Did you enjoy the drinking party?\""
+                            ],
+                            "_original": "\\SE[11]「飲み会、楽しかったか？」"
                         },
                         {
                             "code": 101,
@@ -12537,8 +12569,68 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]（さすが村長だな……）"
+                                "\\SE[2]\"Well... yeah.\""
+                            ],
+                            "_original": "\\SE[2]「まあ……はい」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Good, good. But it's night now, so hurry on back.\""
+                            ],
+                            "_original": "\\SE[1]「そうかそうか。でももう夜だ、さっさと戻れ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"I've still got my rounds to make. See you.\""
+                            ],
+                            "_original": "\\SE[11]「私はまだ見回りがある。ではな」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2](That's the village chief for you...)"
+                            ],
+                            "_original": "\\SE[2]（さすが村長だな……）"
                         },
                         {
                             "code": 117,
@@ -12673,8 +12765,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「村のお知らせ」"
-                            ]
+                                "\"Village Notice\""
+                            ],
+                            "_original": "「村のお知らせ」"
                         },
                         {
                             "code": 101,
@@ -12691,22 +12784,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "・男性のお客様がいらっしゃいました。村をあげておもてなししましょう"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "・今週の行事：歓迎の宴、相撲大会、全裸参り、奉納の儀"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "・神様への感謝を日々忘れぬこと"
-                            ]
+                                "・A male guest has arrived. Let the whole village extend its\nhospitality ・This week's events: Welcome Banquet, Sumo\nTournament, Naked Pilgrimage, the Offering Rite ・Never\nforget to give daily thanks to the kami"
+                            ],
+                            "_original": "・男性のお客様がいらっしゃいました。村をあげておもてなししましょう\n・今週の行事：歓迎の宴、相撲大会、全裸参り、奉納の儀\n・神様への感謝を日々忘れぬこと"
                         },
                         {
                             "code": 101,
@@ -12723,8 +12803,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（おもてなしって…俺のことだよな…）"
-                            ]
+                                "\\SE[1](Hospitality... they mean me, right...?)"
+                            ],
+                            "_original": "\\SE[1]（おもてなしって…俺のことだよな…）"
                         },
                         {
                             "code": 101,
@@ -12741,8 +12822,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（歓迎の宴はいいとして…全裸参りに、奉納の儀…？な、なんだこの村…）"
-                            ]
+                                "\\SE[1](A Welcome Banquet is fine and all... but a Naked\nPilgrimage, and the Offering Rite...? Wh-what is with this\nvillage...?)"
+                            ],
+                            "_original": "\\SE[1]（歓迎の宴はいいとして…全裸参りに、奉納の儀…？な、なんだこの村…）"
                         },
                         {
                             "code": 0,
@@ -12819,8 +12901,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「村の銭湯　～お背中流しは女衆にお申し付けを～」"
-                            ]
+                                "\"Village Bathhouse ～ For a back scrub, just ask the village\nwomen ～\""
+                            ],
+                            "_original": "「村の銭湯　～お背中流しは女衆にお申し付けを～」"
                         },
                         {
                             "code": 0,

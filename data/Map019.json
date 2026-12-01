@@ -4664,21 +4664,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "昼の街、\\.行くかい？"
-                            ]
+                                "Wanna head to the daytime town, \\.yeah?"
+                            ],
+                            "_original": "昼の街、\\.行くかい？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "はい",
-                                    "いいえ"
+                                    "Yes",
+                                    "No"
                                 ],
                                 1,
                                 0,
                                 2,
                                 0
+                            ],
+                            "_original": [
+                                "はい",
+                                "いいえ"
                             ]
                         },
                         {
@@ -4765,8 +4770,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "ま、\\.夜の街って素敵だから\\.ネ。"
-                            ]
+                                "Well, \\.the town at night is lovely, after all \\.♪"
+                            ],
+                            "_original": "ま、\\.夜の街って素敵だから\\.ネ。"
                         },
                         {
                             "code": 0,

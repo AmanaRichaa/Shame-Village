@@ -1636,8 +1636,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「公民館の消火器の裏に俺の欲しいものがあるって…」"
-                            ]
+                                "\\SE[2]\"She said what I want is behind the fire extinguisher at the\ncommunity center...\""
+                            ],
+                            "_original": "\\SE[2]「公民館の消火器の裏に俺の欲しいものがあるって…」"
                         },
                         {
                             "code": 101,
@@ -1654,8 +1655,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（ここか…）"
-                            ]
+                                "\\SE[1](Here, huh...)"
+                            ],
+                            "_original": "\\SE[1]（ここか…）"
                         },
                         {
                             "code": 357,
@@ -1691,21 +1693,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "消火器を調べますか？"
-                            ]
+                                "Examine the fire extinguisher?"
+                            ],
+                            "_original": "消火器を調べますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "消火器を調べる",
-                                    "消火器を調べない"
+                                    "Examine the fire extinguisher",
+                                    "Don't examine the fire extinguisher"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "消火器を調べる",
+                                "消火器を調べない"
                             ]
                         },
                         {
@@ -1731,8 +1738,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（…あった）"
-                            ]
+                                "\\SE[1](...Found it.)"
+                            ],
+                            "_original": "\\SE[1]（…あった）"
                         },
                         {
                             "code": 101,
@@ -1749,8 +1757,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（古い鍵だ…これが神社の鍵か？）"
-                            ]
+                                "\\SE[1](An old key... Is this the shrine key?)"
+                            ],
+                            "_original": "\\SE[1]（古い鍵だ…これが神社の鍵か？）"
                         },
                         {
                             "code": 101,
@@ -1767,8 +1776,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（のどかさんが言ってた通りだな）"
-                            ]
+                                "\\SE[1](Just like Nodoka-san said.)"
+                            ],
+                            "_original": "\\SE[1]（のどかさんが言ってた通りだな）"
                         },
                         {
                             "code": 101,
@@ -1785,8 +1795,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（こっそり借りていくか）"
-                            ]
+                                "\\SE[1](Guess I'll quietly borrow it.)"
+                            ],
+                            "_original": "\\SE[1]（こっそり借りていくか）"
                         },
                         {
                             "code": 108,
@@ -1841,8 +1852,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "神社の鍵を入手した"
-                            ]
+                                "Obtained the Shrine Key."
+                            ],
+                            "_original": "神社の鍵を入手した"
                         },
                         {
                             "code": 101,
@@ -1859,8 +1871,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（昼の神社にはさやこさんがいるから、決行は今日の夜だな）"
-                            ]
+                                "\\SE[1](Sayako-san's at the shrine during the day, so I'll make my\nmove tonight.)"
+                            ],
+                            "_original": "\\SE[1]（昼の神社にはさやこさんがいるから、決行は今日の夜だな）"
                         },
                         {
                             "code": 0,

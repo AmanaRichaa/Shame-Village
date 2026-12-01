@@ -4288,8 +4288,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](…この村に来て色々あったけど、やっぱり自然や景色はとんでもなくいいんだよな)"
-                            ]
+                                "\\SE[1](...A lot has happened since I came to this village, but the\nnature and scenery here really are incredible.)"
+                            ],
+                            "_original": "\\SE[1](…この村に来て色々あったけど、やっぱり自然や景色はとんでもなくいいんだよな)"
                         },
                         {
                             "code": 101,
@@ -4306,8 +4307,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](まるで映画やドラマの舞台…ううん、それ以上だよ)"
-                            ]
+                                "\\SE[1](It's like the set of a movie or a TV drama... no, even\nbetter than that.)"
+                            ],
+                            "_original": "\\SE[1](まるで映画やドラマの舞台…ううん、それ以上だよ)"
                         },
                         {
                             "code": 101,
@@ -4324,8 +4326,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](ただ…村の人たちの事を考えるとどうしても素直に自然を楽しめない)"
-                            ]
+                                "\\SE[1](But... when I think about the people in this village, I\njust can't enjoy the nature with an easy mind.)"
+                            ],
+                            "_original": "\\SE[1](ただ…村の人たちの事を考えるとどうしても素直に自然を楽しめない)"
                         },
                         {
                             "code": 101,
@@ -4342,8 +4345,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](この雄大な景色の裏に…何かが隠されているような気がしてならないな)"
-                            ]
+                                "\\SE[1](I can't shake the feeling that something's hidden behind\nthis magnificent scenery...)"
+                            ],
+                            "_original": "\\SE[1](この雄大な景色の裏に…何かが隠されているような気がしてならないな)"
                         },
                         {
                             "code": 111,
@@ -4369,8 +4373,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1](ん…？誰か階段に座ってる…？あれは確か…この前の…？)"
-                            ]
+                                "\\SE[1](Hm...? Is someone sitting on the stairs...? That's... the\nperson from the other day...?)"
+                            ],
+                            "_original": "\\SE[1](ん…？誰か階段に座ってる…？あれは確か…この前の…？)"
                         },
                         {
                             "code": 0,
@@ -4397,8 +4402,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1](ん…？誰か階段に座ってる…？あれは確か…飲み会に来てた人だよな)"
-                            ]
+                                "\\SE[1](Hm...? Is someone sitting on the stairs...? That's... the\nwoman who came to the drinking party, right?)"
+                            ],
+                            "_original": "\\SE[1](ん…？誰か階段に座ってる…？あれは確か…飲み会に来てた人だよな)"
                         },
                         {
                             "code": 0,
@@ -4444,21 +4450,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "のどかに話しかけますか？"
-                            ]
+                                "Talk to Nodoka?"
+                            ],
+                            "_original": "のどかに話しかけますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "のどかに話しかける",
-                                    "のどかに話しかけない"
+                                    "Talk to Nodoka",
+                                    "Don't talk to Nodoka"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "のどかに話しかける",
+                                "のどかに話しかけない"
                             ]
                         },
                         {
@@ -4609,15 +4620,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「ん～～？お～少年じゃないか～」"
-                            ]
+                                "\\SE[4]\"Hmm～～? Oh～ if it isn't kiddo～\""
+                            ],
+                            "_original": "\\SE[4]「ん～～？お～少年じゃないか～」"
                         },
                         {
                             "code": 101,
@@ -4627,15 +4640,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]「ちょうどよいところに来たな～」"
-                            ]
+                                "\\SE[1]\"You showed up at just the right time～\""
+                            ],
+                            "_original": "\\SE[1]「ちょうどよいところに来たな～」"
                         },
                         {
                             "code": 111,
@@ -4661,8 +4676,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "\\SE[2]「あ…その節はどうも…」"
-                            ]
+                                "\\SE[2]\"Ah... thanks for the other day...\""
+                            ],
+                            "_original": "\\SE[2]「あ…その節はどうも…」"
                         },
                         {
                             "code": 0,
@@ -4689,8 +4705,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "\\SE[2]「あ、どうも…こんにちは」"
-                            ]
+                                "\\SE[2]\"Ah, um... hello.\""
+                            ],
+                            "_original": "\\SE[2]「あ、どうも…こんにちは」"
                         },
                         {
                             "code": 0,
@@ -4710,15 +4727,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[3]「こんな所で一体何油売っているんだ～？」"
-                            ]
+                                "\\SE[3]\"What're you doin' slackin' off out here～?\""
+                            ],
+                            "_original": "\\SE[3]「こんな所で一体何油売っているんだ～？」"
                         },
                         {
                             "code": 101,
@@ -4735,8 +4754,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[2]「そ、それはこっちのセリフですよ！」"
-                            ]
+                                "\\SE[2]\"Th-That's my line!\""
+                            ],
+                            "_original": "\\SE[2]「そ、それはこっちのセリフですよ！」"
                         },
                         {
                             "code": 101,
@@ -4753,8 +4773,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[2]「こんな昼間から…またお酒を飲んでるじゃないですか！」"
-                            ]
+                                "\\SE[2]\"It's the middle of the day... and you're drinking again!\""
+                            ],
+                            "_original": "\\SE[2]「こんな昼間から…またお酒を飲んでるじゃないですか！」"
                         },
                         {
                             "code": 101,
@@ -4764,15 +4785,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「いいじゃないか～、大人の娯楽なんだぞ～」"
-                            ]
+                                "\\SE[4]\"So what～ It's a grown-up's pastime～\""
+                            ],
+                            "_original": "\\SE[4]「いいじゃないか～、大人の娯楽なんだぞ～」"
                         },
                         {
                             "code": 101,
@@ -4782,15 +4805,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「それよりも少年～、退屈してたところなんだ～」"
-                            ]
+                                "\\SE[4]\"More importantly, kiddo～ I was just gettin' bored～\""
+                            ],
+                            "_original": "\\SE[4]「それよりも少年～、退屈してたところなんだ～」"
                         },
                         {
                             "code": 101,
@@ -4800,69 +4825,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[3]「お姉さんと酒のつまみに一勝負どうだ～？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "\\SE[2]「し、勝負って一体…なんですか？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "のどか"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "\\SE[4]「そ・れ・はぁ～…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "のどか"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "\\SE[3]「射精我慢勝負…♡」"
-                            ]
+                                "\\SE[3]\"How 'bout a little match with nee-san to go with my\ndrink～?\""
+                            ],
+                            "_original": "\\SE[3]「お姉さんと酒のつまみに一勝負どうだ～？」"
                         },
                         {
                             "code": 101,
@@ -4879,8 +4852,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「え…射精…がま…！？」"
-                            ]
+                                "\\SE[2]\"A-A match? What kind of match?\""
+                            ],
+                            "_original": "\\SE[2]「し、勝負って一体…なんですか？」"
                         },
                         {
                             "code": 101,
@@ -4890,15 +4864,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「勝負を引き受けてくれるなら…」"
-                            ]
+                                "\\SE[4]\"Wel～l～, i～t's～...\""
+                            ],
+                            "_original": "\\SE[4]「そ・れ・はぁ～…」"
                         },
                         {
                             "code": 101,
@@ -4908,51 +4884,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[3]「少年が知りたい事、なんでも教えてあげる～」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "\\SE[2]「お、俺が知りたい事って…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "のどか"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "\\SE[4]「お、乗ってきたな？じゃあ会場へごあんな～い」"
-                            ]
+                                "\\SE[3]\"A hold-your-cum contest...♡\""
+                            ],
+                            "_original": "\\SE[3]「射精我慢勝負…♡」"
                         },
                         {
                             "code": 101,
@@ -4969,8 +4911,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[2]「うわっ！俺はまだ勝負するなんて…酒くさっ！」"
-                            ]
+                                "\\SE[4]\"Wha... hold your c-cum...!?\""
+                            ],
+                            "_original": "\\SE[4]「え…射精…がま…！？」"
                         },
                         {
                             "code": 101,
@@ -4980,15 +4923,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「いいからいいから～」"
-                            ]
+                                "\\SE[4]\"If you accept the challenge...\""
+                            ],
+                            "_original": "\\SE[4]「勝負を引き受けてくれるなら…」"
                         },
                         {
                             "code": 101,
@@ -4998,15 +4943,115 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "\\SE[3]\"I'll tell ya anything you wanna know, kiddo～\""
+                            ],
+                            "_original": "\\SE[3]「少年が知りたい事、なんでも教えてあげる～」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[3]「ここは黙ってお姉さんについてきなさ～い」"
+                                "\\SE[2]\"A-Anything I want to know...?\""
+                            ],
+                            "_original": "\\SE[2]「お、俺が知りたい事って…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "\\SE[4]\"Oh, you're biting, huh? Then right this wa～y to the venue～\""
+                            ],
+                            "_original": "\\SE[4]「お、乗ってきたな？じゃあ会場へごあんな～い」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "\\SE[2]\"Whoa! I didn't say I'd do the match yet... ugh, you reek of\nbooze!\""
+                            ],
+                            "_original": "\\SE[2]「うわっ！俺はまだ勝負するなんて…酒くさっ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "\\SE[4]\"C'mon, c'mon～\""
+                            ],
+                            "_original": "\\SE[4]「いいからいいから～」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "\\SE[3]\"Just shut up and follow nee-san～\""
+                            ],
+                            "_original": "\\SE[3]「ここは黙ってお姉さんについてきなさ～い」"
                         },
                         {
                             "code": 357,
@@ -5462,8 +5507,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「こ、こんな人気のない草むらで一体何を…ふぁ！？」"
-                            ]
+                                "\"Wh-What are you planning in this deserted patch of grass...\nfwah!?\""
+                            ],
+                            "_original": "「こ、こんな人気のない草むらで一体何を…ふぁ！？」"
                         },
                         {
                             "code": 357,
@@ -5492,15 +5538,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んふふ、ズボンを履いてちゃ勝負ができないだろ～」"
-                            ]
+                                "\"Nfufu, can't have a match with your pants on, now can we～\""
+                            ],
+                            "_original": "「んふふ、ズボンを履いてちゃ勝負ができないだろ～」"
                         },
                         {
                             "code": 101,
@@ -5510,15 +5558,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ちんぽ元気してたか～？」"
-                            ]
+                                "\"Has your cock been doin' well～?\""
+                            ],
+                            "_original": "「ちんぽ元気してたか～？」"
                         },
                         {
                             "code": 231,
@@ -5551,8 +5601,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "(またこの人のペースに完全に飲まれちゃってる…)"
-                            ]
+                                "(I'm getting completely swept up in her pace again...)"
+                            ],
+                            "_original": "(またこの人のペースに完全に飲まれちゃってる…)"
                         },
                         {
                             "code": 101,
@@ -5569,8 +5620,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "(でも…勝負に勝ったら知りたい事を教えてくれるって言ってたな…)"
-                            ]
+                                "(But... she did say she'd tell me what I want to know if I\nwin...)"
+                            ],
+                            "_original": "(でも…勝負に勝ったら知りたい事を教えてくれるって言ってたな…)"
                         },
                         {
                             "code": 101,
@@ -5587,8 +5639,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "(ここは我慢して…勝負に勝ってやる！)"
-                            ]
+                                "(I'll just hold out... and win this thing!)"
+                            ],
+                            "_original": "(ここは我慢して…勝負に勝ってやる！)"
                         },
                         {
                             "code": 101,
@@ -5605,8 +5658,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「…大丈夫ですよ、ちんぽ我慢は得意ですから」"
-                            ]
+                                "\"...I'll be fine. I'm good at holding my cock back.\""
+                            ],
+                            "_original": "「…大丈夫ですよ、ちんぽ我慢は得意ですから」"
                         },
                         {
                             "code": 231,
@@ -5639,8 +5693,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「お姉さんとの勝負、俺は負けません！」"
-                            ]
+                                "\"I'm not losing this match to you, nee-san!\""
+                            ],
+                            "_original": "「お姉さんとの勝負、俺は負けません！」"
                         },
                         {
                             "code": 101,
@@ -5650,15 +5705,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「お～お～、ずいぶんな自信だな～」"
-                            ]
+                                "\"Oho～ho, pretty confident, aren'tcha～\""
+                            ],
+                            "_original": "「お～お～、ずいぶんな自信だな～」"
                         },
                         {
                             "code": 101,
@@ -5668,15 +5725,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「じゃあ早速勝負スタート～」"
-                            ]
+                                "\"Then let the match begi～n～\""
+                            ],
+                            "_original": "「じゃあ早速勝負スタート～」"
                         },
                         {
                             "code": 101,
@@ -5686,15 +5745,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ちんぽ蒸れ蒸れになってたみたいだな～？」"
-                            ]
+                                "\"Looks like your cock got all hot and sweaty in there～?\""
+                            ],
+                            "_original": "「ちんぽ蒸れ蒸れになってたみたいだな～？」"
                         },
                         {
                             "code": 231,
@@ -5720,15 +5781,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ちょっとずつ刺激してやるよ～」"
-                            ]
+                                "\"I'll stimulate it bit by bit～\""
+                            ],
+                            "_original": "「ちょっとずつ刺激してやるよ～」"
                         },
                         {
                             "code": 101,
@@ -5738,15 +5801,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「全体をこうやって優しく包んで～」"
-                            ]
+                                "\"Wrap the whole thing up gently like this～\""
+                            ],
+                            "_original": "「全体をこうやって優しく包んで～」"
                         },
                         {
                             "code": 250,
@@ -5775,8 +5840,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "(う…酔ってるからガシガシ痛い手コキかと思ったら…)"
-                            ]
+                                "(Ngh... since she's drunk, I figured it'd be a rough,\npainful handjob...)"
+                            ],
+                            "_original": "(う…酔ってるからガシガシ痛い手コキかと思ったら…)"
                         },
                         {
                             "code": 231,
@@ -5809,8 +5875,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "(案外優しくて…ねっとりした手つきしてきてる…)"
-                            ]
+                                "(But she's surprisingly gentle... her hand's moving all slow\nand sticky...)"
+                            ],
+                            "_original": "(案外優しくて…ねっとりした手つきしてきてる…)"
                         },
                         {
                             "code": 101,
@@ -5820,15 +5887,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「お～？ちょっとずつ芯が入ってきたな～？」"
-                            ]
+                                "\"Oh～? It's gettin' a little stiffer bit by bit～?\""
+                            ],
+                            "_original": "「お～？ちょっとずつ芯が入ってきたな～？」"
                         },
                         {
                             "code": 101,
@@ -5838,15 +5907,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「少年のちんぽ、どんどんかっこよくなってるぞ～？」"
-                            ]
+                                "\"Your cock's lookin' cooler and cooler, kiddo～\""
+                            ],
+                            "_original": "「少年のちんぽ、どんどんかっこよくなってるぞ～？」"
                         },
                         {
                             "code": 101,
@@ -5863,8 +5934,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「こ、こんなのまだまだ…大した事ありませんよ…」"
-                            ]
+                                "\"Th-This is nothing... It's no big deal...\""
+                            ],
+                            "_original": "「こ、こんなのまだまだ…大した事ありませんよ…」"
                         },
                         {
                             "code": 101,
@@ -5874,15 +5946,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「いつまで余裕が続くかな～？」"
-                            ]
+                                "\"How long can you keep up that cool act～?\""
+                            ],
+                            "_original": "「いつまで余裕が続くかな～？」"
                         },
                         {
                             "code": 101,
@@ -5892,15 +5966,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「じゃあ…えいっ♡」"
-                            ]
+                                "\"Then... hyah♡\""
+                            ],
+                            "_original": "「じゃあ…えいっ♡」"
                         },
                         {
                             "code": 251,
@@ -5931,15 +6007,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「触ってあ～げな～い」"
-                            ]
+                                "\"I'm no～t gonna to～uch it～\""
+                            ],
+                            "_original": "「触ってあ～げな～い」"
                         },
                         {
                             "code": 101,
@@ -5956,8 +6034,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「えっ！？は…ぅ…んっ…」"
-                            ]
+                                "\"Huh!? Hah... ngh... mmh...\""
+                            ],
+                            "_original": "「えっ！？は…ぅ…んっ…」"
                         },
                         {
                             "code": 231,
@@ -5983,15 +6062,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「どうした～？ちんぽ、ビクンビクンって脈打ってるぞ～？」"
-                            ]
+                                "\"What's wrong～? Your cock's throbbing, twitch twitch～?\""
+                            ],
+                            "_original": "「どうした～？ちんぽ、ビクンビクンって脈打ってるぞ～？」"
                         },
                         {
                             "code": 101,
@@ -6008,8 +6089,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「く…こ、これは…なんでもないですから…」"
-                            ]
+                                "\"Ngh... Th-this is... It's nothing...\""
+                            ],
+                            "_original": "「く…こ、これは…なんでもないですから…」"
                         },
                         {
                             "code": 101,
@@ -6019,15 +6101,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ビクビクって見られてるだけで反応してるな～？」"
-                            ]
+                                "\"It's twitching all over just from being looked at, huh～?\""
+                            ],
+                            "_original": "「ビクビクって見られてるだけで反応してるな～？」"
                         },
                         {
                             "code": 231,
@@ -6053,15 +6137,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「亀頭もぷりっぷりでパンパン、見てるだけで射精しちゃうんじゃないのか～？」"
-                            ]
+                                "\"Your head's all plump and swollen tight, too. Aren't you\ngonna cum just from me watching～?\""
+                            ],
+                            "_original": "「亀頭もぷりっぷりでパンパン、見てるだけで射精しちゃうんじゃないのか～？」"
                         },
                         {
                             "code": 101,
@@ -6078,8 +6164,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「そ、そんな事…あるわけないじゃないですか…」"
-                            ]
+                                "\"Th-there's no way... that's gonna happen...\""
+                            ],
+                            "_original": "「そ、そんな事…あるわけないじゃないですか…」"
                         },
                         {
                             "code": 101,
@@ -6089,15 +6176,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「腰も情けなくヘコヘコしてるけど～？」"
-                            ]
+                                "\"Then why're your hips humping away so pathetically～?\""
+                            ],
+                            "_original": "「腰も情けなくヘコヘコしてるけど～？」"
                         },
                         {
                             "code": 101,
@@ -6107,15 +6196,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「見てるだけじゃかわいそうだからな～？こうやってぇ…」"
-                            ]
+                                "\"Just watching would be mean, wouldn't it～? So I'll do it\nlike thiiis...\""
+                            ],
+                            "_original": "「見てるだけじゃかわいそうだからな～？こうやってぇ…」"
                         },
                         {
                             "code": 231,
@@ -6141,15 +6232,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んべぇ…♡」"
-                            ]
+                                "\"Nbleh...♡\""
+                            ],
+                            "_original": "「んべぇ…♡」"
                         },
                         {
                             "code": 101,
@@ -6166,8 +6259,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「はぅっ！？な、何を…」"
-                            ]
+                                "\"Hauh!? Wh-what are you...\""
+                            ],
+                            "_original": "「はぅっ！？な、何を…」"
                         },
                         {
                             "code": 101,
@@ -6177,15 +6271,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ツバを垂らしてるんだよ～、そのままシコシコしたら痛いだろ～？」"
-                            ]
+                                "\"I'm drooling some spit on it～. Stroking it dry would hurt,\nright～?\""
+                            ],
+                            "_original": "「ツバを垂らしてるんだよ～、そのままシコシコしたら痛いだろ～？」"
                         },
                         {
                             "code": 101,
@@ -6195,15 +6291,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「お姉さんは優しいからな～」"
-                            ]
+                                "\"Big sis here is nice like that～\""
+                            ],
+                            "_original": "「お姉さんは優しいからな～」"
                         },
                         {
                             "code": 101,
@@ -6213,15 +6311,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「いっぱい少年の事を気持ちよくするための準備してるんだよ～」"
-                            ]
+                                "\"I'm getting you all ready so I can make you feel super\ngood, kiddo～\""
+                            ],
+                            "_original": "「いっぱい少年の事を気持ちよくするための準備してるんだよ～」"
                         },
                         {
                             "code": 101,
@@ -6238,8 +6338,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「あくぅ…あったかい…」"
-                            ]
+                                "\"Akuh... It's warm...\""
+                            ],
+                            "_original": "「あくぅ…あったかい…」"
                         },
                         {
                             "code": 231,
@@ -6265,15 +6366,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「天然のローションだぞ～？お姉さんのツバ、ありがたく受け取れよ～」"
-                            ]
+                                "\"All-natural lube～! Be grateful for big sis's spit～\""
+                            ],
+                            "_original": "「天然のローションだぞ～？お姉さんのツバ、ありがたく受け取れよ～」"
                         },
                         {
                             "code": 101,
@@ -6283,15 +6386,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「くぅ…あっという間にちんぽがトロトロになってるぅ…」"
-                            ]
+                                "\"Kuuh... Your cock got all gooey in no time...\""
+                            ],
+                            "_original": "「くぅ…あっという間にちんぽがトロトロになってるぅ…」"
                         },
                         {
                             "code": 101,
@@ -6301,15 +6406,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「そんじゃ…くちゅくちゅ～」"
-                            ]
+                                "\"Alrighty then... squish squish～\""
+                            ],
+                            "_original": "「そんじゃ…くちゅくちゅ～」"
                         },
                         {
                             "code": 250,
@@ -6338,8 +6445,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「はぅっ！？んあぁぁ！？」"
-                            ]
+                                "\"Hauh!? Nnaaah!?\""
+                            ],
+                            "_original": "「はぅっ！？んあぁぁ！？」"
                         },
                         {
                             "code": 231,
@@ -6365,15 +6473,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んふふ～、どうした少年～さっきまでの威勢はどこいった～？」"
-                            ]
+                                "\"Nfufu～, what's wrong, kiddo～? Where'd all that bravado\ngo～?\""
+                            ],
+                            "_original": "「んふふ～、どうした少年～さっきまでの威勢はどこいった～？」"
                         },
                         {
                             "code": 101,
@@ -6390,8 +6500,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ま、待って…これ…刺激ヤバい…っ！」"
-                            ]
+                                "\"W-wait... This... It's way too intense...!\""
+                            ],
+                            "_original": "「ま、待って…これ…刺激ヤバい…っ！」"
                         },
                         {
                             "code": 101,
@@ -6401,15 +6512,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ほれほれ～、ぐちゅぐちゅって下品な音出てるぞ～？」"
-                            ]
+                                "\"C'mon, c'mon～, listen to those dirty squelchy noises～\""
+                            ],
+                            "_original": "「ほれほれ～、ぐちゅぐちゅって下品な音出てるぞ～？」"
                         },
                         {
                             "code": 101,
@@ -6419,15 +6532,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「お姉さんの手まんこは気持ちいいだろ～？」"
-                            ]
+                                "\"Big sis's hand-pussy feels good, doesn't it～?\""
+                            ],
+                            "_original": "「お姉さんの手まんこは気持ちいいだろ～？」"
                         },
                         {
                             "code": 231,
@@ -6453,15 +6568,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「カリの方も刺激してやるからな～」"
-                            ]
+                                "\"I'll work your crown too～\""
+                            ],
+                            "_original": "「カリの方も刺激してやるからな～」"
                         },
                         {
                             "code": 101,
@@ -6478,8 +6595,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「はぅっ！？んぐぅぅっ！？ま、待ってぇっ！」"
-                            ]
+                                "\"Hauh!? Nguuuh!? W-waaait!\""
+                            ],
+                            "_original": "「はぅっ！？んぐぅぅっ！？ま、待ってぇっ！」"
                         },
                         {
                             "code": 101,
@@ -6489,15 +6607,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「真剣勝負なんだから相手は待ってくれないぞ～」"
-                            ]
+                                "\"This is a serious match, your opponent's not gonna wait for\nyou～\""
+                            ],
+                            "_original": "「真剣勝負なんだから相手は待ってくれないぞ～」"
                         },
                         {
                             "code": 101,
@@ -6514,8 +6634,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「あ…だめ…イっちゃう…イっく…！」"
-                            ]
+                                "\"Ah... No... I'm gonna cum... I'm cumming...!\""
+                            ],
+                            "_original": "「あ…だめ…イっちゃう…イっく…！」"
                         },
                         {
                             "code": 231,
@@ -6546,15 +6667,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「はいだ～め～」"
-                            ]
+                                "\"Nope, no you don't～\""
+                            ],
+                            "_original": "「はいだ～め～」"
                         },
                         {
                             "code": 101,
@@ -6571,8 +6694,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「えっ！？な、なんでぇ…」"
-                            ]
+                                "\"Huh!? Wh-whyyy...\""
+                            ],
+                            "_original": "「えっ！？な、なんでぇ…」"
                         },
                         {
                             "code": 101,
@@ -6582,15 +6706,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んふふ～、ちゃんと我慢できるんでしょ～？」"
-                            ]
+                                "\"Nfufu～, you can hold it in just fine, right～?\""
+                            ],
+                            "_original": "「んふふ～、ちゃんと我慢できるんでしょ～？」"
                         },
                         {
                             "code": 231,
@@ -6635,8 +6761,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「あぅ…またシコシコきたぁ…また…イっくぅ…！」"
-                            ]
+                                "\"Auh... She's stroking again... I'm gonna... cuuum...!\""
+                            ],
+                            "_original": "「あぅ…またシコシコきたぁ…また…イっくぅ…！」"
                         },
                         {
                             "code": 231,
@@ -6662,15 +6789,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「はい、終わり～」"
-                            ]
+                                "\"Aaand, done～\""
+                            ],
+                            "_original": "「はい、終わり～」"
                         },
                         {
                             "code": 251,
@@ -6685,15 +6814,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「えぇっ！？あ…ぅぅっ！！」"
-                            ]
+                                "\"Whaaat!? Ah... uuugh!!\""
+                            ],
+                            "_original": "「えぇっ！？あ…ぅぅっ！！」"
                         },
                         {
                             "code": 101,
@@ -6703,15 +6834,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「どうした少年～、切ない表情になってるぞ～」"
-                            ]
+                                "\"What's wrong, kiddo～? You're making such a pitiful face～\""
+                            ],
+                            "_original": "「どうした少年～、切ない表情になってるぞ～」"
                         },
                         {
                             "code": 231,
@@ -6744,8 +6877,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「くぅ…イきたいのにぃ…寸止めされたらぁ…」"
-                            ]
+                                "\"Kuuh... I wanna cum so bad... but if you keep edging me...\""
+                            ],
+                            "_original": "「くぅ…イきたいのにぃ…寸止めされたらぁ…」"
                         },
                         {
                             "code": 231,
@@ -6771,15 +6905,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「はい、まただめ～」"
-                            ]
+                                "\"Aaand, nope again～\""
+                            ],
+                            "_original": "「はい、まただめ～」"
                         },
                         {
                             "code": 101,
@@ -6796,8 +6932,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ふぁぁ！こんなの…おかしくなるぅ…！」"
-                            ]
+                                "\"Fwaaah! This is... gonna drive me crazy...!\""
+                            ],
+                            "_original": "「ふぁぁ！こんなの…おかしくなるぅ…！」"
                         },
                         {
                             "code": 231,
@@ -6823,15 +6960,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「よだれも追加してやるからな～」"
-                            ]
+                                "\"I'll add some more drool for ya～\""
+                            ],
+                            "_original": "「よだれも追加してやるからな～」"
                         },
                         {
                             "code": 101,
@@ -6841,15 +6980,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んべぇ…どろどろのぐちゃぐちゃになってる…」"
-                            ]
+                                "\"Nbleh... It's all gooey and sloppy now...\""
+                            ],
+                            "_original": "「んべぇ…どろどろのぐちゃぐちゃになってる…」"
                         },
                         {
                             "code": 101,
@@ -6859,15 +7000,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「思い切りしこしこ～どうだ～気持ちいいか少年～」"
-                            ]
+                                "\"Stroke stroke, nice and hard～ How's that～? Feel good,\nkiddo～?\""
+                            ],
+                            "_original": "「思い切りしこしこ～どうだ～気持ちいいか少年～」"
                         },
                         {
                             "code": 250,
@@ -6896,8 +7039,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んあぁぁっ！すごいっ…ぐちゅぐちゅって…音、エロすぎるぅ…」"
-                            ]
+                                "\"Nnaaah! Amazing... that squelching... the sound's way too\nlewd...\""
+                            ],
+                            "_original": "「んあぁぁっ！すごいっ…ぐちゅぐちゅって…音、エロすぎるぅ…」"
                         },
                         {
                             "code": 231,
@@ -6923,15 +7067,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「手まんこの中、あつあつになってるぞ～」"
-                            ]
+                                "\"It's getting all hot inside my hand-pussy～\""
+                            ],
+                            "_original": "「手まんこの中、あつあつになってるぞ～」"
                         },
                         {
                             "code": 101,
@@ -6941,15 +7087,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ちんぽビクビクさせて、もう限界か～？」"
-                            ]
+                                "\"Your cock's twitching like crazy, are you at your limit\nalready～?\""
+                            ],
+                            "_original": "「ちんぽビクビクさせて、もう限界か～？」"
                         },
                         {
                             "code": 101,
@@ -6959,15 +7107,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ほら、ベロからよだれが糸引いてて…エロいな～」"
-                            ]
+                                "\"Look, my drool's stringing off my tongue... So lewd～\""
+                            ],
+                            "_original": "「ほら、ベロからよだれが糸引いてて…エロいな～」"
                         },
                         {
                             "code": 101,
@@ -6984,8 +7134,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「くぅ…だめぇ…腰溶けちゃうぅ…！」"
-                            ]
+                                "\"Kuuh... No... My hips are melting...!\""
+                            ],
+                            "_original": "「くぅ…だめぇ…腰溶けちゃうぅ…！」"
                         },
                         {
                             "code": 231,
@@ -7011,15 +7162,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「じゃあちゃんとお願いしてみろ～」"
-                            ]
+                                "\"Then beg me properly～\""
+                            ],
+                            "_original": "「じゃあちゃんとお願いしてみろ～」"
                         },
                         {
                             "code": 101,
@@ -7029,15 +7182,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「イきたいです、負けを認めるからびゅーびゅーさせて下さいって…」"
-                            ]
+                                "\"Like, 'I wanna cum, I admit defeat, so please let me spurt\nand spurt'...\""
+                            ],
+                            "_original": "「イきたいです、負けを認めるからびゅーびゅーさせて下さいって…」"
                         },
                         {
                             "code": 101,
@@ -7047,15 +7202,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ちゃんとお願いできたらイかせてやるぞ～」"
-                            ]
+                                "\"If you can beg properly, I'll let you cum～\""
+                            ],
+                            "_original": "「ちゃんとお願いできたらイかせてやるぞ～」"
                         },
                         {
                             "code": 101,
@@ -7072,8 +7229,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んぁぁ！も…だめぇ…っ！」"
-                            ]
+                                "\"Nnaah! I... can't take it...!\""
+                            ],
+                            "_original": "「んぁぁ！も…だめぇ…っ！」"
                         },
                         {
                             "code": 231,
@@ -7106,8 +7264,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「イか…せて…下さい…」"
-                            ]
+                                "\"Please... let me... cum...\""
+                            ],
+                            "_original": "「イか…せて…下さい…」"
                         },
                         {
                             "code": 101,
@@ -7117,15 +7276,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「なんだ～？聞こえないぞ～？どびゅどびゅしたくないのか～？」"
-                            ]
+                                "\"What's that～? I can't hear you～? Don't you wanna gush\neverywhere～?\""
+                            ],
+                            "_original": "「なんだ～？聞こえないぞ～？どびゅどびゅしたくないのか～？」"
                         },
                         {
                             "code": 101,
@@ -7142,8 +7303,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「イっ！イかせて下さい！俺の負けですぅっ！どびゅどびゅさせて下さいぃぃ！！」"
-                            ]
+                                "\"Le-! Let me cum, please! I lose! Please let me gush it all\nouuut!!\""
+                            ],
+                            "_original": "「イっ！イかせて下さい！俺の負けですぅっ！どびゅどびゅさせて下さいぃぃ！！」"
                         },
                         {
                             "code": 231,
@@ -7169,15 +7331,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んふふ～素直だな～、それじゃ…」"
-                            ]
+                                "\"Nfufu～ Good boy, being so honest～ Well then...\""
+                            ],
+                            "_original": "「んふふ～素直だな～、それじゃ…」"
                         },
                         {
                             "code": 101,
@@ -7187,15 +7351,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「雑魚射精きめてみろ～ほら～思いっきりどびゅどびゅしろ～」"
-                            ]
+                                "\"Let's see that loser cumshot～ C'mon～ Shoot it all out as\nhard as you can～\""
+                            ],
+                            "_original": "「雑魚射精きめてみろ～ほら～思いっきりどびゅどびゅしろ～」"
                         },
                         {
                             "code": 101,
@@ -7212,8 +7378,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ふぁぁ！！イぐっ…イくイくイくっ！イっちゃうぅぅ～～～！！」"
-                            ]
+                                "\"Fwaah!! I'm cumming... cumming, cumming, cumming! I'm\ncummiiing～～～!!\""
+                            ],
+                            "_original": "「ふぁぁ！！イぐっ…イくイくイくっ！イっちゃうぅぅ～～～！！」"
                         },
                         {
                             "code": 251,
@@ -7270,8 +7437,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んあぁぁぁぁ～～～！！」"
-                            ]
+                                "\"Nnaaaaaah～～～!!\""
+                            ],
+                            "_original": "「んあぁぁぁぁ～～～！！」"
                         },
                         {
                             "code": 231,
@@ -7297,15 +7465,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「ふわぁ…すっごい飛び出てるぞ～」"
-                            ]
+                                "\"Whoa... that's a whole lotta spurting～\""
+                            ],
+                            "_original": "「ふわぁ…すっごい飛び出てるぞ～」"
                         },
                         {
                             "code": 231,
@@ -7331,15 +7501,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「どびゅどびゅって真っ白なザーメン、ちんぽからあふれ出てるな～」"
-                            ]
+                                "\"Pure white jizz just gushing outta your cock, spurt spurt～\""
+                            ],
+                            "_original": "「どびゅどびゅって真っ白なザーメン、ちんぽからあふれ出てるな～」"
                         },
                         {
                             "code": 101,
@@ -7356,8 +7528,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「あぐっ！ありがと…ござ…ましゅ…」"
-                            ]
+                                "\"Agh! Th-thank... you... so... mush...\""
+                            ],
+                            "_original": "「あぐっ！ありがと…ござ…ましゅ…」"
                         },
                         {
                             "code": 101,
@@ -7367,15 +7540,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「んふふ、手も顔もべたべた、よっぽど気持ちよかったんだな～？」"
-                            ]
+                                "\"Nfufu, my hands and face are all sticky. Musta felt real\ngood, huh～?\""
+                            ],
+                            "_original": "「んふふ、手も顔もべたべた、よっぽど気持ちよかったんだな～？」"
                         },
                         {
                             "code": 101,
@@ -7392,8 +7567,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「うぅ……」"
-                            ]
+                                "\"Uuh......\""
+                            ],
+                            "_original": "「うぅ……」"
                         },
                         {
                             "code": 122,
@@ -7574,15 +7750,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「さっぱりしたか～？青臭い匂いむんむんさせてるな～」"
-                            ]
+                                "\\SE[4]\"Feel refreshed～? You're giving off a real thick, musky\nstink～\""
+                            ],
+                            "_original": "\\SE[4]「さっぱりしたか～？青臭い匂いむんむんさせてるな～」"
                         },
                         {
                             "code": 101,
@@ -7599,8 +7777,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「はぁ…はぁ…すごい…気持ちよかったです…」"
-                            ]
+                                "\\SE[4]\"Hah... hah... that was... amazing... it felt so good...\""
+                            ],
+                            "_original": "\\SE[4]「はぁ…はぁ…すごい…気持ちよかったです…」"
                         },
                         {
                             "code": 101,
@@ -7610,15 +7789,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[3]「まぁ勝負は私の勝ちだけど～イき顏かわいかったから特別にいいこと教えてあげるよ～」"
-                            ]
+                                "\\SE[3]\"Well, I won the match～ but your cumming face was so cute,\nI'll tell you somethin' nice as a special treat～\""
+                            ],
+                            "_original": "\\SE[3]「まぁ勝負は私の勝ちだけど～イき顏かわいかったから特別にいいこと教えてあげるよ～」"
                         },
                         {
                             "code": 101,
@@ -7628,15 +7809,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「君の欲しいものは多分公民館の消火器の裏にあると思うな～」"
-                            ]
+                                "\\SE[4]\"I think what you're lookin' for is prob'ly behind the fire\nextinguisher at the Community Center～\""
+                            ],
+                            "_original": "\\SE[4]「君の欲しいものは多分公民館の消火器の裏にあると思うな～」"
                         },
                         {
                             "code": 101,
@@ -7646,33 +7829,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[4]「これは私の独り言だからね～」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 1,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "\\SE[2]「え…それって……？」"
-                            ]
+                                "\\SE[4]\"I'm just talkin' to myself here, y'know～\""
+                            ],
+                            "_original": "\\SE[4]「これは私の独り言だからね～」"
                         },
                         {
                             "code": 101,
@@ -7689,8 +7856,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（もしかして…のどかさん、俺の為にわざと酔ったフリを…？）"
-                            ]
+                                "\\SE[2]\"Huh... what do you mean...?\""
+                            ],
+                            "_original": "\\SE[2]「え…それって……？」"
                         },
                         {
                             "code": 101,
@@ -7700,15 +7868,16 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[5]「う～ん何～？酔ってるから聞こえな～い」"
-                            ]
+                                "\\SE[1](Could it be... Nodoka-san's been pretending to be drunk on\npurpose... for my sake...?)"
+                            ],
+                            "_original": "\\SE[1]（もしかして…のどかさん、俺の為にわざと酔ったフリを…？）"
                         },
                         {
                             "code": 101,
@@ -7718,15 +7887,37 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[3]「記憶がないな～、もうちょっと飲んでから思い出してみるか～」"
-                            ]
+                                "\\SE[5]\"Hmm～ What～? I'm drunk, so I can't hear youuu～\""
+                            ],
+                            "_original": "\\SE[5]「う～ん何～？酔ってるから聞こえな～い」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 1,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 1,
+                            "parameters": [
+                                "\\SE[3]\"Can't remember a thing～ Maybe I'll try rememberin' after a\nfew more drinks～\""
+                            ],
+                            "_original": "\\SE[3]「記憶がないな～、もうちょっと飲んでから思い出してみるか～」"
                         },
                         {
                             "code": 357,
@@ -8115,8 +8306,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[2]「…のどかさん…本当に酔ってるのか…？」"
-                            ]
+                                "\\SE[2]\"...Nodoka-san... is she really drunk...?\""
+                            ],
+                            "_original": "\\SE[2]「…のどかさん…本当に酔ってるのか…？」"
                         },
                         {
                             "code": 101,
@@ -8133,8 +8325,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[2]「とにかく今の情報が本当なら…公民館の消火器に何かありそうだ…」"
-                            ]
+                                "\\SE[2]\"Anyway, if what she said is true... there might be\nsomething at the Community Center's fire extinguisher...\""
+                            ],
+                            "_original": "\\SE[2]「とにかく今の情報が本当なら…公民館の消火器に何かありそうだ…」"
                         },
                         {
                             "code": 357,
@@ -8435,15 +8628,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「お～少年！ちょっとちょっと～」"
-                            ]
+                                "\\SE[1]\"Oh～ Kiddo! Hey, hey, c'mere～\""
+                            ],
+                            "_original": "\\SE[1]「お～少年！ちょっとちょっと～」"
                         },
                         {
                             "code": 101,
@@ -8460,8 +8655,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（突然声をかけられた……なんだこの人）"
-                            ]
+                                "\\SE[1](Someone just called out to me out of nowhere... Who is\nthis?)"
+                            ],
+                            "_original": "\\SE[1]（突然声をかけられた……なんだこの人）"
                         },
                         {
                             "code": 101,
@@ -8471,51 +8667,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「そんな顔しないでよ～？お姉さんは怖くないぞ～」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「あ、えっと……こんにちは。どちらの方ですか」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "のどか"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「この村に住んでる人間に決まってるだろ～」"
-                            ]
+                                "\\SE[4]\"Don't make that face～ Big sis here isn't scary at all～\""
+                            ],
+                            "_original": "\\SE[4]「そんな顔しないでよ～？お姉さんは怖くないぞ～」"
                         },
                         {
                             "code": 101,
@@ -8532,8 +8694,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（お酒の匂いがする……昼間から飲んでるのか）"
-                            ]
+                                "\\SE[2]\"Ah, um... Hello. And you are...?\""
+                            ],
+                            "_original": "\\SE[2]「あ、えっと……こんにちは。どちらの方ですか」"
                         },
                         {
                             "code": 101,
@@ -8543,76 +8706,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「今夜は村に来た人への飲み会があるんだぞ～、絶対来いよ～！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「は、はあ……」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "のどか"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「あ、ちなみにお姉さん、酔っぱらうと夜フラフラしちゃうんだよね～」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "のどか"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「この前も西の方でフラフラして記憶なくして、"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "男の子にちょっとエッチなことしちゃったらしくて～……覚えてないんだけど」"
-                            ]
+                                "\\SE[1]\"Someone who lives in this village, obviously～\""
+                            ],
+                            "_original": "\\SE[1]「この村に住んでる人間に決まってるだろ～」"
                         },
                         {
                             "code": 101,
@@ -8629,8 +8733,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（……なにそれ怖い）"
-                            ]
+                                "\\SE[1](She smells like booze... Is she drinking in the middle of\nthe day?)"
+                            ],
+                            "_original": "\\SE[1]（お酒の匂いがする……昼間から飲んでるのか）"
                         },
                         {
                             "code": 101,
@@ -8640,15 +8745,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「まあ関係ないか～！それじゃな～！」"
-                            ]
+                                "\\SE[3]\"Tonight there's a drinking party for folks who've come to\nthe village～ You'd better show up～!\""
+                            ],
+                            "_original": "\\SE[3]「今夜は村に来た人への飲み会があるんだぞ～、絶対来いよ～！」"
                         },
                         {
                             "code": 101,
@@ -8665,8 +8772,107 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（いや絶対関係あるだろ……）"
+                                "\\SE[2]\"U-Uh, okay...\""
+                            ],
+                            "_original": "\\SE[2]「は、はあ……」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Oh, by the way, when big sis gets drunk, I tend to wander\naround at night～\""
+                            ],
+                            "_original": "\\SE[1]「あ、ちなみにお姉さん、酔っぱらうと夜フラフラしちゃうんだよね～」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"The other day I was stumbling around out west, blacked out,\nand apparently did some kinda naughty stuff to a boy～... Not\nthat I remember any of it.\""
+                            ],
+                            "_original": "\\SE[4]「この前も西の方でフラフラして記憶なくして、\n男の子にちょっとエッチなことしちゃったらしくて～……覚えてないんだけど」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](...Okay, that's terrifying.)"
+                            ],
+                            "_original": "\\SE[1]（……なにそれ怖い）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3]\"Well, nothing to do with you～! See ya～!\""
+                            ],
+                            "_original": "\\SE[3]「まあ関係ないか～！それじゃな～！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](No, it definitely has something to do with me...)"
+                            ],
+                            "_original": "\\SE[1]（いや絶対関係あるだろ……）"
                         },
                         {
                             "code": 0,
@@ -8824,15 +9030,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「飲み会、楽しかったな～！」"
-                            ]
+                                "\\SE[3]\"That drinking party was a blast～!\""
+                            ],
+                            "_original": "\\SE[3]「飲み会、楽しかったな～！」"
                         },
                         {
                             "code": 101,
@@ -8849,8 +9057,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ……お世話になりました」"
-                            ]
+                                "\\SE[2]\"Ah... thanks for everything.\""
+                            ],
+                            "_original": "\\SE[2]「あ……お世話になりました」"
                         },
                         {
                             "code": 101,
@@ -8860,15 +9069,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「少年、なかなかやるじゃないか～！」"
-                            ]
+                                "\\SE[4]\"Kiddo, you're not bad at all～!\""
+                            ],
+                            "_original": "\\SE[4]「少年、なかなかやるじゃないか～！」"
                         },
                         {
                             "code": 101,
@@ -8885,8 +9096,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「どういう意味ですか……」"
-                            ]
+                                "\\SE[2]\"What's that supposed to mean...\""
+                            ],
+                            "_original": "\\SE[2]「どういう意味ですか……」"
                         },
                         {
                             "code": 101,
@@ -8896,15 +9108,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「ふふ～ん、いい意味だぞ～」"
-                            ]
+                                "\\SE[3]\"Fufu～n, it means somethin' good～\""
+                            ],
+                            "_original": "\\SE[3]「ふふ～ん、いい意味だぞ～」"
                         },
                         {
                             "code": 0,
@@ -9173,15 +9387,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「少年！今日は相撲だな～！全力でやれよ～！」"
-                            ]
+                                "\\SE[3]\"Kiddo! It's sumo day today～! Give it all ya got～!\""
+                            ],
+                            "_original": "\\SE[3]「少年！今日は相撲だな～！全力でやれよ～！」"
                         },
                         {
                             "code": 101,
@@ -9198,8 +9414,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「のどかさんも来るんですか」"
-                            ]
+                                "\\SE[2]\"You're coming too, Nodoka-san?\""
+                            ],
+                            "_original": "\\SE[2]「のどかさんも来るんですか」"
                         },
                         {
                             "code": 101,
@@ -9209,15 +9426,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「当たり前だろ～、応援してやるからな～！」"
-                            ]
+                                "\\SE[1]\"Well, duh～! I'll be cheerin' you on～!\""
+                            ],
+                            "_original": "\\SE[1]「当たり前だろ～、応援してやるからな～！」"
                         },
                         {
                             "code": 101,
@@ -9234,8 +9453,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……ありがとうございます」"
-                            ]
+                                "\\SE[2]\"......Thanks.\""
+                            ],
+                            "_original": "\\SE[2]「……ありがとうございます」"
                         },
                         {
                             "code": 101,
@@ -9245,15 +9465,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「全力で戦えよ～！」"
-                            ]
+                                "\\SE[3]\"Fight with everything ya got～!\""
+                            ],
+                            "_original": "\\SE[3]「全力で戦えよ～！」"
                         },
                         {
                             "code": 0,
@@ -9462,15 +9684,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「少年！よく頑張ったな～！」"
-                            ]
+                                "\\SE[3]\"Kiddo! You did great out there～!\""
+                            ],
+                            "_original": "\\SE[3]「少年！よく頑張ったな～！」"
                         },
                         {
                             "code": 101,
@@ -9487,8 +9711,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ありがとうございます、ヘロヘロですけど」"
-                            ]
+                                "\\SE[2]\"Thank you, though I'm totally wiped out.\""
+                            ],
+                            "_original": "\\SE[2]「ありがとうございます、ヘロヘロですけど」"
                         },
                         {
                             "code": 101,
@@ -9498,15 +9723,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「いいもん見せてもらったぞ～！」"
-                            ]
+                                "\\SE[4]\"That was a real nice show you gave me～!\""
+                            ],
+                            "_original": "\\SE[4]「いいもん見せてもらったぞ～！」"
                         },
                         {
                             "code": 101,
@@ -9523,8 +9750,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……どこをどう見てたんですか」"
-                            ]
+                                "\\SE[2]\"......And just what exactly were you looking at?\""
+                            ],
+                            "_original": "\\SE[2]「……どこをどう見てたんですか」"
                         },
                         {
                             "code": 101,
@@ -9534,15 +9762,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「全部だぞ～全部！あっはっは～！」"
-                            ]
+                                "\\SE[3]\"Everything～ Every last bit! Ahahaha～!\""
+                            ],
+                            "_original": "\\SE[3]「全部だぞ～全部！あっはっは～！」"
                         },
                         {
                             "code": 0,
@@ -9663,15 +9893,17 @@
                                 0,
                                 0,
                                 2,
-                                "ちひろ"
-                            ]
+                                "Chihiro"
+                            ],
+                            "_original": "ちひろ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「神社、行った？絵馬けっこう面白いよ」"
-                            ]
+                                "\"Have you been to the shrine? The ema plaques there are\npretty funny.\""
+                            ],
+                            "_original": "「神社、行った？絵馬けっこう面白いよ」"
                         },
                         {
                             "code": 101,
@@ -9681,15 +9913,17 @@
                                 0,
                                 0,
                                 2,
-                                "ちひろ"
-                            ]
+                                "Chihiro"
+                            ],
+                            "_original": "ちひろ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「『何でも言うことを聞いてくれる男の子が見つかりますように』とか書いてあってさ」"
-                            ]
+                                "\"People write stuff like \"I hope I find a boy who'll do\nanything I say.\"\""
+                            ],
+                            "_original": "「『何でも言うことを聞いてくれる男の子が見つかりますように』とか書いてあってさ」"
                         },
                         {
                             "code": 101,
@@ -9699,15 +9933,17 @@
                                 0,
                                 0,
                                 2,
-                                "ちひろ"
-                            ]
+                                "Chihiro"
+                            ],
+                            "_original": "ちひろ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「私も、そういう男の子と結婚してここに閉じ込めたいなって、ちょっと思っちゃう」"
-                            ]
+                                "\"Honestly, it kinda makes me want to marry a boy like that\nand keep him locked up here too.\""
+                            ],
+                            "_original": "「私も、そういう男の子と結婚してここに閉じ込めたいなって、ちょっと思っちゃう」"
                         },
                         {
                             "code": 101,
@@ -9724,8 +9960,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（閉じ込めたい……？）"
-                            ]
+                                "\\SE[1](Keep him locked up...?)"
+                            ],
+                            "_original": "\\SE[1]（閉じ込めたい……？）"
                         },
                         {
                             "code": 0,
@@ -10089,8 +10326,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（なんだか怪しげな本が落ちてるぞ）"
-                            ]
+                                "\\SE[1](Looks like there's some sketchy book lying here.)"
+                            ],
+                            "_original": "\\SE[1]（なんだか怪しげな本が落ちてるぞ）"
                         },
                         {
                             "code": 101,
@@ -10107,8 +10345,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（どれどれ……）"
-                            ]
+                                "\\SE[1](Let's see......)"
+                            ],
+                            "_original": "\\SE[1]（どれどれ……）"
                         },
                         {
                             "code": 101,
@@ -10125,8 +10364,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（「背徳射精 ドキドキ潜入調査」……？なんだこれ）"
-                            ]
+                                "\\SE[1](\"Forbidden Ejaculation: A Heart-Pounding Undercover\nInvestigation\"......? What the hell is this?)"
+                            ],
+                            "_original": "\\SE[1]（「背徳射精 ドキドキ潜入調査」……？なんだこれ）"
                         },
                         {
                             "code": 357,
@@ -10162,21 +10402,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "※「背徳射精 ドキドキ潜入調査」を読みますか？"
-                            ]
+                                "※Read \"Forbidden Ejaculation: A Heart-Pounding Undercover\nInvestigation\"?"
+                            ],
+                            "_original": "※「背徳射精 ドキドキ潜入調査」を読みますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "背徳射精 ドキドキ潜入調査を読む",
-                                    "背徳射精 ドキドキ潜入調査を読まない"
+                                    "Read \"Forbidden Cumshot: A Heart-Pounding Undercover Investigation\"",
+                                    "Don't read \"Forbidden Cumshot: A Heart-Pounding Undercover Investigation\""
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "背徳射精 ドキドキ潜入調査を読む",
+                                "背徳射精 ドキドキ潜入調査を読まない"
                             ]
                         },
                         {
@@ -10251,8 +10496,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "「どれどれ……」"
-                            ]
+                                "\"Let's see......\""
+                            ],
+                            "_original": "「どれどれ……」"
                         },
                         {
                             "code": 101,
@@ -10269,8 +10515,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（週刊誌の記者が、繁華街のアングラスポットを調査する話なのか……）"
-                            ]
+                                "(So it's about a weekly tabloid reporter investigating\nunderground spots in the nightlife district......)"
+                            ],
+                            "_original": "（週刊誌の記者が、繁華街のアングラスポットを調査する話なのか……）"
                         },
                         {
                             "code": 101,
@@ -10287,8 +10534,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（記者であることがバレないように、オナクラとかメンズエステとか、ハプニングバーに潜入する話なのか……）"
-                            ]
+                                "(He goes undercover at masturbation clubs, men's massage\nparlors, and happening bars, without letting anyone find out\nhe's a reporter......)"
+                            ],
+                            "_original": "（記者であることがバレないように、オナクラとかメンズエステとか、ハプニングバーに潜入する話なのか……）"
                         },
                         {
                             "code": 101,
@@ -10305,8 +10553,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（潜入取材っていう設定のせいか、状況描写がやけに細かいな）"
-                            ]
+                                "(Maybe it's the undercover-reporting premise, but the\ndescriptions are weirdly detailed.)"
+                            ],
+                            "_original": "（潜入取材っていう設定のせいか、状況描写がやけに細かいな）"
                         },
                         {
                             "code": 101,
@@ -10323,8 +10572,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（作者、絶対この道のプロだろ……生粋の変態だな）"
-                            ]
+                                "(The author's gotta be a pro at this stuff... a pervert\nthrough and through.)"
+                            ],
+                            "_original": "（作者、絶対この道のプロだろ……生粋の変態だな）"
                         },
                         {
                             "code": 108,
@@ -10364,8 +10614,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（マジックミラー越しに、ギャルに見られながら放尿して、そのまま射精しちゃうシーンがあるのか……）"
-                            ]
+                                "(There's a scene where he pees while gyaru watch him through\na magic mirror, and then he just cums right there......)"
+                            ],
+                            "_original": "（マジックミラー越しに、ギャルに見られながら放尿して、そのまま射精しちゃうシーンがあるのか……）"
                         },
                         {
                             "code": 101,
@@ -10382,8 +10633,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（ハプバーで女性客に見られながら、SEXするシーンまであるのか……）"
-                            ]
+                                "(There's even a scene where he has sex at a happening bar\nwhile female customers watch......)"
+                            ],
+                            "_original": "（ハプバーで女性客に見られながら、SEXするシーンまであるのか……）"
                         },
                         {
                             "code": 108,
@@ -10423,8 +10675,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（オナクラで、手コキとか、フェラとかSEXとか……盛りだくさんだな、これ）"
-                            ]
+                                "(Handjobs, blowjobs, sex at the masturbation club...... this\nthing's packed.)"
+                            ],
+                            "_original": "（オナクラで、手コキとか、フェラとかSEXとか……盛りだくさんだな、これ）"
                         },
                         {
                             "code": 101,
@@ -10441,8 +10694,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（メンズエステで、裏オプがあることを突き止めて、最終的にSEXしちゃうのか）"
-                            ]
+                                "(At the men's massage parlor he figures out there are secret\noptions, and in the end he has sex.)"
+                            ],
+                            "_original": "（メンズエステで、裏オプがあることを突き止めて、最終的にSEXしちゃうのか）"
                         },
                         {
                             "code": 101,
@@ -10459,8 +10713,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（こういう世界も、あるんだな……ちょっと気になるかも）"
-                            ]
+                                "(So that kind of world exists, huh...... I'm kinda curious.)"
+                            ],
+                            "_original": "（こういう世界も、あるんだな……ちょっと気になるかも）"
                         },
                         {
                             "code": 101,
@@ -10477,8 +10732,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "（すごいリアルな作品だなあ）"
-                            ]
+                                "(This is a seriously realistic book.)"
+                            ],
+                            "_original": "（すごいリアルな作品だなあ）"
                         },
                         {
                             "code": 235,
@@ -10522,8 +10778,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（……いや、やめとこう）"
-                            ]
+                                "\\SE[1](......No, better not.)"
+                            ],
+                            "_original": "\\SE[1]（……いや、やめとこう）"
                         },
                         {
                             "code": 0,

@@ -2480,8 +2480,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「相撲をしなきゃ…」"
-                            ]
+                                "\\SE[22]\"I have to do sumo...\""
+                            ],
+                            "_original": "\\SE[22]「相撲をしなきゃ…」"
                         },
                         {
                             "code": 205,
@@ -2652,8 +2653,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「相撲をしなきゃ…」"
-                            ]
+                                "\\SE[22]\"I have to do sumo...\""
+                            ],
+                            "_original": "\\SE[22]「相撲をしなきゃ…」"
                         },
                         {
                             "code": 205,
@@ -2824,8 +2826,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「相撲をしなきゃ…」"
-                            ]
+                                "\\SE[22]\"I have to do sumo...\""
+                            ],
+                            "_original": "\\SE[22]「相撲をしなきゃ…」"
                         },
                         {
                             "code": 205,
@@ -2996,8 +2999,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ここには用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here...\""
+                            ],
+                            "_original": "\\SE[2]「ここには用事はない…」"
                         },
                         {
                             "code": 0,
@@ -3074,8 +3078,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ここには用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here...\""
+                            ],
+                            "_original": "\\SE[2]「ここには用事はない…」"
                         },
                         {
                             "code": 0,
@@ -3152,8 +3157,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ここには用事はない…」"
-                            ]
+                                "\\SE[2]\"I've got no business here...\""
+                            ],
+                            "_original": "\\SE[2]「ここには用事はない…」"
                         },
                         {
                             "code": 0,
@@ -3572,21 +3578,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "相撲を取る準備ができたので、なぎに話しかけますか？"
-                            ]
+                                "You're ready for the sumo bout. Talk to Nagi?"
+                            ],
+                            "_original": "相撲を取る準備ができたので、なぎに話しかけますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "なぎに話しかける",
-                                    "なぎに話しかけない"
+                                    "Talk to Nagi",
+                                    "Don't talk to Nagi"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "なぎに話しかける",
+                                "なぎに話しかけない"
                             ]
                         },
                         {
@@ -3979,8 +3990,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[21](村の神技、ここで相撲を取るのか、土俵って初めて見るけどかなり迫力があるなぁ)"
-                            ]
+                                "\\SE[21](So this is where they'll hold the sumo for the village's\nSacred Games... It's my first time seeing a real sumo ring,\nand it's pretty impressive.)"
+                            ],
+                            "_original": "\\SE[21](村の神技、ここで相撲を取るのか、土俵って初めて見るけどかなり迫力があるなぁ)"
                         },
                         {
                             "code": 101,
@@ -3997,8 +4009,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[21](村にたくさんお世話になったし、いいところが見せられるように頑張ろう…！)"
-                            ]
+                                "\\SE[21](The village has done so much for me, so I'll do my best to\nshow them what I've got...!)"
+                            ],
+                            "_original": "\\SE[21](村にたくさんお世話になったし、いいところが見せられるように頑張ろう…！)"
                         },
                         {
                             "code": 357,
@@ -4249,15 +4262,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「\\N[1]～、頑張って～！」"
-                            ]
+                                "\\SE[2]\"\\N[1]～, you can do it～!\""
+                            ],
+                            "_original": "\\SE[2]「\\N[1]～、頑張って～！」"
                         },
                         {
                             "code": 357,
@@ -4350,15 +4365,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「回し姿、似合ってるね～、お尻も全部丸見えだよ～」"
-                            ]
+                                "\\SE[3]\"That loincloth looks good on you～, I can see your whole\nbutt～\""
+                            ],
+                            "_original": "\\SE[3]「回し姿、似合ってるね～、お尻も全部丸見えだよ～」"
                         },
                         {
                             "code": 101,
@@ -4375,8 +4392,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「あ、ゆめさんにいおり、応援に来てくれてたんだ」"
-                            ]
+                                "\\SE[22]\"Oh, Yume-san and Iori, you came to cheer me on.\""
+                            ],
+                            "_original": "\\SE[22]「あ、ゆめさんにいおり、応援に来てくれてたんだ」"
                         },
                         {
                             "code": 101,
@@ -4393,8 +4411,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「ちょっとまわし姿は恥ずかしいけど、でもせっかく皆が見てくれてるしな…」"
-                            ]
+                                "\\SE[22]\"Wearing a sumo loincloth is kinda embarrassing, but since\neveryone's here watching...\""
+                            ],
+                            "_original": "\\SE[22]「ちょっとまわし姿は恥ずかしいけど、でもせっかく皆が見てくれてるしな…」"
                         },
                         {
                             "code": 101,
@@ -4411,8 +4430,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「いいところが見せられるように頑張らないとな！」"
-                            ]
+                                "\\SE[22]\"I'd better do my best and show them something good!\""
+                            ],
+                            "_original": "\\SE[22]「いいところが見せられるように頑張らないとな！」"
                         },
                         {
                             "code": 357,
@@ -4675,15 +4695,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「お、もう準備ができてるな」"
-                            ]
+                                "\\SE[1]\"Oh, you're already ready.\""
+                            ],
+                            "_original": "\\SE[1]「お、もう準備ができてるな」"
                         },
                         {
                             "code": 101,
@@ -4700,8 +4722,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「あ、なぎさん、はい、今日はよろしくお願いします！」"
-                            ]
+                                "\\SE[22]\"Ah, Nagi-san! Yes, I'm looking forward to today!\""
+                            ],
+                            "_original": "\\SE[22]「あ、なぎさん、はい、今日はよろしくお願いします！」"
                         },
                         {
                             "code": 101,
@@ -4711,69 +4734,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「しっかり回しもつけてるな、ほぼ裸同然で皆の前に姿を現すとはいい度胸だ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[24]「そ、そう言われるとなんだか照れるような…で、でもなぎさんは回しは…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[11]「はぁ？がっはっは！女が乳をさらして回し姿になるわけないだろ！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「それとも私のおっぱいが見たかったのか？全く、神技の直前でも不浄なやつだな」"
-                            ]
+                                "\\SE[7]\"You've got your loincloth on properly, too. Showing\nyourself in front of everyone practically naked takes guts.\""
+                            ],
+                            "_original": "\\SE[7]「しっかり回しもつけてるな、ほぼ裸同然で皆の前に姿を現すとはいい度胸だ」"
                         },
                         {
                             "code": 101,
@@ -4790,8 +4761,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[24]「そ、そんなつもりで言ったわけじゃないです！」"
-                            ]
+                                "\\SE[24]\"W-When you put it like that, it's kind of embarrassing...\nB-But Nagi-san, you're not wearing a loincloth...\""
+                            ],
+                            "_original": "\\SE[24]「そ、そう言われるとなんだか照れるような…で、でもなぎさんは回しは…」"
                         },
                         {
                             "code": 101,
@@ -4801,15 +4773,37 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「まぁいい、それじゃそろそろ時間だ、悪いが本気を出していくからな」"
-                            ]
+                                "\\SE[11]\"Huh? Gahahaha! As if a woman would bare her tits and wear a\nloincloth!\""
+                            ],
+                            "_original": "\\SE[11]「はぁ？がっはっは！女が乳をさらして回し姿になるわけないだろ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Or did you want to see my boobs? Geez, you're impure even\nright before the Sacred Games.\""
+                            ],
+                            "_original": "\\SE[1]「それとも私のおっぱいが見たかったのか？全く、神技の直前でも不浄なやつだな」"
                         },
                         {
                             "code": 101,
@@ -4826,8 +4820,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「お、俺も本気でぶつからせてもらいます！」"
-                            ]
+                                "\\SE[24]\"Th-That's not what I meant!\""
+                            ],
+                            "_original": "\\SE[24]「そ、そんなつもりで言ったわけじゃないです！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"Whatever. Well, it's about time. Sorry, but I'm going all\nout.\""
+                            ],
+                            "_original": "\\SE[4]「まぁいい、それじゃそろそろ時間だ、悪いが本気を出していくからな」"
                         },
                         {
                             "code": 101,
@@ -4844,8 +4859,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[21](なぎさんには悪いけど…いおりが見てる前だ、全力で相撲を取らせてもらおう)"
-                            ]
+                                "\\SE[22]\"I-I'll come at you with everything I've got too!\""
+                            ],
+                            "_original": "\\SE[22]「お、俺も本気でぶつからせてもらいます！」"
                         },
                         {
                             "code": 101,
@@ -4855,15 +4871,16 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「では…はっけよい…」"
-                            ]
+                                "\\SE[21](Sorry, Nagi-san... but Iori's watching. I'm going to\nwrestle with everything I've got.)"
+                            ],
+                            "_original": "\\SE[21](なぎさんには悪いけど…いおりが見てる前だ、全力で相撲を取らせてもらおう)"
                         },
                         {
                             "code": 101,
@@ -4873,15 +4890,37 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「のこった！！」"
-                            ]
+                                "\\SE[3]\"Now then... Hakkeyoi...\""
+                            ],
+                            "_original": "\\SE[3]「では…はっけよい…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Nokotta!!\""
+                            ],
+                            "_original": "\\SE[1]「のこった！！」"
                         },
                         {
                             "code": 357,
@@ -5107,8 +5146,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふんっ！」"
-                            ]
+                                "\"Hngh!\""
+                            ],
+                            "_original": "「ふんっ！」"
                         },
                         {
                             "code": 357,
@@ -5137,15 +5177,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お、勢いよく来たな、私も本気でいくからな」"
-                            ]
+                                "\"Oh, coming in hard, huh? I'm going all out too.\""
+                            ],
+                            "_original": "「お、勢いよく来たな、私も本気でいくからな」"
                         },
                         {
                             "code": 101,
@@ -5162,8 +5204,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「俺も同じです…村の大切な神技なんですから…手なんて抜けません！」"
-                            ]
+                                "\"Same here... This is the village's precious Sacred Games...\nI can't go easy!\""
+                            ],
+                            "_original": "「俺も同じです…村の大切な神技なんですから…手なんて抜けません！」"
                         },
                         {
                             "code": 101,
@@ -5180,8 +5223,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うおぉぉぉ！！」"
-                            ]
+                                "\"Raaaaagh!!\""
+                            ],
+                            "_original": "「うおぉぉぉ！！」"
                         },
                         {
                             "code": 101,
@@ -5191,15 +5235,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…お…おい、お前…どうした？」"
-                            ]
+                                "\"...H...Hey, you... What's wrong?\""
+                            ],
+                            "_original": "「…お…おい、お前…どうした？」"
                         },
                         {
                             "code": 231,
@@ -5225,15 +5271,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「神技だぞ？私の事を気遣う遠慮はいいんだ、本気でぶつかってこい」"
-                            ]
+                                "\"These are the Sacred Games, you know? No need to hold back\non my account. Hit me for real.\""
+                            ],
+                            "_original": "「神技だぞ？私の事を気遣う遠慮はいいんだ、本気でぶつかってこい」"
                         },
                         {
                             "code": 101,
@@ -5250,8 +5298,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「え…そ、そんな…本気でぶつかったはずなのに…ふんっ！えぇいっ！」"
-                            ]
+                                "\"Huh... B-But... I was hitting for real... Hngh! Hyaah!\""
+                            ],
+                            "_original": "「え…そ、そんな…本気でぶつかったはずなのに…ふんっ！えぇいっ！」"
                         },
                         {
                             "code": 101,
@@ -5261,15 +5310,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…嘘…だろ？お前、早く力を出せ、男だろうが」"
-                            ]
+                                "\"...You're kidding... right? Hurry up and use your strength.\nYou're a man, aren't you?\""
+                            ],
+                            "_original": "「…嘘…だろ？お前、早く力を出せ、男だろうが」"
                         },
                         {
                             "code": 101,
@@ -5286,8 +5337,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほ、本気…出してますからぁ…くぅ、なぎさん、ビクともしないっ！」"
-                            ]
+                                "\"I-I AM going all out... Ngh, Nagi-san won't budge an inch!\""
+                            ],
+                            "_original": "「ほ、本気…出してますからぁ…くぅ、なぎさん、ビクともしないっ！」"
                         },
                         {
                             "code": 231,
@@ -5313,15 +5365,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はは笑もういいぞ、お前に期待した私がバカだったな」"
-                            ]
+                                "\"Haha. That's enough. I was an idiot for expecting anything\nfrom you.\""
+                            ],
+                            "_original": "「はは笑もういいぞ、お前に期待した私がバカだったな」"
                         },
                         {
                             "code": 101,
@@ -5338,8 +5392,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う、うわぁっ！なんだこれ…すごい力で…押されてるっ！」"
-                            ]
+                                "\"W-Whoa! What is this... Such incredible strength... I'm\nbeing pushed back!\""
+                            ],
+                            "_original": "「う、うわぁっ！なんだこれ…すごい力で…押されてるっ！」"
                         },
                         {
                             "code": 101,
@@ -5349,15 +5404,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほらどうした？皆見てるぞ」"
-                            ]
+                                "\"C'mon, what's wrong? Everyone's watching.\""
+                            ],
+                            "_original": "「ほらどうした？皆見てるぞ」"
                         },
                         {
                             "code": 231,
@@ -5390,8 +5447,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(くぅ、まるで大木と組みあってるみたい…全然動けない…！)"
-                            ]
+                                "(Ngh, it's like grappling with a giant tree... I can't move\nat all...!)"
+                            ],
+                            "_original": "(くぅ、まるで大木と組みあってるみたい…全然動けない…！)"
                         },
                         {
                             "code": 101,
@@ -5401,15 +5459,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「頑張ってー！負けるなー！」"
-                            ]
+                                "\"Hang in there! Don't lose!\""
+                            ],
+                            "_original": "「頑張ってー！負けるなー！」"
                         },
                         {
                             "code": 231,
@@ -5435,15 +5495,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あらら～、なんかずいぶん押されちゃってるね～？」"
-                            ]
+                                "\"Oh dear～ looks like you're getting pushed back quite a\nlot～?\""
+                            ],
+                            "_original": "「あらら～、なんかずいぶん押されちゃってるね～？」"
                         },
                         {
                             "code": 101,
@@ -5460,8 +5522,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…皆が…いおりが見てるのに、情けない姿は見せられないっ！」"
-                            ]
+                                "\"Ngh... Everyone... Iori's watching! I can't let them see me\nlooking pathetic!\""
+                            ],
+                            "_original": "「くぅ…皆が…いおりが見てるのに、情けない姿は見せられないっ！」"
                         },
                         {
                             "code": 101,
@@ -5471,15 +5534,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふぅ、それじゃ…ほいっと」"
-                            ]
+                                "\"Phew, well then... hup.\""
+                            ],
+                            "_original": "「ふぅ、それじゃ…ほいっと」"
                         },
                         {
                             "code": 231,
@@ -5512,8 +5577,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う、うわっ！回しを簡単に掴まれてるっ！」"
-                            ]
+                                "\"W-Whoa! She grabbed my loincloth just like that!\""
+                            ],
+                            "_original": "「う、うわっ！回しを簡単に掴まれてるっ！」"
                         },
                         {
                             "code": 101,
@@ -5523,15 +5589,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「動くんじゃないぞ笑」"
-                            ]
+                                "\"Don't you move, haha.\""
+                            ],
+                            "_original": "「動くんじゃないぞ笑」"
                         },
                         {
                             "code": 231,
@@ -5564,8 +5632,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…なぎさん、全然力を入れてないのに…あっ！ちょ、ちょっと待ってぇっ…！」"
-                            ]
+                                "\"Ngh... Nagi-san, you're not even putting in any effort...\nAh! W-Wait a sec...!\""
+                            ],
+                            "_original": "「くぅ…なぎさん、全然力を入れてないのに…あっ！ちょ、ちょっと待ってぇっ…！」"
                         },
                         {
                             "code": 101,
@@ -5575,15 +5644,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なんか変だね～？」"
-                            ]
+                                "\"Something seems off～?\""
+                            ],
+                            "_original": "「なんか変だね～？」"
                         },
                         {
                             "code": 231,
@@ -5609,15 +5680,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「は、はい…確かに、何かあったのかな…なぎさん、ニヤニヤして回しを掴んで…」"
-                            ]
+                                "\"Y-Yes... You're right, I wonder what happened... Nagi-san's\ngrinning and gripping his loincloth...\""
+                            ],
+                            "_original": "「は、はい…確かに、何かあったのかな…なぎさん、ニヤニヤして回しを掴んで…」"
                         },
                         {
                             "code": 101,
@@ -5634,8 +5707,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅ！？くぅっ！ちょ…なぎさんっ！」"
-                            ]
+                                "\"Ahh!? Ngh! H-Hey... Nagi-san!\""
+                            ],
+                            "_original": "「あぅ！？くぅっ！ちょ…なぎさんっ！」"
                         },
                         {
                             "code": 101,
@@ -5645,15 +5719,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「どうした？もう土俵際まで追い詰められてるぞ笑」"
-                            ]
+                                "\"What's wrong? You're already backed up to the edge of the\nring, haha.\""
+                            ],
+                            "_original": "「どうした？もう土俵際まで追い詰められてるぞ笑」"
                         },
                         {
                             "code": 101,
@@ -5670,8 +5746,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なんて力なんだ、なぎさん…確かに腕っぷしは強いと思ってたけど…」"
-                            ]
+                                "\"What strength, Nagi-san... I knew you were strong, but...\""
+                            ],
+                            "_original": "「なんて力なんだ、なぎさん…確かに腕っぷしは強いと思ってたけど…」"
                         },
                         {
                             "code": 231,
@@ -5704,8 +5781,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「本気を出したなぎさんがここまでとは…！」"
-                            ]
+                                "\"I never thought Nagi-san going all out would be this\nmuch...!\""
+                            ],
+                            "_original": "「本気を出したなぎさんがここまでとは…！」"
                         },
                         {
                             "code": 101,
@@ -5715,15 +5793,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あのなぁ、私を舐めてるのか？」"
-                            ]
+                                "\"Listen, are you underestimating me?\""
+                            ],
+                            "_original": "「あのなぁ、私を舐めてるのか？」"
                         },
                         {
                             "code": 101,
@@ -5733,15 +5813,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「まだ1％も力を出してないんだ…よっ！！」"
-                            ]
+                                "\"I'm not even using 1% of my strength... yet!!\""
+                            ],
+                            "_original": "「まだ1％も力を出してないんだ…よっ！！」"
                         },
                         {
                             "code": 231,
@@ -5774,8 +5856,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！？ふわぁぁ！？」"
-                            ]
+                                "\"Ah!? Whoaaa!?\""
+                            ],
+                            "_original": "「あっ！？ふわぁぁ！？」"
                         },
                         {
                             "code": 101,
@@ -5785,15 +5868,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「きゃぁぁぁ！？\\N[1]の回しが…！」"
-                            ]
+                                "\"Kyaaaah!? \\N[1]'s loincloth...!\""
+                            ],
+                            "_original": "「きゃぁぁぁ！？\\N[1]の回しが…！」"
                         },
                         {
                             "code": 231,
@@ -5819,15 +5904,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あらら～、全部脱がされちゃったね～？」"
-                            ]
+                                "\"Oh dear～ she stripped it all right off～?\""
+                            ],
+                            "_original": "「あらら～、全部脱がされちゃったね～？」"
                         },
                         {
                             "code": 101,
@@ -5844,8 +5931,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅっ！な、なぎさんっ！待ってください！回しがっ！」"
-                            ]
+                                "\"Ahh! N-Nagi-san! Please wait! My loincloth!\""
+                            ],
+                            "_original": "「あぅっ！な、なぎさんっ！待ってください！回しがっ！」"
                         },
                         {
                             "code": 101,
@@ -5855,15 +5943,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なんだお前、真剣勝負の神技だって伝えてただろ？」"
-                            ]
+                                "\"What's with you? I told you, didn't I? These Sacred Games\nare a serious match.\""
+                            ],
+                            "_original": "「なんだお前、真剣勝負の神技だって伝えてただろ？」"
                         },
                         {
                             "code": 101,
@@ -5873,15 +5963,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そんな勝負に待ったも何もないだろうが」"
-                            ]
+                                "\"There's no 'wait' in a match like that.\""
+                            ],
+                            "_original": "「そんな勝負に待ったも何もないだろうが」"
                         },
                         {
                             "code": 231,
@@ -5907,15 +5999,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「それにしても…お前、全裸で土俵の上に立って恥ずかしくないのか？」"
-                            ]
+                                "\"Still... aren't you ashamed, standing stark naked in the\nring?\""
+                            ],
+                            "_original": "「それにしても…お前、全裸で土俵の上に立って恥ずかしくないのか？」"
                         },
                         {
                             "code": 231,
@@ -5948,8 +6042,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！あぅぅっ…」"
-                            ]
+                                "\"Ah! Ahhh...\""
+                            ],
+                            "_original": "「あっ！あぅぅっ…」"
                         },
                         {
                             "code": 101,
@@ -5959,15 +6054,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あはは～、もうちんちんも全部丸見えだね～？」"
-                            ]
+                                "\"Ahaha～ now your weenie's on full display too～?\""
+                            ],
+                            "_original": "「あはは～、もうちんちんも全部丸見えだね～？」"
                         },
                         {
                             "code": 101,
@@ -5977,15 +6074,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うぅ…\\N[1]、あんな姿、皆の前でさらけ出しちゃって…」"
-                            ]
+                                "\"Ugh... \\N[1], exposing himself like that in front of\neveryone...\""
+                            ],
+                            "_original": "「うぅ…\\N[1]、あんな姿、皆の前でさらけ出しちゃって…」"
                         },
                         {
                             "code": 231,
@@ -6011,15 +6110,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ちんぽぶらぶらさせながら神技なんてどれだけ罰当たりなんだお前は笑」"
-                            ]
+                                "\"How blasphemous can you get, doing the Sacred Games with\nyour cock flopping around? Haha.\""
+                            ],
+                            "_original": "「ちんぽぶらぶらさせながら神技なんてどれだけ罰当たりなんだお前は笑」"
                         },
                         {
                             "code": 101,
@@ -6036,8 +6137,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぅ…か、返して…下さいぃ…」"
-                            ]
+                                "\"Hauu... P-please... give it back...\""
+                            ],
+                            "_original": "「はぅ…か、返して…下さいぃ…」"
                         },
                         {
                             "code": 101,
@@ -6047,15 +6149,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「情けない声あげるんじゃない笑どれだけ神技を舐めてるんだ笑」"
-                            ]
+                                "\"Don't make such pathetic noises, haha. Just how little do\nyou respect the Sacred Games? Haha.\""
+                            ],
+                            "_original": "「情けない声あげるんじゃない笑どれだけ神技を舐めてるんだ笑」"
                         },
                         {
                             "code": 101,
@@ -6065,15 +6169,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほら、早くかかってこい、相撲はまだ続いてるんだぞ？」"
-                            ]
+                                "\"C'mon, hurry up and come at me. The sumo match is still on,\nyou know?\""
+                            ],
+                            "_original": "「ほら、早くかかってこい、相撲はまだ続いてるんだぞ？」"
                         },
                         {
                             "code": 231,
@@ -6099,15 +6205,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「この状況から私の事を倒せたら少しは名誉挽回…はできないか笑」"
-                            ]
+                                "\"If you could knock me down from here, you might redeem\nyourself a little... nah, not happening, haha.\""
+                            ],
+                            "_original": "「この状況から私の事を倒せたら少しは名誉挽回…はできないか笑」"
                         },
                         {
                             "code": 231,
@@ -6140,8 +6248,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うぅ…わ、わぁぁぁ！！」"
-                            ]
+                                "\"Ugh... R-raaaah!!\""
+                            ],
+                            "_original": "「うぅ…わ、わぁぁぁ！！」"
                         },
                         {
                             "code": 101,
@@ -6151,15 +6260,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ははは笑まだ女の子の方が少しは押してくるんだがな笑」"
-                            ]
+                                "\"Hahaha, haha. Even a girl would push harder than this,\nhaha.\""
+                            ],
+                            "_original": "「ははは笑まだ女の子の方が少しは押してくるんだがな笑」"
                         },
                         {
                             "code": 231,
@@ -6185,15 +6296,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ちんぽぶるんぶるん揺れてるぞ笑」"
-                            ]
+                                "\"Your cock's flopping all over the place, haha.\""
+                            ],
+                            "_original": "「ちんぽぶるんぶるん揺れてるぞ笑」"
                         },
                         {
                             "code": 101,
@@ -6210,8 +6323,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「み、見ないで…くぅ、皆の視線が気になって…力が出せない…っ！」"
-                            ]
+                                "\"D-don't look... Ngh, with everyone staring at me... I can't\nput any strength into it...!\""
+                            ],
+                            "_original": "「み、見ないで…くぅ、皆の視線が気になって…力が出せない…っ！」"
                         },
                         {
                             "code": 101,
@@ -6221,15 +6335,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ～あ～、ちんちん揺らしながら全然押せてないね～」"
-                            ]
+                                "\"Aww～ He's swinging his weenie around and not pushing at\nall～\""
+                            ],
+                            "_original": "「あ～あ～、ちんちん揺らしながら全然押せてないね～」"
                         },
                         {
                             "code": 231,
@@ -6255,15 +6371,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「じゃあ…こうだな、ぎゅっと握ってやるよ」"
-                            ]
+                                "\"Then... how about this? I'll give it a nice tight squeeze.\""
+                            ],
+                            "_original": "「じゃあ…こうだな、ぎゅっと握ってやるよ」"
                         },
                         {
                             "code": 101,
@@ -6280,8 +6398,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぅっ！？ちょ…なぎさ…」"
-                            ]
+                                "\"Hauh!? W-wait... Nagi-sa...\""
+                            ],
+                            "_original": "「はぅっ！？ちょ…なぎさ…」"
                         },
                         {
                             "code": 101,
@@ -6291,15 +6410,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はは、軽く触っただけでちんぽが上向きになってきたな」"
-                            ]
+                                "\"Ha, I barely touched it and your cock's already pointing\nup.\""
+                            ],
+                            "_original": "「はは、軽く触っただけでちんぽが上向きになってきたな」"
                         },
                         {
                             "code": 231,
@@ -6325,15 +6446,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほれ、こっちの相撲はもう少し気合入れてくれよ？」"
-                            ]
+                                "\"Come on, put a little more fighting spirit into this kind\nof sumo, would ya?\""
+                            ],
+                            "_original": "「ほれ、こっちの相撲はもう少し気合入れてくれよ？」"
                         },
                         {
                             "code": 101,
@@ -6350,8 +6473,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぁっ！と、止めて…なぎさん…っ！」"
-                            ]
+                                "\"Aah! S-stop... Nagi-san...!\""
+                            ],
+                            "_original": "「あぁっ！と、止めて…なぎさん…っ！」"
                         },
                         {
                             "code": 101,
@@ -6361,15 +6485,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「どうした？もしかして神技よりもこっちの方で期待してたんじゃないのか？」"
-                            ]
+                                "\"What's wrong? Don't tell me you were looking forward to\nthis more than the Sacred Games?\""
+                            ],
+                            "_original": "「どうした？もしかして神技よりもこっちの方で期待してたんじゃないのか？」"
                         },
                         {
                             "code": 231,
@@ -6402,8 +6528,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぅっ！くぅ…」"
-                            ]
+                                "\"Hauh! Ngh...\""
+                            ],
+                            "_original": "「はぅっ！くぅ…」"
                         },
                         {
                             "code": 101,
@@ -6413,15 +6540,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うわ～、気持ちよさそうだね～？」"
-                            ]
+                                "\"Whoa～ He looks like he's feeling really good～?\""
+                            ],
+                            "_original": "「うわ～、気持ちよさそうだね～？」"
                         },
                         {
                             "code": 231,
@@ -6447,15 +6576,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「\\N[1]…腰が引けちゃってるよ…」"
-                            ]
+                                "\"\\N[1]... your hips are pulling back...\""
+                            ],
+                            "_original": "「\\N[1]…腰が引けちゃってるよ…」"
                         },
                         {
                             "code": 231,
@@ -6481,15 +6612,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほれほれ、もう腰がヘコついてるぞ？笑我慢できないのか？」"
-                            ]
+                                "\"There, there, your hips are already humping, huh? Haha.\nCan't hold back?\""
+                            ],
+                            "_original": "「ほれほれ、もう腰がヘコついてるぞ？笑我慢できないのか？」"
                         },
                         {
                             "code": 101,
@@ -6499,33 +6632,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「皆の前で、神聖な土俵の上で腰をヘコつかせるのはお前が初めてだぞ笑」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「くぅ…振りほどきたいのに、なぎさんの力強すぎて…抵抗できない…」"
-                            ]
+                                "\"You're the first one ever to hump his hips in front of\neveryone on the Holy sumo ring, haha.\""
+                            ],
+                            "_original": "「皆の前で、神聖な土俵の上で腰をヘコつかせるのはお前が初めてだぞ笑」"
                         },
                         {
                             "code": 101,
@@ -6542,8 +6659,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お”♡も、もう止め…てぇ…来ちゃう、からぁ…！」"
+                                "\"Ngh... I want to shake her off, but Nagi-san's way too\nstrong... I can't resist...\""
+                            ],
+                            "_original": "「くぅ…振りほどきたいのに、なぎさんの力強すぎて…抵抗できない…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"Oh♡ S-stop... alreadyyy... It's coming, sooo...!\""
+                            ],
+                            "_original": "「お”♡も、もう止め…てぇ…来ちゃう、からぁ…！」"
                         },
                         {
                             "code": 231,
@@ -6595,8 +6732,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…だめ…イっ…ぐぅぅぅんっ！！」"
-                            ]
+                                "\"Ah... no... I'm cu... cummiiiing!!\""
+                            ],
+                            "_original": "「あ…だめ…イっ…ぐぅぅぅんっ！！」"
                         },
                         {
                             "code": 231,
@@ -6622,15 +6760,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「嘘だろお前笑皆の前でかよ笑」"
-                            ]
+                                "\"You've gotta be kidding me, haha. In front of everyone?\nHaha.\""
+                            ],
+                            "_original": "「嘘だろお前笑皆の前でかよ笑」"
                         },
                         {
                             "code": 231,
@@ -6663,8 +6803,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぐっ！まだ出るからぁ…！」"
-                            ]
+                                "\"Agh! More's coming out...!\""
+                            ],
+                            "_original": "「あぐっ！まだ出るからぁ…！」"
                         },
                         {
                             "code": 101,
@@ -6674,15 +6815,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あはは～、とうとうやっちゃったね～？」"
-                            ]
+                                "\"Ahaha～ He finally went and did it～?\""
+                            ],
+                            "_original": "「あはは～、とうとうやっちゃったね～？」"
                         },
                         {
                             "code": 101,
@@ -6692,15 +6835,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「\\N[1]、すっごい気持ちよさそう、それに…すごい量が出てるよぉ…」"
-                            ]
+                                "\"\\N[1], you look like it feels so good, and... so much is coming\nout...\""
+                            ],
+                            "_original": "「\\N[1]、すっごい気持ちよさそう、それに…すごい量が出てるよぉ…」"
                         },
                         {
                             "code": 231,
@@ -6726,15 +6871,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「普通は恥ずかしい気持ちの方が勝って射精できないと思うがな、お前は違ったな笑」"
-                            ]
+                                "\"I'd figure most guys would be too embarrassed to shoot\ntheir load, but not you, haha.\""
+                            ],
+                            "_original": "「普通は恥ずかしい気持ちの方が勝って射精できないと思うがな、お前は違ったな笑」"
                         },
                         {
                             "code": 101,
@@ -6744,15 +6891,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こんな神聖な場所でどびゅどびゅ皆の前でお漏らしとは、いいご身分だ笑」"
-                            ]
+                                "\"Spurting your mess everywhere in front of everyone in such\na Holy place. Must be nice, haha.\""
+                            ],
+                            "_original": "「こんな神聖な場所でどびゅどびゅ皆の前でお漏らしとは、いいご身分だ笑」"
                         },
                         {
                             "code": 101,
@@ -6769,8 +6918,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…あ…やめて…下さいぃ…」"
-                            ]
+                                "\"Ngh... ah... please... stop...\""
+                            ],
+                            "_original": "「くぅ…あ…やめて…下さいぃ…」"
                         },
                         {
                             "code": 231,
@@ -6796,15 +6946,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「やめてほしいのはこっちなんだがな笑」"
-                            ]
+                                "\"I'm the one who wants you to stop, haha.\""
+                            ],
+                            "_original": "「やめてほしいのはこっちなんだがな笑」"
                         },
                         {
                             "code": 101,
@@ -6821,8 +6973,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅ…まだ射精の余韻、続いてます…」"
-                            ]
+                                "\"Auu... I'm still feeling the aftershocks of cumming...\""
+                            ],
+                            "_original": "「あぅ…まだ射精の余韻、続いてます…」"
                         },
                         {
                             "code": 231,
@@ -6848,15 +7001,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「皆見てる事だけは忘れないでほしいんだが笑こんなもの見せられる方の気持ちにもなれよ笑」"
-                            ]
+                                "\"Just don't forget everyone's watching, haha. Think about\nhow the people forced to see this feel, haha.\""
+                            ],
+                            "_original": "「皆見てる事だけは忘れないでほしいんだが笑こんなもの見せられる方の気持ちにもなれよ笑」"
                         },
                         {
                             "code": 101,
@@ -6873,8 +7028,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ご、ごめんなさいぃ…」"
-                            ]
+                                "\"I-I'm so sorryyy...\""
+                            ],
+                            "_original": "「ご、ごめんなさいぃ…」"
                         },
                         {
                             "code": 101,
@@ -6884,15 +7040,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「神様もこんな変態にびっくりしてるだろうな笑」"
-                            ]
+                                "\"Even the kami's probably shocked by a pervert like you,\nhaha.\""
+                            ],
+                            "_original": "「神様もこんな変態にびっくりしてるだろうな笑」"
                         },
                         {
                             "code": 122,
@@ -7034,15 +7192,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「…ははは、まぁ相撲は私の圧勝だったがな」"
-                            ]
+                                "\\SE[11]\"...Hahaha, well, the sumo was a total blowout for me,\nanyway.\""
+                            ],
+                            "_original": "\\SE[11]「…ははは、まぁ相撲は私の圧勝だったがな」"
                         },
                         {
                             "code": 101,
@@ -7052,51 +7212,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「まぁ皆の前でお漏らしする度胸だけは認めてやるよ笑」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[24]「うぅ、もう言わないで下さい、どんな顔して皆の前に出れば…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[14]「…これで…恥神様も満足するだろうな…」"
-                            ]
+                                "\\SE[1]\"Well, I'll at least give you credit for having the guts to\nmake a mess in front of everyone, haha.\""
+                            ],
+                            "_original": "\\SE[1]「まぁ皆の前でお漏らしする度胸だけは認めてやるよ笑」"
                         },
                         {
                             "code": 101,
@@ -7113,8 +7239,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「…？今…なぎさん、何かつぶやいたような…」"
+                                "\\SE[24]\"Ugh, please stop saying it. How am I supposed to face\neveryone after this...\""
+                            ],
+                            "_original": "\\SE[24]「うぅ、もう言わないで下さい、どんな顔して皆の前に出れば…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[14]\"...With this... the Goddess of Shame should be\nsatisfied...\""
+                            ],
+                            "_original": "\\SE[14]「…これで…恥神様も満足するだろうな…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[22]\"...? Just now... Did Nagi-san mutter something...?\""
+                            ],
+                            "_original": "\\SE[22]「…？今…なぎさん、何かつぶやいたような…」"
                         },
                         {
                             "code": 357,
@@ -7320,15 +7486,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「\\N[1]！お疲れ様ー！大丈夫だった！？」"
-                            ]
+                                "\\SE[2]\"\\N[1]! Great job out there! Are you okay!?\""
+                            ],
+                            "_original": "\\SE[2]「\\N[1]！お疲れ様ー！大丈夫だった！？」"
                         },
                         {
                             "code": 101,
@@ -7345,8 +7513,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[24]「あ…い、いおり…ごめん、結局負けちゃった、それにあんな恥ずかしいところ…」"
-                            ]
+                                "\\SE[24]\"Ah... I-Iori... Sorry, I lost after all. And I showed you\nsomething that embarrassing...\""
+                            ],
+                            "_original": "\\SE[24]「あ…い、いおり…ごめん、結局負けちゃった、それにあんな恥ずかしいところ…」"
                         },
                         {
                             "code": 101,
@@ -7356,15 +7525,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ううん、すごいいい勝負だったよ！」"
-                            ]
+                                "\\SE[2]\"No, no, it was a really good match!\""
+                            ],
+                            "_original": "\\SE[2]「ううん、すごいいい勝負だったよ！」"
                         },
                         {
                             "code": 101,
@@ -7374,15 +7545,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「すごい頑張ってたじゃん！立派だったよ笑」"
-                            ]
+                                "\\SE[5]\"You tried so hard! You were impressive, haha.\""
+                            ],
+                            "_original": "\\SE[5]「すごい頑張ってたじゃん！立派だったよ笑」"
                         },
                         {
                             "code": 101,
@@ -7399,8 +7572,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「う、そ、そうかな…」"
-                            ]
+                                "\\SE[22]\"Uh, y-you think so...?\""
+                            ],
+                            "_original": "\\SE[22]「う、そ、そうかな…」"
                         },
                         {
                             "code": 357,
@@ -7493,15 +7667,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「うん～、すっごい精子も飛んでたから皆びっくりしてたよ～」"
-                            ]
+                                "\\SE[1]\"Yeah～ Your sperm went flying so far, everyone was\nsurprised～\""
+                            ],
+                            "_original": "\\SE[1]「うん～、すっごい精子も飛んでたから皆びっくりしてたよ～」"
                         },
                         {
                             "code": 101,
@@ -7518,8 +7694,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「そ、それは…喜んでいい事なんですか…」"
-                            ]
+                                "\\SE[22]\"I-is that... something I should be happy about...?\""
+                            ],
+                            "_original": "\\SE[22]「そ、それは…喜んでいい事なんですか…」"
                         },
                         {
                             "code": 357,
@@ -7612,15 +7789,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「とにかくお疲れ様！早く着替えてきて、疲れたでしょ？」"
-                            ]
+                                "\\SE[2]\"Anyway, great job! Hurry and go get changed. You must be\ntired, right?\""
+                            ],
+                            "_original": "\\SE[2]「とにかくお疲れ様！早く着替えてきて、疲れたでしょ？」"
                         },
                         {
                             "code": 101,
@@ -7637,8 +7816,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「わ、分かった！」"
-                            ]
+                                "\\SE[22]\"O-okay, got it!\""
+                            ],
+                            "_original": "\\SE[22]「わ、分かった！」"
                         },
                         {
                             "code": 357,
@@ -7731,15 +7911,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「そうだ、夜は全裸で走ってもらうからな、それまでしっかり休んでおくように」"
-                            ]
+                                "\\SE[1]\"Oh right, tonight you'll be doing a run stark naked, so\nmake sure you get plenty of rest before then.\""
+                            ],
+                            "_original": "\\SE[1]「そうだ、夜は全裸で走ってもらうからな、それまでしっかり休んでおくように」"
                         },
                         {
                             "code": 101,
@@ -7756,8 +7938,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「え、えぇ！？全裸って…一体どうして！」"
-                            ]
+                                "\\SE[22]\"Wh-WHAT!? Naked...? Why on earth!?\""
+                            ],
+                            "_original": "\\SE[22]「え、えぇ！？全裸って…一体どうして！」"
                         },
                         {
                             "code": 101,
@@ -7767,15 +7950,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「そんなもん決まりだからだろ、相撲で神技が終わったわけじゃないからな」"
-                            ]
+                                "\\SE[1]\"Because that's the rule, obviously. The Sacred Games didn't\nend with the sumo, you know.\""
+                            ],
+                            "_original": "\\SE[1]「そんなもん決まりだからだろ、相撲で神技が終わったわけじゃないからな」"
                         },
                         {
                             "code": 101,
@@ -7785,15 +7970,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「それじゃ、私は後片付けもあるからな。それぞれ持ち場に戻るとしよう」"
-                            ]
+                                "\\SE[11]\"Well then, I've got cleanup to handle. Let's all get back\nto our posts.\""
+                            ],
+                            "_original": "\\SE[11]「それじゃ、私は後片付けもあるからな。それぞれ持ち場に戻るとしよう」"
                         },
                         {
                             "code": 357,
@@ -7886,15 +8073,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「は～い！\\N[1]も後でね！」"
-                            ]
+                                "\\SE[2]\"Okaaay! See you later, \\N[1]!\""
+                            ],
+                            "_original": "\\SE[2]「は～い！\\N[1]も後でね！」"
                         },
                         {
                             "code": 357,
@@ -9381,8 +9570,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「い、行っちゃった…」"
-                            ]
+                                "\\SE[22]\"Th-they left...\""
+                            ],
+                            "_original": "\\SE[22]「い、行っちゃった…」"
                         },
                         {
                             "code": 101,
@@ -9399,8 +9589,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「夜も全裸で何かしなくちゃいけないなんて…どうなっちゃうんだろ」"
-                            ]
+                                "\\SE[22]\"I have to do something naked tonight too... What's going to\nhappen to me...?\""
+                            ],
+                            "_original": "\\SE[22]「夜も全裸で何かしなくちゃいけないなんて…どうなっちゃうんだろ」"
                         },
                         {
                             "code": 101,
@@ -9417,8 +9608,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「…俺も少し休んでおくか…」"
-                            ]
+                                "\\SE[22]\"...Guess I'll rest up a bit too...\""
+                            ],
+                            "_original": "\\SE[22]「…俺も少し休んでおくか…」"
                         },
                         {
                             "code": 357,
@@ -9510,10 +9702,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "村を探索し、満足したら小屋に戻る",
+                                    "destination": "Explore the village, and return to the hut once you're satisfied.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "村を探索し、満足したら小屋に戻る"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -10125,15 +10324,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「わ、\\N[1]お兄さんのまわし姿、すっごく似合ってるよ！」"
-                            ]
+                                "\\SE[2]\"Wow, Mister \\N[1], you look sooo good in that sumo belt!\""
+                            ],
+                            "_original": "\\SE[2]「わ、\\N[1]お兄さんのまわし姿、すっごく似合ってるよ！」"
                         },
                         {
                             "code": 101,
@@ -10143,15 +10344,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「村のみんな、今日をずーっと楽しみにしてたんだ。…ずっとね？」"
-                            ]
+                                "\\SE[1]\"Everyone in the village has been looking forward to today\nfor sooo long. ...A really long time, you know?\""
+                            ],
+                            "_original": "\\SE[1]「村のみんな、今日をずーっと楽しみにしてたんだ。…ずっとね？」"
                         },
                         {
                             "code": 0,
@@ -10362,15 +10565,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「あ、お兄さんｗちゃんとまわし取れてないっすね、私の着け方完璧なんでｗ」"
-                            ]
+                                "\\SE[3]\"Oh, Mister lol Your mawashi didn't come off at all, huh?\nThat's 'cause I tied it on perfectly lol\""
+                            ],
+                            "_original": "\\SE[3]「あ、お兄さんｗちゃんとまわし取れてないっすね、私の着け方完璧なんでｗ」"
                         },
                         {
                             "code": 101,
@@ -10380,15 +10585,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「本番でぽろっといかないように祈っといてあげますｗ」"
-                            ]
+                                "\\SE[2]\"I'll say a little prayer that nothing pops out during the\nreal thing lol\""
+                            ],
+                            "_original": "\\SE[2]「本番でぽろっといかないように祈っといてあげますｗ」"
                         },
                         {
                             "code": 0,
@@ -10599,15 +10806,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「あはは～、緊張してる～？」"
-                            ]
+                                "\\SE[3]\"Ahaha～, are you nervous～?\""
+                            ],
+                            "_original": "\\SE[3]「あはは～、緊張してる～？」"
                         },
                         {
                             "code": 101,
@@ -10617,15 +10826,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「まわし、ゆるくないかだけ確認しときなよ～？」"
-                            ]
+                                "\\SE[1]\"You'd better make sure your loincloth isn't loose～\""
+                            ],
+                            "_original": "\\SE[1]「まわし、ゆるくないかだけ確認しときなよ～？」"
                         },
                         {
                             "code": 0,
@@ -10836,15 +11047,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「少年！言った通り応援に来てやったぞ～！」"
-                            ]
+                                "\\SE[1]\"Kiddo! I came to cheer you on, just like I said I would～!\""
+                            ],
+                            "_original": "\\SE[1]「少年！言った通り応援に来てやったぞ～！」"
                         },
                         {
                             "code": 101,
@@ -10854,15 +11067,17 @@
                                 0,
                                 0,
                                 2,
-                                "のどか"
-                            ]
+                                "Nodoka"
+                            ],
+                            "_original": "のどか"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「景気づけにもう飲んじゃってるけどな～！あっはっは～！」"
-                            ]
+                                "\\SE[3]\"Already started drinkin' to get the mood goin', though～!\nAhahaha～!\""
+                            ],
+                            "_original": "\\SE[3]「景気づけにもう飲んじゃってるけどな～！あっはっは～！」"
                         },
                         {
                             "code": 0,
@@ -11073,15 +11288,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「…似合ってるとは、言わないからな」"
-                            ]
+                                "\\SE[4]\"...Don't expect me to say it suits you.\""
+                            ],
+                            "_original": "\\SE[4]「…似合ってるとは、言わないからな」"
                         },
                         {
                             "code": 101,
@@ -11091,15 +11308,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…途中でまわしが取れたりするなよ？見てられんからな」"
-                            ]
+                                "\\SE[1]\"...And don't let that loincloth come off halfway through,\ngot it? I couldn't stand to watch.\""
+                            ],
+                            "_original": "\\SE[1]「…途中でまわしが取れたりするなよ？見てられんからな」"
                         },
                         {
                             "code": 0,
@@ -11310,15 +11529,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「気張っておくれやす、応援してますえ」"
-                            ]
+                                "\\SE[2]\"Do give it your all, now. I'll be cheering for you.\""
+                            ],
+                            "_original": "\\SE[2]「気張っておくれやす、応援してますえ」"
                         },
                         {
                             "code": 101,
@@ -11328,15 +11549,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「終わったら湯ぅ沸かして待ってますさかい、ゆっくりしにきておくれやす」"
-                            ]
+                                "\\SE[5]\"Once it's all over, I'll have the bath heated and waiting,\nso do come by and take your ease.\""
+                            ],
+                            "_original": "\\SE[5]「終わったら湯ぅ沸かして待ってますさかい、ゆっくりしにきておくれやす」"
                         },
                         {
                             "code": 0,
@@ -11540,15 +11763,17 @@
                                 0,
                                 0,
                                 2,
-                                "さやこ"
-                            ]
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「おっ、ほんとに逃げずに来たね！言った通り最前列取っといたから！笑」"
-                            ]
+                                "\\SE[2]\"Oh, you actually came without running away! Just like I\nsaid, I saved you a front-row spot! Haha\""
+                            ],
+                            "_original": "\\SE[2]「おっ、ほんとに逃げずに来たね！言った通り最前列取っといたから！笑」"
                         },
                         {
                             "code": 101,
@@ -11558,15 +11783,17 @@
                                 0,
                                 0,
                                 2,
-                                "さやこ"
-                            ]
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「大丈夫だって、皆ちゃーんと見ててあげるから笑」"
-                            ]
+                                "\\SE[4]\"Relax, everyone's gonna be watchiiing you real closely,\nhaha.\""
+                            ],
+                            "_original": "\\SE[4]「大丈夫だって、皆ちゃーんと見ててあげるから笑」"
                         },
                         {
                             "code": 0,
@@ -11724,15 +11951,17 @@
                                 0,
                                 0,
                                 2,
-                                "さやこ"
-                            ]
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「相撲見てたよ～！お疲れ！」"
-                            ]
+                                "\\SE[2]\"I saw your sumo match～! Nice work!\""
+                            ],
+                            "_original": "\\SE[2]「相撲見てたよ～！お疲れ！」"
                         },
                         {
                             "code": 101,
@@ -11749,8 +11978,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……やっぱり見てたんですか」"
-                            ]
+                                "\\SE[2]\"......So you really were watching.\""
+                            ],
+                            "_original": "\\SE[2]「……やっぱり見てたんですか」"
                         },
                         {
                             "code": 101,
@@ -11760,15 +11990,17 @@
                                 0,
                                 0,
                                 2,
-                                "さやこ"
-                            ]
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「最前列で見てたって言ったじゃん笑　なかなかよかったよ～？」"
-                            ]
+                                "\\SE[4]\"I told you I'd be watching from the front row, haha. You\nwere pretty good, y'know～?\""
+                            ],
+                            "_original": "\\SE[4]「最前列で見てたって言ったじゃん笑　なかなかよかったよ～？」"
                         },
                         {
                             "code": 101,
@@ -11785,8 +12017,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「褒め言葉として受け取っていいか分からないですけど……」"
-                            ]
+                                "\\SE[2]\"I'm not sure if I should take that as a compliment,\nbut......\""
+                            ],
+                            "_original": "\\SE[2]「褒め言葉として受け取っていいか分からないですけど……」"
                         },
                         {
                             "code": 101,
@@ -11796,15 +12029,17 @@
                                 0,
                                 0,
                                 2,
-                                "さやこ"
-                            ]
+                                "Sayako"
+                            ],
+                            "_original": "さやこ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「いいよいいよ笑」"
-                            ]
+                                "\\SE[4]\"Sure, sure, take it, haha!\""
+                            ],
+                            "_original": "\\SE[4]「いいよいいよ笑」"
                         },
                         {
                             "code": 0,
@@ -12015,15 +12250,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「私、こういうお祭りっぽいの初めてで、ちょっとワクワクしてる笑」"
-                            ]
+                                "\\SE[5]\"This is my first time at something festival-like, so I'm\nkinda excited, haha.\""
+                            ],
+                            "_original": "\\SE[5]「私、こういうお祭りっぽいの初めてで、ちょっとワクワクしてる笑」"
                         },
                         {
                             "code": 101,
@@ -12033,15 +12270,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「怪我だけはしないでよね！応援してるから！」"
-                            ]
+                                "\\SE[2]\"Just don't get hurt, okay? I'm rooting for you!\""
+                            ],
+                            "_original": "\\SE[2]「怪我だけはしないでよね！応援してるから！」"
                         },
                         {
                             "code": 0,
@@ -12252,15 +12491,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「へー、意外と堂々としてんじゃん」"
-                            ]
+                                "\\SE[1]\"Huh～, you're actually pretty bold about it, huh?\""
+                            ],
+                            "_original": "\\SE[1]「へー、意外と堂々としてんじゃん」"
                         },
                         {
                             "code": 101,
@@ -12270,15 +12511,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「あんたが転がされるとこ、特等席で見ててあげる」"
-                            ]
+                                "\\SE[11]\"I'll watch you get tossed around from a front-row seat.\""
+                            ],
+                            "_original": "\\SE[11]「あんたが転がされるとこ、特等席で見ててあげる」"
                         },
                         {
                             "code": 0,
@@ -12489,15 +12732,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[14]「業務の一環です。行事の記録係として参りました」"
-                            ]
+                                "\\SE[14]\"It's part of my duties. I've come as the event's official\nrecorder.\""
+                            ],
+                            "_original": "\\SE[14]「業務の一環です。行事の記録係として参りました」"
                         },
                         {
                             "code": 101,
@@ -12507,15 +12752,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ご活躍、しっかり記録させていただきますので」"
-                            ]
+                                "\\SE[1]\"I'll be sure to keep a thorough record of your\nperformance.\""
+                            ],
+                            "_original": "\\SE[1]「ご活躍、しっかり記録させていただきますので」"
                         },
                         {
                             "code": 0,

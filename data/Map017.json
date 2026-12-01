@@ -6048,8 +6048,9 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
@@ -6092,8 +6093,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…う～ん…？」"
-                            ]
+                                "\"...Ngh...?\""
+                            ],
+                            "_original": "「…う～ん…？」"
                         },
                         {
                             "code": 108,
@@ -6122,8 +6124,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ここは…？」"
-                            ]
+                                "\\SE[2]\"Where am I...?\""
+                            ],
+                            "_original": "\\SE[2]「ここは…？」"
                         },
                         {
                             "code": 357,
@@ -6216,15 +6219,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「わからないの、どうやら崖から転落しちゃったみたいで」"
-                            ]
+                                "\\SE[7]\"I don't know. Looks like we fell off a cliff.\""
+                            ],
+                            "_original": "\\SE[7]「わからないの、どうやら崖から転落しちゃったみたいで」"
                         },
                         {
                             "code": 101,
@@ -6234,51 +6239,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「でも道のようなものはあるし、ここを真っ直ぐ行けば誰かいるかも」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「スマホは…壊れちゃってるな」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「ケガは大丈夫？」"
-                            ]
+                                "\\SE[2]\"But there's something like a path here, so if we go\nstraight ahead, maybe we'll find someone.\""
+                            ],
+                            "_original": "\\SE[2]「でも道のようなものはあるし、ここを真っ直ぐ行けば誰かいるかも」"
                         },
                         {
                             "code": 101,
@@ -6295,8 +6266,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「う、うん、なんか奇跡的にケガはしてないみたいだ」"
-                            ]
+                                "\\SE[2]\"My phone's... busted.\""
+                            ],
+                            "_original": "\\SE[2]「スマホは…壊れちゃってるな」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Are you hurt?\""
+                            ],
+                            "_original": "\\SE[2]「ケガは大丈夫？」"
                         },
                         {
                             "code": 101,
@@ -6313,8 +6305,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（あれだけの事故でケガをしていないのは、まるで何かに守られているみたいだ、なんにせよラッキー…）"
-                            ]
+                                "\\SE[2]\"Y-yeah, I'm fine. Somehow, by some miracle, I don't seem to\nbe hurt at all.\""
+                            ],
+                            "_original": "\\SE[2]「う、うん、なんか奇跡的にケガはしてないみたいだ」"
                         },
                         {
                             "code": 101,
@@ -6331,8 +6324,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「とりあえず、道の先に進んでみようか」"
+                                "\\SE[1](Walking away from an accident like that without a\nscratch... It's almost like something was protecting me.\nEither way, lucky me...)"
+                            ],
+                            "_original": "\\SE[1]（あれだけの事故でケガをしていないのは、まるで何かに守られているみたいだ、なんにせよラッキー…）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"For now, let's try heading down the path.\""
+                            ],
+                            "_original": "\\SE[2]「とりあえず、道の先に進んでみようか」"
                         },
                         {
                             "code": 357,
@@ -6441,10 +6454,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "北の道に進んでみる",
+                                    "destination": "Try the north road",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "北の道に進んでみる"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,

@@ -1757,15 +1757,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「来たな。言っておいた通り、今夜は全裸で走ってもらう」"
-                            ]
+                                "\\SE[1]\"You came. Like I told you, tonight you'll be running around\nstark naked.\""
+                            ],
+                            "_original": "\\SE[1]「来たな。言っておいた通り、今夜は全裸で走ってもらう」"
                         },
                         {
                             "code": 101,
@@ -1782,8 +1784,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（……分かってはいたけど）"
-                            ]
+                                "\\SE[1](......I knew this was coming.)"
+                            ],
+                            "_original": "\\SE[1]（……分かってはいたけど）"
                         },
                         {
                             "code": 101,
@@ -1800,8 +1803,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「え、全裸で走るのは分かったんですけど……一体何をするんですか」"
-                            ]
+                                "\\SE[2]\"Um, okay, I get that I'm running naked...... but what\nexactly am I supposed to be doing?\""
+                            ],
+                            "_original": "\\SE[2]「え、全裸で走るのは分かったんですけど……一体何をするんですか」"
                         },
                         {
                             "code": 101,
@@ -1811,15 +1815,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「この村の習わしだ。全裸の男が燗酒を持って各家を訪ねてくると、神様の御利益が宿るとされている」"
-                            ]
+                                "\\SE[4]\"It's a village custom. When a naked man comes calling at\neach house with warm sake, the kami's blessing is said to\ndwell there.\""
+                            ],
+                            "_original": "\\SE[4]「この村の習わしだ。全裸の男が燗酒を持って各家を訪ねてくると、神様の御利益が宿るとされている」"
                         },
                         {
                             "code": 101,
@@ -1829,69 +1835,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「つまり今夜のお前の仕事は、酒を持って村中を走り回る事だ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「え……全裸で酒を配って回るんですか！？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3]「ひとつ条件がある。酒が冷めきらないうちに全員に配り終えること」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「時間切れになったらここに戻って来い。やり直しだ」"
-                            ]
+                                "\\SE[1]\"In other words, your job tonight is to run all over the\nvillage with the sake.\""
+                            ],
+                            "_original": "\\SE[1]「つまり今夜のお前の仕事は、酒を持って村中を走り回る事だ」"
                         },
                         {
                             "code": 101,
@@ -1908,8 +1862,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「やり直し……容赦なさすぎませんか！」"
-                            ]
+                                "\\SE[2]\"Wha...... I have to go around handing out sake naked!?\""
+                            ],
+                            "_original": "\\SE[2]「え……全裸で酒を配って回るんですか！？」"
                         },
                         {
                             "code": 101,
@@ -1919,15 +1874,76 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3]\"There's one condition. You have to finish delivering it to\neveryone before the sake goes cold.\""
+                            ],
+                            "_original": "\\SE[3]「ひとつ条件がある。酒が冷めきらないうちに全員に配り終えること」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"If you run out of time, come back here. You'll start over.\""
+                            ],
+                            "_original": "\\SE[1]「時間切れになったらここに戻って来い。やり直しだ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「ほれ、さっさと脱げ。村の者たちが待ってるぞ笑」"
-                            ]
+                                "\\SE[2]\"Start over...... Isn't that way too merciless!?\""
+                            ],
+                            "_original": "\\SE[2]「やり直し……容赦なさすぎませんか！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"Come on, strip already. The villagers are waiting, haha.\""
+                            ],
+                            "_original": "\\SE[11]「ほれ、さっさと脱げ。村の者たちが待ってるぞ笑」"
                         },
                         {
                             "code": 357,

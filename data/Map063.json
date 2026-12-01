@@ -701,8 +701,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は外に出ている場合ではない…」"
-                            ]
+                                "\\SE[2]\"Now's not the time to go outside...\""
+                            ],
+                            "_original": "\\SE[2]「今は外に出ている場合ではない…」"
                         },
                         {
                             "code": 357,
@@ -1151,8 +1152,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…いおり、落ち着いてきいてくれ、やっぱりこの村は何かおかしい…」"
-                            ]
+                                "\\SE[2]\"...Iori, stay calm and listen to me. Something really is\nwrong with this village...\""
+                            ],
+                            "_original": "\\SE[2]「…いおり、落ち着いてきいてくれ、やっぱりこの村は何かおかしい…」"
                         },
                         {
                             "code": 101,
@@ -1169,8 +1171,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「おそらくは長い間村に訪れた男を誘っては囲う、それを繰り返してきたんだろう」"
-                            ]
+                                "\\SE[2]\"For a long time now, they've probably been luring in any\nman who visits and keeping him here, over and over again.\""
+                            ],
+                            "_original": "\\SE[2]「おそらくは長い間村に訪れた男を誘っては囲う、それを繰り返してきたんだろう」"
                         },
                         {
                             "code": 101,
@@ -1187,8 +1190,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「そして次は…俺の番なんだ」"
-                            ]
+                                "\\SE[2]\"And next... it's my turn.\""
+                            ],
+                            "_original": "\\SE[2]「そして次は…俺の番なんだ」"
                         },
                         {
                             "code": 357,
@@ -1281,15 +1285,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「そんな…それじゃ\\N[1]がもしも捕まったら…」"
-                            ]
+                                "\\SE[7]\"No way... Then if they catch you, \\N[1]...\""
+                            ],
+                            "_original": "\\SE[7]「そんな…それじゃ\\N[1]がもしも捕まったら…」"
                         },
                         {
                             "code": 101,
@@ -1306,8 +1312,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん、もう戻れなくなると思う」"
-                            ]
+                                "\\SE[2]\"Yeah, I don't think I'd ever be able to go back.\""
+                            ],
+                            "_original": "\\SE[2]「うん、もう戻れなくなると思う」"
                         },
                         {
                             "code": 101,
@@ -1317,15 +1324,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「…そんなの嫌だ」"
-                            ]
+                                "\\SE[7]\"...I don't want that.\""
+                            ],
+                            "_original": "\\SE[7]「…そんなの嫌だ」"
                         },
                         {
                             "code": 101,
@@ -1335,33 +1344,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「せっかく\\N[1]とここまで仲良くなれたのに、離れるなんて…嫌！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「いおり…」"
-                            ]
+                                "\\SE[6]\"We finally got this close, \\N[1], and now we'd be torn apart...?\nNo way!\""
+                            ],
+                            "_original": "\\SE[6]「せっかく\\N[1]とここまで仲良くなれたのに、離れるなんて…嫌！」"
                         },
                         {
                             "code": 101,
@@ -1378,8 +1371,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「俺も同じ気持ちだよ」"
-                            ]
+                                "\\SE[2]\"Iori...\""
+                            ],
+                            "_original": "\\SE[2]「いおり…」"
                         },
                         {
                             "code": 101,
@@ -1396,8 +1390,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「この村から抜け出せて、大学や元の生活に戻っても…」"
-                            ]
+                                "\\SE[2]\"I feel the same way.\""
+                            ],
+                            "_original": "\\SE[2]「俺も同じ気持ちだよ」"
                         },
                         {
                             "code": 101,
@@ -1414,8 +1409,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「俺はいおりとずっと一緒にいたい」"
-                            ]
+                                "\\SE[2]\"Even after we get out of this village and go back to\nuniversity and our normal lives...\""
+                            ],
+                            "_original": "\\SE[2]「この村から抜け出せて、大学や元の生活に戻っても…」"
                         },
                         {
                             "code": 101,
@@ -1432,26 +1428,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いおり、俺は…いおりが好きだ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「\\N[1]…嬉しい、私も同じ事思ってた…」"
-                            ]
+                                "\\SE[2]\"I want to stay with you, Iori. Always.\""
+                            ],
+                            "_original": "\\SE[2]「俺はいおりとずっと一緒にいたい」"
                         },
                         {
                             "code": 101,
@@ -1468,8 +1447,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「夜になると村の皆は寝静まる、そこが脱出のチャンスだ」"
-                            ]
+                                "\\SE[2]\"Iori, I... I love you.\""
+                            ],
+                            "_original": "\\SE[2]「いおり、俺は…いおりが好きだ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"\\N[1]... I'm so happy. I was thinking the same thing...\""
+                            ],
+                            "_original": "\\SE[2]「\\N[1]…嬉しい、私も同じ事思ってた…」"
                         },
                         {
                             "code": 101,
@@ -1486,8 +1486,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「2人でこっそり村を抜けよう、道路まで抜け出せればきっと車が通るはずだ」"
-                            ]
+                                "\\SE[2]\"At night, everyone in the village goes to sleep. That's our\nchance to escape.\""
+                            ],
+                            "_original": "\\SE[2]「夜になると村の皆は寝静まる、そこが脱出のチャンスだ」"
                         },
                         {
                             "code": 101,
@@ -1504,26 +1505,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「もしも車が通らなくてもずっと歩けば町までたどり着けるよ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「うん、わかった、でも…」"
-                            ]
+                                "\\SE[2]\"Let's sneak out of the village together. If we can make it\nto the road, a car's bound to come by.\""
+                            ],
+                            "_original": "\\SE[2]「2人でこっそり村を抜けよう、道路まで抜け出せればきっと車が通るはずだ」"
                         },
                         {
                             "code": 101,
@@ -1540,8 +1524,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「？どうしたの？何か村にあるの？」"
-                            ]
+                                "\\SE[2]\"And even if no car comes, if we just keep walking, we'll\nreach a town eventually.\""
+                            ],
+                            "_original": "\\SE[2]「もしも車が通らなくてもずっと歩けば町までたどり着けるよ」"
                         },
                         {
                             "code": 101,
@@ -1551,87 +1536,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「ううん、村じゃなくて…\\N[1]とこうやって2人で過ごす時間がなくなるなって思って」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「い、いおり…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「そ、それに…告白してくれたのが嬉しくて…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「…ドキドキが止まらない…かも…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「続き…今ならできるんじゃない…かな…」"
-                            ]
+                                "\\SE[7]\"Okay, got it. But...\""
+                            ],
+                            "_original": "\\SE[7]「うん、わかった、でも…」"
                         },
                         {
                             "code": 101,
@@ -1648,8 +1563,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…俺、止まらなくなっちゃうよ…？」"
-                            ]
+                                "\\SE[2]\"? What's wrong? Is there something in the village?\""
+                            ],
+                            "_original": "\\SE[2]「？どうしたの？何か村にあるの？」"
                         },
                         {
                             "code": 101,
@@ -1659,15 +1575,135 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[7]\"No, not the village... I was just thinking we won't get\ntime alone together like this anymore, \\N[1].\""
+                            ],
+                            "_original": "\\SE[7]「ううん、村じゃなくて…\\N[1]とこうやって2人で過ごす時間がなくなるなって思って」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「私も…もう止まりそうにないかも…」"
+                                "\\SE[2]\"I-Iori...\""
+                            ],
+                            "_original": "\\SE[2]「い、いおり…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"A-and besides... I was so happy you confessed to me...\""
+                            ],
+                            "_original": "\\SE[2]「そ、それに…告白してくれたのが嬉しくて…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"...My heart won't stop pounding... maybe...\""
+                            ],
+                            "_original": "\\SE[4]「…ドキドキが止まらない…かも…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Where we left off... maybe we could pick it up now...\nright...?\""
+                            ],
+                            "_original": "\\SE[2]「続き…今ならできるんじゃない…かな…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"...I might not be able to stop, you know...?\""
+                            ],
+                            "_original": "\\SE[2]「…俺、止まらなくなっちゃうよ…？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"I don't think... I can stop either...\""
+                            ],
+                            "_original": "\\SE[4]「私も…もう止まりそうにないかも…」"
                         },
                         {
                             "code": 357,
@@ -1762,15 +1798,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…入って…きたぁ…っ…」"
-                            ]
+                                "\"Ah... it's... coming inside...!\""
+                            ],
+                            "_original": "「あ…入って…きたぁ…っ…」"
                         },
                         {
                             "code": 101,
@@ -1780,15 +1818,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んんんんっ！」"
-                            ]
+                                "\"Nnnnngh!\""
+                            ],
+                            "_original": "「んんんんっ！」"
                         },
                         {
                             "code": 357,
@@ -1824,8 +1864,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「大丈夫？痛くない？」"
-                            ]
+                                "\"Are you okay? Does it hurt?\""
+                            ],
+                            "_original": "「大丈夫？痛くない？」"
                         },
                         {
                             "code": 101,
@@ -1835,15 +1876,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…はぁ…っ…くぅ…」"
-                            ]
+                                "\"Ah... hah... ngh... kuuh...\""
+                            ],
+                            "_original": "「あ…はぁ…っ…くぅ…」"
                         },
                         {
                             "code": 101,
@@ -1853,15 +1896,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「大丈夫…こ、こんなにおっきいの入れたことないからぁ…」"
-                            ]
+                                "\"I'm okay... I've just n-never had one this big inside me\nbefore...\""
+                            ],
+                            "_original": "「大丈夫…こ、こんなにおっきいの入れたことないからぁ…」"
                         },
                         {
                             "code": 101,
@@ -1871,15 +1916,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ん…やだ、なんかこんな風になるの恥ずかしい…」"
-                            ]
+                                "\"Mm... ugh, being like this is kind of embarrassing...\""
+                            ],
+                            "_original": "「ん…やだ、なんかこんな風になるの恥ずかしい…」"
                         },
                         {
                             "code": 101,
@@ -1896,8 +1943,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お、俺だって…いおりとこんな関係になるなんて思ってなかったから…」"
-                            ]
+                                "\"W-well, I never thought you and I would end up like this\neither...\""
+                            ],
+                            "_original": "「お、俺だって…いおりとこんな関係になるなんて思ってなかったから…」"
                         },
                         {
                             "code": 231,
@@ -1935,15 +1983,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…くす、でも嬉しいかも」"
-                            ]
+                                "\"...Heh. But I'm kinda happy.\""
+                            ],
+                            "_original": "「…くす、でも嬉しいかも」"
                         },
                         {
                             "code": 101,
@@ -1960,8 +2010,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うん、俺も…いおりとこういう風になれて嬉しい」"
-                            ]
+                                "\"Yeah, me too... I'm happy we got to be like this, Iori.\""
+                            ],
+                            "_original": "「うん、俺も…いおりとこういう風になれて嬉しい」"
                         },
                         {
                             "code": 101,
@@ -1978,8 +2029,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「それじゃ…お、お手柔らかに」"
-                            ]
+                                "\"Well then... g-go easy on me.\""
+                            ],
+                            "_original": "「それじゃ…お、お手柔らかに」"
                         },
                         {
                             "code": 231,
@@ -2005,15 +2057,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ、変なの笑」"
-                            ]
+                                "\"Fufu, you're so weird, haha.\""
+                            ],
+                            "_original": "「ふふ、変なの笑」"
                         },
                         {
                             "code": 101,
@@ -2030,8 +2084,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「わ、笑うなって…」"
-                            ]
+                                "\"D-don't laugh...\""
+                            ],
+                            "_original": "「わ、笑うなって…」"
                         },
                         {
                             "code": 101,
@@ -2048,8 +2103,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(いおりの裸、すごく綺麗だな…)"
-                            ]
+                                "(Iori's naked body is so beautiful...)"
+                            ],
+                            "_original": "(いおりの裸、すごく綺麗だな…)"
                         },
                         {
                             "code": 101,
@@ -2066,8 +2122,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(それにゼミで話してる時もたまに服の上から見てたけど…)"
-                            ]
+                                "(I'd sneak looks through her clothes sometimes while we\ntalked at seminar, but...)"
+                            ],
+                            "_original": "(それにゼミで話してる時もたまに服の上から見てたけど…)"
                         },
                         {
                             "code": 101,
@@ -2084,8 +2141,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(改めて見るといおり、かなり胸が大きくて興奮する…)"
-                            ]
+                                "(Seeing them again like this, Iori's boobs are really big...\nit's so hot...)"
+                            ],
+                            "_original": "(改めて見るといおり、かなり胸が大きくて興奮する…)"
                         },
                         {
                             "code": 231,
@@ -2116,15 +2174,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…ちょっと…\\N[1]…胸、見すぎ」"
-                            ]
+                                "\"...Hey... \\N[1]... you're staring at my chest too much.\""
+                            ],
+                            "_original": "「…ちょっと…\\N[1]…胸、見すぎ」"
                         },
                         {
                             "code": 101,
@@ -2141,8 +2201,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ…ご、ごめん！」"
-                            ]
+                                "\"Ah... s-sorry!\""
+                            ],
+                            "_original": "「あっ…ご、ごめん！」"
                         },
                         {
                             "code": 101,
@@ -2152,15 +2213,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…前からずっと私の胸見てたでしょ」"
-                            ]
+                                "\"...You've been staring at my chest this whole time, haven't\nyou?\""
+                            ],
+                            "_original": "「…前からずっと私の胸見てたでしょ」"
                         },
                         {
                             "code": 101,
@@ -2177,8 +2240,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うぅっ！そ、それは…」"
-                            ]
+                                "\"Ugh! W-well, that's...\""
+                            ],
+                            "_original": "「うぅっ！そ、それは…」"
                         },
                         {
                             "code": 231,
@@ -2216,15 +2280,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…くす、冗談でも見てないっていう所でしょ」"
-                            ]
+                                "\"...Heh. This is where you're supposed to say you weren't\nlooking, even if it's a lie.\""
+                            ],
+                            "_original": "「…くす、冗談でも見てないっていう所でしょ」"
                         },
                         {
                             "code": 101,
@@ -2241,8 +2307,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「な…だ、だって気になるだろ、でも綺麗だよ」"
-                            ]
+                                "\"Wha... W-well, of course I'm curious! But they're\nbeautiful.\""
+                            ],
+                            "_original": "「な…だ、だって気になるだろ、でも綺麗だよ」"
                         },
                         {
                             "code": 101,
@@ -2252,15 +2319,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ありがと…ホント男の人って胸が好きだよね」"
-                            ]
+                                "\"Thanks... Guys really do love boobs, huh.\""
+                            ],
+                            "_original": "「ありがと…ホント男の人って胸が好きだよね」"
                         },
                         {
                             "code": 101,
@@ -2277,8 +2346,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「い、いおりの胸だから見てたんだよ」"
-                            ]
+                                "\"I-I was looking because they're yours, Iori.\""
+                            ],
+                            "_original": "「い、いおりの胸だから見てたんだよ」"
                         },
                         {
                             "code": 231,
@@ -2304,15 +2374,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…恥ずかしい事言わないでよぉ…」"
-                            ]
+                                "\"...Don't say such embarrassing stuff...\""
+                            ],
+                            "_original": "「…恥ずかしい事言わないでよぉ…」"
                         },
                         {
                             "code": 101,
@@ -2329,8 +2401,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「それじゃ…優しくするから、力抜いてて…」"
-                            ]
+                                "\"Okay then... I'll be gentle, so just relax...\""
+                            ],
+                            "_original": "「それじゃ…優しくするから、力抜いてて…」"
                         },
                         {
                             "code": 101,
@@ -2347,8 +2420,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いおりのここ、すっごい濡れてるよ」"
-                            ]
+                                "\"You're so wet down here, Iori.\""
+                            ],
+                            "_original": "「いおりのここ、すっごい濡れてるよ」"
                         },
                         {
                             "code": 101,
@@ -2358,15 +2432,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うぅ…言わないでよぉ、なんか照れる」"
-                            ]
+                                "\"Uuu... Don't say it out loud... It's kinda embarrassing.\""
+                            ],
+                            "_original": "「うぅ…言わないでよぉ、なんか照れる」"
                         },
                         {
                             "code": 231,
@@ -2392,15 +2468,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「それに\\N[1]だってすっごくおっきくなってるよ？」"
-                            ]
+                                "\"Besides, you've gotten super big too, \\N[1], you know?\""
+                            ],
+                            "_original": "「それに\\N[1]だってすっごくおっきくなってるよ？」"
                         },
                         {
                             "code": 101,
@@ -2417,8 +2495,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こんなの興奮するに決まってるって…」"
-                            ]
+                                "\"Of course I'm turned on, how could I not be...\""
+                            ],
+                            "_original": "「こんなの興奮するに決まってるって…」"
                         },
                         {
                             "code": 101,
@@ -2435,8 +2514,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「も、もうちょっと奥まで…」"
-                            ]
+                                "\"J-Just a little deeper...\""
+                            ],
+                            "_original": "「も、もうちょっと奥まで…」"
                         },
                         {
                             "code": 101,
@@ -2446,15 +2526,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うん…あぁんっ！くぅ…すごい…奥まで…きたぁ…っ」"
-                            ]
+                                "\"Mm... Aahn! Kuuh... Wow... It's all the way... inside...!\""
+                            ],
+                            "_original": "「うん…あぁんっ！くぅ…すごい…奥まで…きたぁ…っ」"
                         },
                         {
                             "code": 101,
@@ -2471,8 +2553,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いおりの中、すっごい熱いよ」"
-                            ]
+                                "\"You're so hot inside, Iori.\""
+                            ],
+                            "_original": "「いおりの中、すっごい熱いよ」"
                         },
                         {
                             "code": 231,
@@ -2498,15 +2581,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うん…！\\N[1]のも中でビクビクって動いてるぅ…」"
-                            ]
+                                "\"Mm...! Yours is twitching around inside me too...\""
+                            ],
+                            "_original": "「うん…！\\N[1]のも中でビクビクって動いてるぅ…」"
                         },
                         {
                             "code": 101,
@@ -2523,8 +2608,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(いおりのあそこ、入れただけでいやらしい音が出てる…)"
-                            ]
+                                "(Just putting it in, and her pussy's already making these\nlewd sounds...)"
+                            ],
+                            "_original": "(いおりのあそこ、入れただけでいやらしい音が出てる…)"
                         },
                         {
                             "code": 101,
@@ -2541,8 +2627,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(俺とのエッチで興奮してくれてるのが分かる…！)"
-                            ]
+                                "(I can tell she's really getting turned on having sex with\nme...!)"
+                            ],
+                            "_original": "(俺とのエッチで興奮してくれてるのが分かる…！)"
                         },
                         {
                             "code": 101,
@@ -2559,8 +2646,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(冷静になんていられない…腰が勝手に動く…！)"
-                            ]
+                                "(There's no way I can stay calm... My hips are moving on\ntheir own...!)"
+                            ],
+                            "_original": "(冷静になんていられない…腰が勝手に動く…！)"
                         },
                         {
                             "code": 231,
@@ -2612,8 +2700,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いおり…っ！」"
-                            ]
+                                "\"Iori...!\""
+                            ],
+                            "_original": "「いおり…っ！」"
                         },
                         {
                             "code": 101,
@@ -2623,15 +2712,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…\\N[1]…待ってぇ…あぁんっ！はぁっ！きゃぁんっ！」"
-                            ]
+                                "\"A-\\N[1]... Waaait... Aahn! Hah! Kyaahn!\""
+                            ],
+                            "_original": "「あ…\\N[1]…待ってぇ…あぁんっ！はぁっ！きゃぁんっ！」"
                         },
                         {
                             "code": 101,
@@ -2648,8 +2739,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「すごい気持ちいい…中…ぬるぬるしててうねってて…」"
-                            ]
+                                "\"This feels amazing... Inside you... It's so slick and\nsquirming...\""
+                            ],
+                            "_original": "「すごい気持ちいい…中…ぬるぬるしててうねってて…」"
                         },
                         {
                             "code": 101,
@@ -2659,15 +2751,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んんんっ！い、言わないで…感じちゃって…自分でも止められないよぉ…！」"
-                            ]
+                                "\"Nnnngh! D-Don't say it... I'm feeling it... I can't stop\nmyself...!\""
+                            ],
+                            "_original": "「んんんっ！い、言わないで…感じちゃって…自分でも止められないよぉ…！」"
                         },
                         {
                             "code": 231,
@@ -2698,15 +2792,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あんっ！あぅっ！\\N[1]の…硬いぃ…」"
-                            ]
+                                "\"Ahn! Auh! \\N[1], you're... so hard...\""
+                            ],
+                            "_original": "「あんっ！あぅっ！\\N[1]の…硬いぃ…」"
                         },
                         {
                             "code": 101,
@@ -2723,8 +2819,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…いおりの中、めちゃくちゃ気持ちいいよ」"
-                            ]
+                                "\"Kuh... It feels so damn good inside you, Iori.\""
+                            ],
+                            "_original": "「くぅ…いおりの中、めちゃくちゃ気持ちいいよ」"
                         },
                         {
                             "code": 101,
@@ -2734,15 +2831,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぁはぁ…もっと…動いていいよ…」"
-                            ]
+                                "\"Hah, hah... You can... move more...\""
+                            ],
+                            "_original": "「はぁはぁ…もっと…動いていいよ…」"
                         },
                         {
                             "code": 101,
@@ -2759,8 +2858,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うん、痛かったら言ってね…」"
-                            ]
+                                "\"Okay. Tell me if it hurts...\""
+                            ],
+                            "_original": "「うん、痛かったら言ってね…」"
                         },
                         {
                             "code": 231,
@@ -2810,15 +2910,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んんんっ！やぁっ！あぁんっ！」"
-                            ]
+                                "\"Nnnngh! Yaah! Aahn!\""
+                            ],
+                            "_original": "「んんんっ！やぁっ！あぁんっ！」"
                         },
                         {
                             "code": 101,
@@ -2828,15 +2930,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぅ…だめぇ…こんなの声が我慢できない…」"
-                            ]
+                                "\"Hauu... No... I can't hold my voice back like this...\""
+                            ],
+                            "_original": "「はぅ…だめぇ…こんなの声が我慢できない…」"
                         },
                         {
                             "code": 101,
@@ -2846,15 +2950,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「村の皆に…聞かれちゃうのにぃ…っ！」"
-                            ]
+                                "\"Everyone in the village... is gonna hear us...!\""
+                            ],
+                            "_original": "「村の皆に…聞かれちゃうのにぃ…っ！」"
                         },
                         {
                             "code": 101,
@@ -2871,8 +2977,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(俺が思い切り腰を打ち付けるたびにいおりの胸が上下に揺れてる…)"
-                            ]
+                                "(Every time I slam my hips into her, Iori's breasts bounce\nup and down...)"
+                            ],
+                            "_original": "(俺が思い切り腰を打ち付けるたびにいおりの胸が上下に揺れてる…)"
                         },
                         {
                             "code": 231,
@@ -2905,8 +3012,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(それに奥まで入れると気持ちよさそうに顔を歪めて…)"
-                            ]
+                                "(And when I go deep, her face twists like it feels so\ngood...)"
+                            ],
+                            "_original": "(それに奥まで入れると気持ちよさそうに顔を歪めて…)"
                         },
                         {
                             "code": 101,
@@ -2923,8 +3031,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(いおりのこんな顔が見れるのは俺だけだって思うとますます愛おしくなる)"
-                            ]
+                                "(Knowing I'm the only one who gets to see her face like this\nmakes her even more precious to me.)"
+                            ],
+                            "_original": "(いおりのこんな顔が見れるのは俺だけだって思うとますます愛おしくなる)"
                         },
                         {
                             "code": 101,
@@ -2941,8 +3050,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いおり…好きだ…っ！」"
-                            ]
+                                "\"Iori... I love you...!\""
+                            ],
+                            "_original": "「いおり…好きだ…っ！」"
                         },
                         {
                             "code": 101,
@@ -2952,15 +3062,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぁんっ！ずるいよぉ…こんな時に言われたら…」"
-                            ]
+                                "\"Haahn! That's not fair... If you say that at a time like\nthis...\""
+                            ],
+                            "_original": "「はぁんっ！ずるいよぉ…こんな時に言われたら…」"
                         },
                         {
                             "code": 101,
@@ -2970,15 +3082,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んくぅっ！もっと…気持ちよくなっちゃうからぁっ！」"
-                            ]
+                                "\"Nkuuh! It's just gonna feel even better!\""
+                            ],
+                            "_original": "「んくぅっ！もっと…気持ちよくなっちゃうからぁっ！」"
                         },
                         {
                             "code": 231,
@@ -3004,15 +3118,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「私も好き…\\N[1]が…好きなのぉっ！」"
-                            ]
+                                "\"I love you too... I love you, \\N[1]!\""
+                            ],
+                            "_original": "「私も好き…\\N[1]が…好きなのぉっ！」"
                         },
                         {
                             "code": 101,
@@ -3022,33 +3138,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あんあんあんっ！すごい…ズンズンって入ってきてるぅっ！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "(この村に来て…恥ずかしい事たくさんされたけど)"
-                            ]
+                                "\"Ahn, ahn, ahnn! Amazing... You're pounding in so deep...!\""
+                            ],
+                            "_original": "「あんあんあんっ！すごい…ズンズンって入ってきてるぅっ！」"
                         },
                         {
                             "code": 101,
@@ -3065,8 +3165,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(あの時の快感とはまた違う気持ちよさがあるな…)"
-                            ]
+                                "(Since coming to this village... they've done a lot of\nshameful things to me, but)"
+                            ],
+                            "_original": "(この村に来て…恥ずかしい事たくさんされたけど)"
                         },
                         {
                             "code": 101,
@@ -3083,26 +3184,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(ヤバい…ちょっとでも気を抜いたらすぐに出そうだ)"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「\\N[1]…もしかして…もう出そう…？」"
-                            ]
+                                "(this feels good in a totally different way from back\nthen...)"
+                            ],
+                            "_original": "(あの時の快感とはまた違う気持ちよさがあるな…)"
                         },
                         {
                             "code": 101,
@@ -3119,8 +3203,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えっ！？な、なんで…？」"
+                                "(Crap... If I let my guard down even a little, I'm gonna cum\nright away.)"
+                            ],
+                            "_original": "(ヤバい…ちょっとでも気を抜いたらすぐに出そうだ)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"\\N[1]... Are you... about to cum already...?\""
+                            ],
+                            "_original": "「\\N[1]…もしかして…もう出そう…？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"Huh?! H-How did you...?\""
+                            ],
+                            "_original": "「えっ！？な、なんで…？」"
                         },
                         {
                             "code": 231,
@@ -3158,15 +3282,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えへへ…だってさっきからずっと中でおちんちんが暴れてるよぉ…？」"
-                            ]
+                                "\"Ehehe... Because your willy's been going wild inside me\nthis whole time, you know...?\""
+                            ],
+                            "_original": "「えへへ…だってさっきからずっと中でおちんちんが暴れてるよぉ…？」"
                         },
                         {
                             "code": 101,
@@ -3183,8 +3309,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う…だっていおりの中が気持ちよすぎるから…！」"
-                            ]
+                                "\"Ugh... It's because it feels way too good inside you...!\""
+                            ],
+                            "_original": "「う…だっていおりの中が気持ちよすぎるから…！」"
                         },
                         {
                             "code": 101,
@@ -3194,15 +3321,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んんっ…あぁんっ！出そうだったら…いいよ、中に出しても…」"
-                            ]
+                                "\"Nnh... Aahn! If you're gonna cum... it's okay... You can\ncum inside...\""
+                            ],
+                            "_original": "「んんっ…あぁんっ！出そうだったら…いいよ、中に出しても…」"
                         },
                         {
                             "code": 101,
@@ -3219,8 +3348,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えっ！？で、でもそれじゃ…」"
-                            ]
+                                "\"Huh?! B-But then...\""
+                            ],
+                            "_original": "「えっ！？で、でもそれじゃ…」"
                         },
                         {
                             "code": 231,
@@ -3246,15 +3376,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「今日はぁ…大丈夫な日だから…」"
-                            ]
+                                "\"Today's... a safe day...\""
+                            ],
+                            "_original": "「今日はぁ…大丈夫な日だから…」"
                         },
                         {
                             "code": 101,
@@ -3264,15 +3396,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「それに…最後までずっと\\N[1]の事、感じてたいの…」"
-                            ]
+                                "\"Besides... I want to keep feeling you, \\N[1]... right to the\nvery end...\""
+                            ],
+                            "_original": "「それに…最後までずっと\\N[1]の事、感じてたいの…」"
                         },
                         {
                             "code": 101,
@@ -3282,33 +3416,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だからお願い…イく時は…中にちょうだい…？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「い、いおり…！」"
-                            ]
+                                "\"So please... when you cum... give it to me inside...?\""
+                            ],
+                            "_original": "「だからお願い…イく時は…中にちょうだい…？」"
                         },
                         {
                             "code": 101,
@@ -3325,44 +3443,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うん…！中に出すよ…もうさっきからずっと我慢してたんだ！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「んんっ！わ、私も来ちゃいそう…\\N[1]のおちんちん…硬くてズンズンって中に響いて…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「あっ！イく…イっちゃうよぉ…！」"
-                            ]
+                                "\"I-Iori...!\""
+                            ],
+                            "_original": "「い、いおり…！」"
                         },
                         {
                             "code": 101,
@@ -3379,8 +3462,68 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いおり…出すよっ！俺も…イ…くぅぅぅ！」"
+                                "\"Okay...! I'm gonna cum inside... I've been holding it in\nthis whole time!\""
+                            ],
+                            "_original": "「うん…！中に出すよ…もうさっきからずっと我慢してたんだ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"Nnh! I-I'm about to cum too... Your willy, \\N[1]... it's so\nhard, pounding deep inside me...\""
+                            ],
+                            "_original": "「んんっ！わ、私も来ちゃいそう…\\N[1]のおちんちん…硬くてズンズンって中に響いて…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"Ah! I'm cumming... I'm cummiiing...!\""
+                            ],
+                            "_original": "「あっ！イく…イっちゃうよぉ…！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\"Iori... I'm cumming! I'm... cumming...!\""
+                            ],
+                            "_original": "「いおり…出すよっ！俺も…イ…くぅぅぅ！」"
                         },
                         {
                             "code": 231,
@@ -3430,15 +3573,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！やぁぁぁぁ～～！！」"
-                            ]
+                                "\"Ah! Yaaaaah～～!!\""
+                            ],
+                            "_original": "「あっ！やぁぁぁぁ～～！！」"
                         },
                         {
                             "code": 231,
@@ -3483,8 +3628,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…うっ…気持ち…いい…」"
-                            ]
+                                "\"Ah... ugh... That feels... so good...\""
+                            ],
+                            "_original": "「あ…うっ…気持ち…いい…」"
                         },
                         {
                             "code": 231,
@@ -3510,15 +3656,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…えへへ…2人一緒にイっちゃったね…」"
-                            ]
+                                "\"...Ehehe... We came together, didn't we...\""
+                            ],
+                            "_original": "「…えへへ…2人一緒にイっちゃったね…」"
                         },
                         {
                             "code": 101,
@@ -3535,8 +3683,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うん…今までで1番気持ちよかった…」"
-                            ]
+                                "\"Yeah... that felt better than anything ever has...\""
+                            ],
+                            "_original": "「うん…今までで1番気持ちよかった…」"
                         },
                         {
                             "code": 231,
@@ -3567,15 +3716,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ、私も…♡」"
-                            ]
+                                "\"Fufu, same for me...♡\""
+                            ],
+                            "_original": "「ふふ、私も…♡」"
                         },
                         {
                             "code": 122,
@@ -3724,8 +3875,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…はぁはぁ…いおり、大丈夫？」"
-                            ]
+                                "\\SE[2]\"...Hah... hah... Iori, are you okay?\""
+                            ],
+                            "_original": "\\SE[2]「…はぁはぁ…いおり、大丈夫？」"
                         },
                         {
                             "code": 357,
@@ -3818,15 +3970,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん…まだ体がジンジンしてる気がする」"
-                            ]
+                                "\\SE[2]\"Yeah... my body still feels all tingly.\""
+                            ],
+                            "_original": "\\SE[2]「うん…まだ体がジンジンしてる気がする」"
                         },
                         {
                             "code": 101,
@@ -3836,69 +3990,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「声…大きくなかったかな…周りに誰もいなかったらいいんだけど」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「大丈夫だよ、それに…すっごく可愛かったから」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「もう！そんな風に言われたら恥ずかしいじゃん…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「でも…え、エッチ…しちゃったね…」"
-                            ]
+                                "\\SE[7]\"Was I... too loud? I hope nobody was around...\""
+                            ],
+                            "_original": "\\SE[7]「声…大きくなかったかな…周りに誰もいなかったらいいんだけど」"
                         },
                         {
                             "code": 101,
@@ -3915,8 +4017,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん…でも後悔してないよ、むしろ嬉しかった…」"
-                            ]
+                                "\\SE[2]\"It's fine. Besides... you were really, really cute.\""
+                            ],
+                            "_original": "\\SE[2]「大丈夫だよ、それに…すっごく可愛かったから」"
                         },
                         {
                             "code": 101,
@@ -3926,15 +4029,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「ふふ…あ…でも帰ったら皆になんて言おうかな」"
-                            ]
+                                "\\SE[4]\"Geez! Saying stuff like that is embarrassing...\""
+                            ],
+                            "_original": "\\SE[4]「もう！そんな風に言われたら恥ずかしいじゃん…」"
                         },
                         {
                             "code": 101,
@@ -3944,33 +4049,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「『変な村で色々あって付き合う事になった』…とか…？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「なんだか皆信じてくれそうにないなぁ」"
-                            ]
+                                "\\SE[2]\"But... we, um... we had sex, huh...\""
+                            ],
+                            "_original": "\\SE[2]「でも…え、エッチ…しちゃったね…」"
                         },
                         {
                             "code": 101,
@@ -3987,8 +4076,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「それでもいいよ、俺といおりだけが分かってればいいかなって」"
-                            ]
+                                "\\SE[2]\"Yeah... but I don't regret it. If anything, I'm happy...\""
+                            ],
+                            "_original": "\\SE[2]「うん…でも後悔してないよ、むしろ嬉しかった…」"
                         },
                         {
                             "code": 101,
@@ -3998,69 +4088,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「うん、それもそうだよね」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「でも…まずはこの村を安全に脱出する事が最優先だ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「そうだよね、必ず2人で脱出しよう」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「村の皆にもお別れを言いたい気持ちはあるけど…気づかれないようにしないと」"
-                            ]
+                                "\\SE[5]\"Fufu... Ah... but what are we gonna tell everyone when we\nget back?\""
+                            ],
+                            "_original": "\\SE[5]「ふふ…あ…でも帰ったら皆になんて言おうかな」"
                         },
                         {
                             "code": 101,
@@ -4077,8 +4115,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん。今夜、村人が神社に向かったタイミングで逃げよう」"
-                            ]
+                                "\\SE[2]\"\"A lot happened in this weird village, and we ended up\ndating\"... or something...?\""
+                            ],
+                            "_original": "\\SE[2]「『変な村で色々あって付き合う事になった』…とか…？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[7]\"Somehow I don't think anyone's gonna believe us.\""
+                            ],
+                            "_original": "\\SE[7]「なんだか皆信じてくれそうにないなぁ」"
                         },
                         {
                             "code": 101,
@@ -4095,8 +4154,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「皆が揃って神社に行くから…その隙を突けばいける」"
-                            ]
+                                "\\SE[2]\"That's fine. As long as you and I know, that's enough, I\nthink.\""
+                            ],
+                            "_original": "\\SE[2]「それでもいいよ、俺といおりだけが分かってればいいかなって」"
                         },
                         {
                             "code": 101,
@@ -4106,15 +4166,134 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"Yeah, you're right.\""
+                            ],
+                            "_original": "\\SE[5]「うん、それもそうだよね」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「分かった、そうしよ！」"
+                                "\\SE[2]\"But... first, getting out of this village safely is our top\npriority.\""
+                            ],
+                            "_original": "\\SE[2]「でも…まずはこの村を安全に脱出する事が最優先だ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Right. We're definitely getting out of here together.\""
+                            ],
+                            "_original": "\\SE[2]「そうだよね、必ず2人で脱出しよう」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Part of me wants to say goodbye to everyone in the\nvillage... but we can't let them notice.\""
+                            ],
+                            "_original": "\\SE[2]「村の皆にもお別れを言いたい気持ちはあるけど…気づかれないようにしないと」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Yeah. Tonight, once the villagers head to the shrine, we\nrun.\""
+                            ],
+                            "_original": "\\SE[2]「うん。今夜、村人が神社に向かったタイミングで逃げよう」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"They'll all be at the shrine together... If we take that\nchance, we can make it.\""
+                            ],
+                            "_original": "\\SE[2]「皆が揃って神社に行くから…その隙を突けばいける」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Got it, let's do that!\""
+                            ],
+                            "_original": "\\SE[2]「分かった、そうしよ！」"
                         },
                         {
                             "code": 108,
@@ -4188,10 +4367,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "南へ向かい、村から脱出する",
+                                    "destination": "Head south and escape the village",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "南へ向かい、村から脱出する"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -4353,8 +4539,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いおり…聞いてくれ。平和に見えたこの村でこんな事が…」"
-                            ]
+                                "\\SE[2]\"Iori... listen to me. This village seemed so peaceful, and\nyet all this was going on...\""
+                            ],
+                            "_original": "\\SE[2]「いおり…聞いてくれ。平和に見えたこの村でこんな事が…」"
                         },
                         {
                             "code": 101,
@@ -4371,8 +4558,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「俺が感じていた違和感の正体が、まさかこんな陰謀だったなんて！」"
-                            ]
+                                "\\SE[2]\"I never imagined the unease I'd been feeling was because of\na conspiracy like this!\""
+                            ],
+                            "_original": "\\SE[2]「俺が感じていた違和感の正体が、まさかこんな陰謀だったなんて！」"
                         },
                         {
                             "code": 101,
@@ -4389,8 +4577,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…この村の陰謀を止めてくる…！」"
-                            ]
+                                "\\SE[2]\"...I'm going to stop this village's conspiracy...!\""
+                            ],
+                            "_original": "\\SE[2]「…この村の陰謀を止めてくる…！」"
                         },
                         {
                             "code": 357,
@@ -4483,15 +4672,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「そ、そんなの危険すぎるよ！お願いだから止めて！」"
-                            ]
+                                "\\SE[7]\"Th-that's way too dangerous! Please, don't do it!\""
+                            ],
+                            "_original": "\\SE[7]「そ、そんなの危険すぎるよ！お願いだから止めて！」"
                         },
                         {
                             "code": 101,
@@ -4501,69 +4692,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「もしも\\N[1]の身に何かあったら…私、どうしていいか分からない…！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「いおり…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「せっかくここまで仲良くなれたのに…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「今\\N[1]の事を失ったら一体私…どうしたらいいの…？」"
-                            ]
+                                "\\SE[7]\"If anything happened to you, \\N[1]... I wouldn't know what to\ndo...!\""
+                            ],
+                            "_original": "\\SE[7]「もしも\\N[1]の身に何かあったら…私、どうしていいか分からない…！」"
                         },
                         {
                             "code": 101,
@@ -4580,8 +4719,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…大丈夫だよ、俺は…捕まったりなんてしないから」"
-                            ]
+                                "\\SE[2]\"Iori...\""
+                            ],
+                            "_original": "\\SE[2]「いおり…」"
                         },
                         {
                             "code": 101,
@@ -4591,15 +4731,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「そんな保証どこにもないじゃない」"
-                            ]
+                                "\\SE[7]\"We've finally gotten this close...\""
+                            ],
+                            "_original": "\\SE[7]「せっかくここまで仲良くなれたのに…」"
                         },
                         {
                             "code": 101,
@@ -4609,51 +4751,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「お願いだから私の側にいて…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「でも村をこれ以上放っておくわけには…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「私…これからもずっと\\N[1]と一緒に…いたい…！」"
-                            ]
+                                "\\SE[7]\"If I lost you now, \\N[1]... what am I supposed to do...?\""
+                            ],
+                            "_original": "\\SE[7]「今\\N[1]の事を失ったら一体私…どうしたらいいの…？」"
                         },
                         {
                             "code": 101,
@@ -4670,8 +4778,49 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…ありがとう、いおり…」"
-                            ]
+                                "\\SE[2]\"...It'll be fine. I'm not... going to get caught.\""
+                            ],
+                            "_original": "\\SE[2]「…大丈夫だよ、俺は…捕まったりなんてしないから」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"You can't promise that.\""
+                            ],
+                            "_original": "\\SE[6]「そんな保証どこにもないじゃない」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[7]\"Please, just stay by my side...\""
+                            ],
+                            "_original": "\\SE[7]「お願いだから私の側にいて…」"
                         },
                         {
                             "code": 101,
@@ -4688,8 +4837,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「でもこれ以上犠牲者を出したくはないんだ」"
-                            ]
+                                "\\SE[2]\"But I can't leave the village like this any longer...\""
+                            ],
+                            "_original": "\\SE[2]「でも村をこれ以上放っておくわけには…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"I... I want to be with you, \\N[1]... always...!\""
+                            ],
+                            "_original": "\\SE[4]「私…これからもずっと\\N[1]と一緒に…いたい…！」"
                         },
                         {
                             "code": 101,
@@ -4706,8 +4876,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「その為にも…俺がいかないと…！」"
-                            ]
+                                "\\SE[2]\"...Thank you, Iori...\""
+                            ],
+                            "_original": "\\SE[2]「…ありがとう、いおり…」"
                         },
                         {
                             "code": 101,
@@ -4717,15 +4888,55 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「\\N[1]！行っちゃだめぇ！」"
+                                "\\SE[2]\"But I don't want there to be any more victims.\""
+                            ],
+                            "_original": "\\SE[2]「でもこれ以上犠牲者を出したくはないんだ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"And for that... I have to go...!\""
+                            ],
+                            "_original": "\\SE[2]「その為にも…俺がいかないと…！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"\\N[1]! Don't goooo!\""
+                            ],
+                            "_original": "\\SE[6]「\\N[1]！行っちゃだめぇ！」"
                         },
                         {
                             "code": 357,
@@ -4787,10 +4998,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "村の因習に立ち向かうために北の神社へ向かう",
+                                    "destination": "Head to the northern shrine to stand up to the village's twisted traditions",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "村の因習に立ち向かうために北の神社へ向かう"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,

@@ -4112,22 +4112,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "現在地：村西部"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左上：学校　　右上：役場"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "　　　　　　　右下：倉庫"
-                            ]
+                                "Current Location: West Village Top Left: School Top Right:\nVillage Office Bottom Right: Storehouse"
+                            ],
+                            "_original": "現在地：村西部\n左上：学校　　右上：役場\n　　　　　　　右下：倉庫"
                         },
                         {
                             "code": 0,
@@ -4204,8 +4191,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -4313,8 +4301,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -4669,8 +4658,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「鍵が閉まっているようだ…」"
-                            ]
+                                "\\SE[2]\"Looks like it's locked...\""
+                            ],
+                            "_original": "\\SE[2]「鍵が閉まっているようだ…」"
                         },
                         {
                             "code": 0,

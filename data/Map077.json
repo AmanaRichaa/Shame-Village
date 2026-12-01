@@ -4640,8 +4640,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](神社、もうこんなにたくさんの人たちが集まっているのか？)"
-                            ]
+                                "\\SE[1](This many people have already gathered at the shrine?)"
+                            ],
+                            "_original": "\\SE[1](神社、もうこんなにたくさんの人たちが集まっているのか？)"
                         },
                         {
                             "code": 101,
@@ -4658,8 +4659,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](なぎさん、ことねちゃん、それにゆめさんやあんなさんもいるみたいだ…)"
-                            ]
+                                "\\SE[1](Looks like Nagi-san, Kotone-chan, and even Yume-san and\nAnna-san are here...)"
+                            ],
+                            "_original": "\\SE[1](なぎさん、ことねちゃん、それにゆめさんやあんなさんもいるみたいだ…)"
                         },
                         {
                             "code": 101,
@@ -4676,8 +4678,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](ただどうしてだろう、俺には目も合わせようとしないなんて)"
-                            ]
+                                "\\SE[1](But why... Why won't any of them even meet my eyes?)"
+                            ],
+                            "_original": "\\SE[1](ただどうしてだろう、俺には目も合わせようとしないなんて)"
                         },
                         {
                             "code": 101,
@@ -4694,8 +4697,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](皆一言も発してない、厳かな雰囲気に神社全体が包まれてる…)"
-                            ]
+                                "\\SE[1](Nobody's saying a single word. The whole shrine is wrapped\nin a solemn atmosphere...)"
+                            ],
+                            "_original": "\\SE[1](皆一言も発してない、厳かな雰囲気に神社全体が包まれてる…)"
                         },
                         {
                             "code": 357,
@@ -4976,8 +4980,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](あれ…あの人は、今まで見た事がない人だ)"
-                            ]
+                                "\\SE[1](Huh... That woman. I've never seen her before.)"
+                            ],
+                            "_original": "\\SE[1](あれ…あの人は、今まで見た事がない人だ)"
                         },
                         {
                             "code": 101,
@@ -4994,8 +4999,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](でもなんでだろ…ずっと近くにいたような…)"
-                            ]
+                                "\\SE[1](But why... It feels like she's been close by this whole\ntime...)"
+                            ],
+                            "_original": "\\SE[1](でもなんでだろ…ずっと近くにいたような…)"
                         },
                         {
                             "code": 357,
@@ -5088,15 +5094,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「…強い恥の力を感じる」"
-                            ]
+                                "\\SE[7]\"...I sense a strong power of shame.\""
+                            ],
+                            "_original": "\\SE[7]「…強い恥の力を感じる」"
                         },
                         {
                             "code": 101,
@@ -5106,15 +5114,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「人間の雄、それも特に被虐志向の強い者の力を感じる」"
-                            ]
+                                "\\SE[7]\"The power of a human male... and one with an especially\nstrong craving for humiliation.\""
+                            ],
+                            "_original": "\\SE[7]「人間の雄、それも特に被虐志向の強い者の力を感じる」"
                         },
                         {
                             "code": 101,
@@ -5124,15 +5134,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「…よくぞ来たわね」"
-                            ]
+                                "\\SE[6]\"...You have done well to come.\""
+                            ],
+                            "_original": "\\SE[6]「…よくぞ来たわね」"
                         },
                         {
                             "code": 101,
@@ -5142,33 +5154,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「恥の気を纏いし人の子」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「…はい…」"
-                            ]
+                                "\\SE[6]\"Child of man, cloaked in the aura of shame.\""
+                            ],
+                            "_original": "\\SE[6]「恥の気を纏いし人の子」"
                         },
                         {
                             "code": 101,
@@ -5185,8 +5181,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](…この人には絶対に逆らえない、目を見た瞬間から心が屈服してしまっている)"
-                            ]
+                                "\\SE[2]\"...Yes...\""
+                            ],
+                            "_original": "\\SE[2]「…はい…」"
                         },
                         {
                             "code": 101,
@@ -5203,80 +5200,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](俺を呼んでいたのはこの人なのだろうか？)"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「…くす…この甘ったるく艶めいた匂い」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「どうやら目利きに間違いはなかったようね」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「さぁこちらに」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「これより奉納の儀を執り行う」"
-                            ]
+                                "\\SE[1](...I could never defy her. The moment I saw her eyes, my\nheart gave in.)"
+                            ],
+                            "_original": "\\SE[1](…この人には絶対に逆らえない、目を見た瞬間から心が屈服してしまっている)"
                         },
                         {
                             "code": 101,
@@ -5293,8 +5219,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…ありがとうございます…」"
-                            ]
+                                "\\SE[1](Was she the one who'd been calling me?)"
+                            ],
+                            "_original": "\\SE[1](俺を呼んでいたのはこの人なのだろうか？)"
                         },
                         {
                             "code": 101,
@@ -5304,15 +5231,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「皆の前で服を脱ぎ捨て裸になりなさい」"
-                            ]
+                                "\\SE[4]\"...Kusu... This sweet, sultry scent.\""
+                            ],
+                            "_original": "\\SE[4]「…くす…この甘ったるく艶めいた匂い」"
                         },
                         {
                             "code": 101,
@@ -5322,15 +5251,57 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「そして台座の上に立つのです」"
-                            ]
+                                "\\SE[6]\"It seems my appraisal was not mistaken.\""
+                            ],
+                            "_original": "\\SE[6]「どうやら目利きに間違いはなかったようね」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"Now, come here.\""
+                            ],
+                            "_original": "\\SE[6]「さぁこちらに」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"We shall now perform the Offering Rite.\""
+                            ],
+                            "_original": "\\SE[6]「これより奉納の儀を執り行う」"
                         },
                         {
                             "code": 101,
@@ -5347,8 +5318,49 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](どうしてだろう、頭の中に霧がかったようになってるのに)"
-                            ]
+                                "\\SE[2]\"...Thank you very much...\""
+                            ],
+                            "_original": "\\SE[2]「…ありがとうございます…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"Cast off your clothes before everyone and stand naked.\""
+                            ],
+                            "_original": "\\SE[6]「皆の前で服を脱ぎ捨て裸になりなさい」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"Then step up onto the pedestal.\""
+                            ],
+                            "_original": "\\SE[6]「そして台座の上に立つのです」"
                         },
                         {
                             "code": 101,
@@ -5365,8 +5377,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](この人の言葉はやけにはっきり頭の中で響いてる)"
-                            ]
+                                "\\SE[1](Why... My head feels like it's full of fog...)"
+                            ],
+                            "_original": "\\SE[1](どうしてだろう、頭の中に霧がかったようになってるのに)"
                         },
                         {
                             "code": 101,
@@ -5383,8 +5396,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](絶対にこの人に逆らう事は許されないって本能がそう囁いてるんだ)"
+                                "\\SE[1](...yet her words echo so strangely clearly inside it.)"
+                            ],
+                            "_original": "\\SE[1](この人の言葉はやけにはっきり頭の中で響いてる)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](My instincts are whispering that I'm absolutely not allowed\nto defy her.)"
+                            ],
+                            "_original": "\\SE[1](絶対にこの人に逆らう事は許されないって本能がそう囁いてるんだ)"
                         },
                         {
                             "code": 357,
@@ -5730,8 +5763,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んっ…あんっ…」"
-                            ]
+                                "\"Nn... Ahn...\""
+                            ],
+                            "_original": "「んっ…あんっ…」"
                         },
                         {
                             "code": 357,
@@ -5760,15 +5794,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「しっかりと立ちなさい、男でしょう？」"
-                            ]
+                                "\"Stand up properly. You're a man, aren't you?\""
+                            ],
+                            "_original": "「しっかりと立ちなさい、男でしょう？」"
                         },
                         {
                             "code": 101,
@@ -5778,15 +5814,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「金玉を持ち上げられただけで腰を引かない、まっすぐ立つのよ」"
-                            ]
+                                "\"Don't pull your hips back just because I lifted your balls.\nStand up straight.\""
+                            ],
+                            "_original": "「金玉を持ち上げられただけで腰を引かない、まっすぐ立つのよ」"
                         },
                         {
                             "code": 231,
@@ -5819,8 +5857,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…ぅ…ご、ごめんなさい…」"
-                            ]
+                                "\"Ah... Uu... I-I'm sorry...\""
+                            ],
+                            "_original": "「あ…ぅ…ご、ごめんなさい…」"
                         },
                         {
                             "code": 231,
@@ -5846,15 +5885,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いい子ね、でも生まれままの姿でこんなにたくさんの女に囲まれて」"
-                            ]
+                                "\"Good boy. But standing here as naked as the day you were\nborn, surrounded by so many women...\""
+                            ],
+                            "_original": "「いい子ね、でも生まれままの姿でこんなにたくさんの女に囲まれて」"
                         },
                         {
                             "code": 101,
@@ -5864,15 +5905,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「少しは恥ずかしさはないのかしら？」"
-                            ]
+                                "\"Don't you feel even a little ashamed?\""
+                            ],
+                            "_original": "「少しは恥ずかしさはないのかしら？」"
                         },
                         {
                             "code": 101,
@@ -5882,15 +5925,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「それともわざと見てほしくて、それで期待しながらここに来たの？」"
-                            ]
+                                "\"Or did you come here on purpose, hoping and expecting to be\nseen?\""
+                            ],
+                            "_original": "「それともわざと見てほしくて、それで期待しながらここに来たの？」"
                         },
                         {
                             "code": 231,
@@ -5923,8 +5968,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そんな事…ないです、俺だって恥ずかしいです」"
-                            ]
+                                "\"That's not... true. I'm embarrassed too.\""
+                            ],
+                            "_original": "「そんな事…ないです、俺だって恥ずかしいです」"
                         },
                         {
                             "code": 101,
@@ -5934,15 +5980,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そうなの？その割には…耳まで真っ赤になってるわね？」"
-                            ]
+                                "\"Is that so? And yet... your ears have gone bright red,\nhaven't they?\""
+                            ],
+                            "_original": "「そうなの？その割には…耳まで真っ赤になってるわね？」"
                         },
                         {
                             "code": 231,
@@ -5975,8 +6023,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だ、だって…こんなに大勢の人の前でちんぽを丸出しにして…」"
-                            ]
+                                "\"W-Well... I've got my dick hanging out in front of all\nthese people...\""
+                            ],
+                            "_original": "「だ、だって…こんなに大勢の人の前でちんぽを丸出しにして…」"
                         },
                         {
                             "code": 101,
@@ -5986,15 +6035,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ、何を焦っているのかしら？」"
-                            ]
+                                "\"Fufu, what are you so flustered about?\""
+                            ],
+                            "_original": "「ふふ、何を焦っているのかしら？」"
                         },
                         {
                             "code": 231,
@@ -6020,15 +6071,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「恥ずかしい気持ちがあるのが普通、当然の事なのよ」"
-                            ]
+                                "\"Feeling ashamed is normal. It's only natural.\""
+                            ],
+                            "_original": "「恥ずかしい気持ちがあるのが普通、当然の事なのよ」"
                         },
                         {
                             "code": 101,
@@ -6038,15 +6091,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「胸を張って皆の前で竿と玉をさらけ出しなさい」"
-                            ]
+                                "\"Now puff out your chest and bare your shaft and balls\nbefore everyone.\""
+                            ],
+                            "_original": "「胸を張って皆の前で竿と玉をさらけ出しなさい」"
                         },
                         {
                             "code": 101,
@@ -6063,8 +6118,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「わかり…ましたぁ…」"
-                            ]
+                                "\"Y-Yes... ma'am...\""
+                            ],
+                            "_original": "「わかり…ましたぁ…」"
                         },
                         {
                             "code": 231,
@@ -6090,15 +6146,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…くす、手のひらでどんどん硬くなってきてる」"
-                            ]
+                                "\"...Kusu. It's getting harder and harder in my palm.\""
+                            ],
+                            "_original": "「…くす、手のひらでどんどん硬くなってきてる」"
                         },
                         {
                             "code": 101,
@@ -6108,15 +6166,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「玉に触れられるのがそんなに嬉しいのかしら？」"
-                            ]
+                                "\"Are you that happy to have your balls touched?\""
+                            ],
+                            "_original": "「玉に触れられるのがそんなに嬉しいのかしら？」"
                         },
                         {
                             "code": 231,
@@ -6149,8 +6209,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ…ご、ごめんなさい…んんっ！」"
-                            ]
+                                "\"Ah... I-I'm sorry... Nnngh!\""
+                            ],
+                            "_original": "「あっ…ご、ごめんなさい…んんっ！」"
                         },
                         {
                             "code": 231,
@@ -6176,15 +6237,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「何度まっすぐ立てと言われてもできないのね」"
-                            ]
+                                "\"No matter how many times you're told to stand up straight,\nyou just can't do it.\""
+                            ],
+                            "_original": "「何度まっすぐ立てと言われてもできないのね」"
                         },
                         {
                             "code": 101,
@@ -6194,15 +6257,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ちんぽだけじゃない？まっすぐ立ってるの」"
-                            ]
+                                "\"Isn't your dick the only thing standing up straight?\""
+                            ],
+                            "_original": "「ちんぽだけじゃない？まっすぐ立ってるの」"
                         },
                         {
                             "code": 101,
@@ -6219,8 +6284,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…こ、これは違います…」"
-                            ]
+                                "\"Ah... Th-This isn't what it looks like...\""
+                            ],
+                            "_original": "「あ…こ、これは違います…」"
                         },
                         {
                             "code": 101,
@@ -6230,15 +6296,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「何が違うの？玉を揉まれて悦んでるんじゃないの？」"
-                            ]
+                                "\"What isn't? Aren't you delighted to have your balls\nkneaded?\""
+                            ],
+                            "_original": "「何が違うの？玉を揉まれて悦んでるんじゃないの？」"
                         },
                         {
                             "code": 231,
@@ -6271,8 +6339,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んひっ！あ…ぐ、ぐにぐにって…動かさないでぇ…」"
-                            ]
+                                "\"Nhii! Ah... D-Don't squish them around like that...\""
+                            ],
+                            "_original": "「んひっ！あ…ぐ、ぐにぐにって…動かさないでぇ…」"
                         },
                         {
                             "code": 101,
@@ -6282,15 +6351,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「本当に止めてもいいのかしら？」"
-                            ]
+                                "\"Do you really want me to stop?\""
+                            ],
+                            "_original": "「本当に止めてもいいのかしら？」"
                         },
                         {
                             "code": 101,
@@ -6300,15 +6371,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「軽く触られた時からもっとしてほしいって顔に書いてたわよ」"
-                            ]
+                                "\"From the moment I first touched you, it was written all\nover your face that you wanted more.\""
+                            ],
+                            "_original": "「軽く触られた時からもっとしてほしいって顔に書いてたわよ」"
                         },
                         {
                             "code": 101,
@@ -6325,8 +6398,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うぅ、と、止めないで…ほしいです…」"
-                            ]
+                                "\"Uu... P-Please... don't stop...\""
+                            ],
+                            "_original": "「うぅ、と、止めないで…ほしいです…」"
                         },
                         {
                             "code": 231,
@@ -6352,15 +6426,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もう完全に勃起しちゃってるみたいね、よく女の子の前で勃たせられるわね」"
-                            ]
+                                "\"Looks like you're fully erect now. How can you get hard\nlike that in front of girls?\""
+                            ],
+                            "_original": "「もう完全に勃起しちゃってるみたいね、よく女の子の前で勃たせられるわね」"
                         },
                         {
                             "code": 101,
@@ -6377,8 +6453,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んっ…だってぇ…」"
-                            ]
+                                "\"Nn... B-But...\""
+                            ],
+                            "_original": "「んっ…だってぇ…」"
                         },
                         {
                             "code": 101,
@@ -6388,15 +6465,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「見られて興奮するような変態さん」"
-                            ]
+                                "\"Such a pervert, getting excited just from being watched.\""
+                            ],
+                            "_original": "「見られて興奮するような変態さん」"
                         },
                         {
                             "code": 231,
@@ -6422,15 +6501,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「竿の先からダラダラとはしたないヨダレを垂らしてしまってるわね」"
-                            ]
+                                "\"Your shaft is shamelessly dribbling drool from its tip.\""
+                            ],
+                            "_original": "「竿の先からダラダラとはしたないヨダレを垂らしてしまってるわね」"
                         },
                         {
                             "code": 101,
@@ -6440,15 +6521,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いいのよ、もう分かっているの」"
-                            ]
+                                "\"It's fine. I already understand.\""
+                            ],
+                            "_original": "「いいのよ、もう分かっているの」"
                         },
                         {
                             "code": 101,
@@ -6458,15 +6541,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「貴方は刺激がなくとも射精のできる人間」"
-                            ]
+                                "\"You're the kind of human who can cum without any\nstimulation at all.\""
+                            ],
+                            "_original": "「貴方は刺激がなくとも射精のできる人間」"
                         },
                         {
                             "code": 101,
@@ -6476,15 +6561,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もう精子がひりあがってきているんじゃないの」"
-                            ]
+                                "\"Your sperm must already be welling up, isn't it?\""
+                            ],
+                            "_original": "「もう精子がひりあがってきているんじゃないの」"
                         },
                         {
                             "code": 231,
@@ -6510,15 +6597,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「じぃっと女の子たちに見られて、もう竿を上下にヒクつかせているわ」"
-                            ]
+                                "\"With the girls staring so intently, your shaft is already\ntwitching up and down.\""
+                            ],
+                            "_original": "「じぃっと女の子たちに見られて、もう竿を上下にヒクつかせているわ」"
                         },
                         {
                             "code": 101,
@@ -6535,8 +6624,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そんな風に…言われたらぁ…！」"
-                            ]
+                                "\"If you say it like that...!\""
+                            ],
+                            "_original": "「そんな風に…言われたらぁ…！」"
                         },
                         {
                             "code": 101,
@@ -6546,15 +6636,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ここでは我慢は必要ないわ、もう尿道まで精子が来ているのでしょう？」"
-                            ]
+                                "\"There's no need to hold back here. Your sperm's already\ncome all the way up your urethra, hasn't it?\""
+                            ],
+                            "_original": "「ここでは我慢は必要ないわ、もう尿道まで精子が来ているのでしょう？」"
                         },
                         {
                             "code": 101,
@@ -6564,15 +6656,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お好きな時にびゅっびゅなさい」"
-                            ]
+                                "\"Spurt it out whenever you please.\""
+                            ],
+                            "_original": "「お好きな時にびゅっびゅなさい」"
                         },
                         {
                             "code": 231,
@@ -6598,15 +6692,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「玉を揉まれる頃合いに合わせて…射精なさい…！」"
-                            ]
+                                "\"In time with my kneading your balls... cum...!\""
+                            ],
+                            "_original": "「玉を揉まれる頃合いに合わせて…射精なさい…！」"
                         },
                         {
                             "code": 101,
@@ -6623,8 +6719,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はい…ごめんなさい…我慢できなくて…ごめんなさい…」"
-                            ]
+                                "\"Yes... I'm sorry... I can't hold it in... I'm sorry...\""
+                            ],
+                            "_original": "「はい…ごめんなさい…我慢できなくて…ごめんなさい…」"
                         },
                         {
                             "code": 101,
@@ -6641,8 +6738,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「出る…こんなにたくさんの女の子たちに囲まれて…」"
-                            ]
+                                "\"It's coming... surrounded by so many girls...\""
+                            ],
+                            "_original": "「出る…こんなにたくさんの女の子たちに囲まれて…」"
                         },
                         {
                             "code": 101,
@@ -6659,8 +6757,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「蔑んだ目で見つめられながら…出ます…ちんぽこらえ性なくてすみませんっ！！」"
-                            ]
+                                "\"With them all staring down at me with contempt... I'm\ncumming... I'm sorry my cock has no self-control!!\""
+                            ],
+                            "_original": "「蔑んだ目で見つめられながら…出ます…ちんぽこらえ性なくてすみませんっ！！」"
                         },
                         {
                             "code": 101,
@@ -6677,8 +6776,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…出るっ…イっくぅぅぅ～～～！！」"
-                            ]
+                                "\"Ah... it's coming... I'm cummmiiing～～～!!\""
+                            ],
+                            "_original": "「あ…出るっ…イっくぅぅぅ～～～！！」"
                         },
                         {
                             "code": 231,
@@ -6730,8 +6830,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅんっ！あんっ！だめぇっ！見られたくないのに…ずっと興奮してるぅ…」"
-                            ]
+                                "\"Kuhn! Ahn! No! I don't want them to see, but... I just keep\ngetting more turned on...\""
+                            ],
+                            "_original": "「くぅんっ！あんっ！だめぇっ！見られたくないのに…ずっと興奮してるぅ…」"
                         },
                         {
                             "code": 101,
@@ -6741,15 +6842,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「おぉ…なんという強い恥の力を持っているのかしら」"
-                            ]
+                                "\"Oh... what a tremendous power of shame you possess.\""
+                            ],
+                            "_original": "「おぉ…なんという強い恥の力を持っているのかしら」"
                         },
                         {
                             "code": 231,
@@ -6782,8 +6885,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んく…は、あぁぁ…♡」"
-                            ]
+                                "\"Nngh... hah, aaah...♡\""
+                            ],
+                            "_original": "「んく…は、あぁぁ…♡」"
                         },
                         {
                             "code": 101,
@@ -6793,15 +6897,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「先ほどまであんなに立派に硬く自己主張していた竿なのに」"
-                            ]
+                                "\"Your shaft was standing so proudly, so hard and assertive,\njust moments ago...\""
+                            ],
+                            "_original": "「先ほどまであんなに立派に硬く自己主張していた竿なのに」"
                         },
                         {
                             "code": 231,
@@ -6827,15 +6933,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっという間に縮こまってしまったようね、なんと愛らしい…」"
-                            ]
+                                "\"And yet it seems to have shriveled up in an instant. How\nadorable...\""
+                            ],
+                            "_original": "「あっという間に縮こまってしまったようね、なんと愛らしい…」"
                         },
                         {
                             "code": 231,
@@ -6868,8 +6976,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぁ…き、気持ちよかったですぅ…全部…出ましたぁ…」"
-                            ]
+                                "\"Hah... th-that felt so good... it all... came out...\""
+                            ],
+                            "_original": "「はぁ…き、気持ちよかったですぅ…全部…出ましたぁ…」"
                         },
                         {
                             "code": 231,
@@ -6914,15 +7023,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そう…それでは…」"
-                            ]
+                                "\"I see... In that case...\""
+                            ],
+                            "_original": "「そう…それでは…」"
                         },
                         {
                             "code": 101,
@@ -6939,8 +7050,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！？えっ…こ、これは…！？」"
-                            ]
+                                "\"Ah!? Huh... wh-what is this...!?\""
+                            ],
+                            "_original": "「あっ！？えっ…こ、これは…！？」"
                         },
                         {
                             "code": 231,
@@ -6966,15 +7078,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「これは貞操帯、これでもう竿や玉を自分でいじれなくなるわ」"
-                            ]
+                                "\"This is a chastity belt. With it, you'll no longer be able\nto touch your shaft or balls yourself.\""
+                            ],
+                            "_original": "「これは貞操帯、これでもう竿や玉を自分でいじれなくなるわ」"
                         },
                         {
                             "code": 101,
@@ -6991,8 +7105,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「な、どうして…お、お願いします！外して…くぅ、施錠されて…外れない…！」"
-                            ]
+                                "\"Wh-why... p-please! Take it off... ngh, it's locked... it\nwon't come off...!\""
+                            ],
+                            "_original": "「な、どうして…お、お願いします！外して…くぅ、施錠されて…外れない…！」"
                         },
                         {
                             "code": 101,
@@ -7002,15 +7117,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「外す？ふふ、酔狂な事を言うのね？」"
-                            ]
+                                "\"Take it off? Fufu, what a whimsical thing to say.\""
+                            ],
+                            "_original": "「外す？ふふ、酔狂な事を言うのね？」"
                         },
                         {
                             "code": 231,
@@ -7036,15 +7153,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「貴方はもう神社に奉納された、つまり頭のてっぺんからつま先、竿も玉も全て私のもの…」"
-                            ]
+                                "\"You have already been offered to the shrine. That means\nfrom the top of your head to the tips of your toes, shaft\nand balls included, all of you is mine...\""
+                            ],
+                            "_original": "「貴方はもう神社に奉納された、つまり頭のてっぺんからつま先、竿も玉も全て私のもの…」"
                         },
                         {
                             "code": 101,
@@ -7054,15 +7173,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「それを勝手にいじるような事は許されないのよ」"
-                            ]
+                                "\"You are not permitted to fiddle with any of it as you\nplease.\""
+                            ],
+                            "_original": "「それを勝手にいじるような事は許されないのよ」"
                         },
                         {
                             "code": 101,
@@ -7072,15 +7193,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「玉のむず痒さ、竿の位置を変えたい時、自慰…」"
-                            ]
+                                "\"An itch on your balls, wanting to adjust your shaft,\nmasturbation...\""
+                            ],
+                            "_original": "「玉のむず痒さ、竿の位置を変えたい時、自慰…」"
                         },
                         {
                             "code": 101,
@@ -7090,15 +7213,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「全ては私の管理下に置かれるのよ」"
-                            ]
+                                "\"All of it will be placed under my control.\""
+                            ],
+                            "_original": "「全ては私の管理下に置かれるのよ」"
                         },
                         {
                             "code": 101,
@@ -7115,8 +7240,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そ、そんな…これから一体どうしたら…」"
-                            ]
+                                "\"N-no way... what am I supposed to do from now on...\""
+                            ],
+                            "_original": "「そ、そんな…これから一体どうしたら…」"
                         },
                         {
                             "code": 101,
@@ -7126,15 +7252,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「更に…こうして体中に落書きをしておかないとね」"
-                            ]
+                                "\"And furthermore... I must cover your body in scribbles,\nlike so.\""
+                            ],
+                            "_original": "「更に…こうして体中に落書きをしておかないとね」"
                         },
                         {
                             "code": 231,
@@ -7160,15 +7288,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こうして…よし、しっかりと書けたわ」"
-                            ]
+                                "\"Like this... There, all neatly written.\""
+                            ],
+                            "_original": "「こうして…よし、しっかりと書けたわ」"
                         },
                         {
                             "code": 101,
@@ -7185,8 +7315,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「な…に…これぇ…」"
-                            ]
+                                "\"Wh...what... is this...\""
+                            ],
+                            "_original": "「な…に…これぇ…」"
                         },
                         {
                             "code": 101,
@@ -7196,15 +7327,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「当然…竿も玉も全て人の所有物になるの」"
-                            ]
+                                "\"Naturally... your shaft and balls, all of it, become\nsomeone else's property.\""
+                            ],
+                            "_original": "「当然…竿も玉も全て人の所有物になるの」"
                         },
                         {
                             "code": 231,
@@ -7230,15 +7363,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「それを忘れないようにしっかり体に刻み込んでおくのよ」"
-                            ]
+                                "\"We must carve that firmly into your body so you never\nforget it.\""
+                            ],
+                            "_original": "「それを忘れないようにしっかり体に刻み込んでおくのよ」"
                         },
                         {
                             "code": 101,
@@ -7248,15 +7383,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そうじゃないと…すぐに手淫で快感を得ようとするでしょう？」"
-                            ]
+                                "\"Otherwise... you'd immediately try to pleasure yourself by\nhand, wouldn't you?\""
+                            ],
+                            "_original": "「そうじゃないと…すぐに手淫で快感を得ようとするでしょう？」"
                         },
                         {
                             "code": 101,
@@ -7266,15 +7403,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そんな事は許されない、これからは永遠に竿と玉を管理されながら暮らしていくのよ」"
-                            ]
+                                "\"That is not permitted. From now on, you will live forever\nwith your shaft and balls under management.\""
+                            ],
+                            "_original": "「そんな事は許されない、これからは永遠に竿と玉を管理されながら暮らしていくのよ」"
                         },
                         {
                             "code": 231,
@@ -7307,8 +7446,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…そんな…だめ…これ、外してぇ…！」"
-                            ]
+                                "\"Ah... no... please... take this off...!\""
+                            ],
+                            "_original": "「あ…そんな…だめ…これ、外してぇ…！」"
                         },
                         {
                             "code": 101,
@@ -7325,8 +7465,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「か、痒くなってきました、お願いです、少しだけカリカリさせて…！」"
-                            ]
+                                "\"I-it's starting to itch, please, just let me scratch a\nlittle...!\""
+                            ],
+                            "_original": "「か、痒くなってきました、お願いです、少しだけカリカリさせて…！」"
                         },
                         {
                             "code": 101,
@@ -7336,15 +7477,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ…我慢我慢…蒸れ蒸れになっても外す事はないわよ」"
-                            ]
+                                "\"Fufu... patience, patience... Even if it gets all hot and\nsweaty in there, it's not coming off.\""
+                            ],
+                            "_original": "「ふふ…我慢我慢…蒸れ蒸れになっても外す事はないわよ」"
                         },
                         {
                             "code": 231,
@@ -7370,15 +7513,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だから安心して…私や村の所有物として過ごしなさい…」"
-                            ]
+                                "\"So rest easy... and live as property of mine and of the\nvillage...\""
+                            ],
+                            "_original": "「だから安心して…私や村の所有物として過ごしなさい…」"
                         },
                         {
                             "code": 101,
@@ -7395,8 +7540,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う、嘘…そんな事…どうしてぇ…！」"
-                            ]
+                                "\"N-no way... something like that... why...!\""
+                            ],
+                            "_original": "「う、嘘…そんな事…どうしてぇ…！」"
                         },
                         {
                             "code": 101,
@@ -7406,15 +7552,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「勃起もできない、排尿もできない…」"
-                            ]
+                                "\"Unable to get hard, unable to pee...\""
+                            ],
+                            "_original": "「勃起もできない、排尿もできない…」"
                         },
                         {
                             "code": 231,
@@ -7440,15 +7588,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「これからの事を考えると…ゾクゾクしてきちゃうわ」"
-                            ]
+                                "\"Just thinking about what's to come... sends shivers through\nme.\""
+                            ],
+                            "_original": "「これからの事を考えると…ゾクゾクしてきちゃうわ」"
                         },
                         {
                             "code": 101,
@@ -7458,15 +7608,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「たっぷりこの生活を楽しんでね…」"
-                            ]
+                                "\"Enjoy this life to the fullest...\""
+                            ],
+                            "_original": "「たっぷりこの生活を楽しんでね…」"
                         },
                         {
                             "code": 122,
@@ -7682,15 +7834,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「ではこれにて奉納の儀を終いとします」"
-                            ]
+                                "\\SE[6]\"With this, I declare the Offering Rite concluded.\""
+                            ],
+                            "_original": "\\SE[6]「ではこれにて奉納の儀を終いとします」"
                         },
                         {
                             "code": 101,
@@ -7700,141 +7854,17 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
-                            ]
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「皆、村や自然ともども健やかに過ごしましょう」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「あ…なんで…お、俺…これから一体どうなって…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「奉納されたものは生涯この村で過ごす事になるわ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「さっきからずっと言っているでしょう？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「管理されながら、時に辛く、時に甘い責めを受けて暮していくのよ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「たっくさん…村に恥の力を与えてちょうだい」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「その力で私は村を守る事ができるの」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ハジヒメ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[6]「貴方みたいなマゾをずぅっと待っていたのよ…」"
-                            ]
+                                "\\SE[6]\"Everyone, let us live in good health, together with the\nvillage and nature.\""
+                            ],
+                            "_original": "\\SE[6]「皆、村や自然ともども健やかに過ごしましょう」"
                         },
                         {
                             "code": 101,
@@ -7851,8 +7881,129 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「これからも末永く…よろしくね…？」"
-                            ]
+                                "\\SE[6]\"Ah... why... wh-what's going to happen to me now...\""
+                            ],
+                            "_original": "\\SE[6]「あ…なんで…お、俺…これから一体どうなって…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"That which has been offered spends the rest of its life in\nthis village.\""
+                            ],
+                            "_original": "\\SE[6]「奉納されたものは生涯この村で過ごす事になるわ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"Haven't I been saying so all along?\""
+                            ],
+                            "_original": "\\SE[6]「さっきからずっと言っているでしょう？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[7]\"You'll live under our control, receiving torments that are\nsometimes harsh, sometimes sweet.\""
+                            ],
+                            "_original": "\\SE[7]「管理されながら、時に辛く、時に甘い責めを受けて暮していくのよ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"Give the village lots and lots... of the power of shame.\""
+                            ],
+                            "_original": "\\SE[6]「たっくさん…村に恥の力を与えてちょうだい」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"With that power, I can protect the village.\""
+                            ],
+                            "_original": "\\SE[6]「その力で私は村を守る事ができるの」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[6]\"I've been waiting sooo long for a masochist like you...\""
+                            ],
+                            "_original": "\\SE[6]「貴方みたいなマゾをずぅっと待っていたのよ…」"
                         },
                         {
                             "code": 101,
@@ -7869,8 +8020,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「あ…あぁあ…っ…！」"
-                            ]
+                                "\\SE[6]\"Let's get along for a long, long time to come... okay?\""
+                            ],
+                            "_original": "\\SE[6]「これからも末永く…よろしくね…？」"
                         },
                         {
                             "code": 101,
@@ -7887,8 +8039,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（生涯…ずっと、ここで…村の皆に管理されながら…）"
-                            ]
+                                "\\SE[6]\"Ah... Aaah...!\""
+                            ],
+                            "_original": "\\SE[6]「あ…あぁあ…っ…！」"
                         },
                         {
                             "code": 101,
@@ -7905,8 +8058,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（あれ…それも幸せな気がしてきた、俺は…皆の所有物…）"
-                            ]
+                                "\\SE[5](For the rest of my life... right here... kept under control\nby everyone in the village...)"
+                            ],
+                            "_original": "\\SE[5]（生涯…ずっと、ここで…村の皆に管理されながら…）"
                         },
                         {
                             "code": 101,
@@ -7923,8 +8077,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（でもなんだろう…大切な何かを忘れてる気がする）"
-                            ]
+                                "\\SE[5](Huh... That's starting to feel like happiness too. I'm...\neveryone's property...)"
+                            ],
+                            "_original": "\\SE[5]（あれ…それも幸せな気がしてきた、俺は…皆の所有物…）"
                         },
                         {
                             "code": 101,
@@ -7941,8 +8096,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（そう、一番近くにいた大事な…何かを…）"
-                            ]
+                                "\\SE[5](But what is it... I feel like I'm forgetting something\nimportant.)"
+                            ],
+                            "_original": "\\SE[5]（でもなんだろう…大切な何かを忘れてる気がする）"
                         },
                         {
                             "code": 101,
@@ -7959,8 +8115,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（俺には一緒に来た…誰かいたような…）"
-                            ]
+                                "\\SE[5](Yeah, something precious... that was always closest to\nme...)"
+                            ],
+                            "_original": "\\SE[5]（そう、一番近くにいた大事な…何かを…）"
                         },
                         {
                             "code": 101,
@@ -7977,8 +8134,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（…ダメだ、いくら考えても貞操帯のうずきが気になって…思い出せない）"
-                            ]
+                                "\\SE[5](I feel like... someone came here with me...)"
+                            ],
+                            "_original": "\\SE[5]（俺には一緒に来た…誰かいたような…）"
                         },
                         {
                             "code": 101,
@@ -7995,8 +8153,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「ああ、きっと別の未来があった気がする…」"
-                            ]
+                                "\\SE[5](...It's no use. No matter how hard I think, the aching in\nmy chastity belt keeps distracting me... I can't remember.)"
+                            ],
+                            "_original": "\\SE[5]（…ダメだ、いくら考えても貞操帯のうずきが気になって…思い出せない）"
                         },
                         {
                             "code": 101,
@@ -8013,8 +8172,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「…でも…なんだかとっても幸せだな…」"
-                            ]
+                                "\\SE[6]\"Ah, I feel like there must have been a different future...\""
+                            ],
+                            "_original": "\\SE[6]「ああ、きっと別の未来があった気がする…」"
                         },
                         {
                             "code": 101,
@@ -8024,15 +8184,36 @@
                                 0,
                                 0,
                                 2,
-                                "ハジヒメ"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「ふふっ…楽しい日々になるわよ」"
-                            ]
+                                "\\SE[6]\"...But... somehow I'm really happy...\""
+                            ],
+                            "_original": "\\SE[6]「…でも…なんだかとっても幸せだな…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Hajihime"
+                            ],
+                            "_original": "ハジヒメ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"Fufu... Your days here are going to be so much fun.\""
+                            ],
+                            "_original": "\\SE[4]「ふふっ…楽しい日々になるわよ」"
                         },
                         {
                             "code": 108,
@@ -8071,14 +8252,22 @@
                                 "強制待機文章",
                                 {
                                     "waitSeconds": "3",
-                                    "line1": "　　　　　　　　　　　　　　　　　　　　　　　　\\FS[25]ある1つの結末",
+                                    "line1": "\\FS[25]One Possible Ending",
                                     "line2": "\\FS[25]",
-                                    "line3": "　　　　　　　　　　　　　　　　　\\FS[35]マゾ羞恥村の奉納物　ことねと溶け合う甘い搾精が続いていく",
+                                    "line3": "\\FS[35]Masochist Shame Village's Offering: Sweet Milking, Melting into One with Kotone, Goes On and On",
                                     "line4": "",
                                     "background": "2",
                                     "positionType": "1"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "line1": "　　　　　　　　　　　　　　　　　　　　　　　　\\FS[25]ある1つの結末",
+                                        "line3": "　　　　　　　　　　　　　　　　　\\FS[35]マゾ羞恥村の奉納物　ことねと溶け合う甘い搾精が続いていく"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -8157,14 +8346,22 @@
                                 "強制待機文章",
                                 {
                                     "waitSeconds": "3",
-                                    "line1": "　　　　　　　　　　　　　　　　　　　　　　　　\\FS[25]ある1つの結末",
+                                    "line1": "\\FS[25]One Possible Ending",
                                     "line2": "\\FS[25]",
-                                    "line3": "　　　　　　　　　　　　　　　\\FS[35]マゾ羞恥村の奉納物　なぎの性処理係として精子を搾り取られ続ける",
+                                    "line3": "\\FS[35]Masochist Shame Village's Offering: Endlessly Milked of Cum as Nagi's Sex-Relief Servant",
                                     "line4": "",
                                     "background": "2",
                                     "positionType": "1"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "line1": "　　　　　　　　　　　　　　　　　　　　　　　　\\FS[25]ある1つの結末",
+                                        "line3": "　　　　　　　　　　　　　　　\\FS[35]マゾ羞恥村の奉納物　なぎの性処理係として精子を搾り取られ続ける"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -8243,14 +8440,22 @@
                                 "強制待機文章",
                                 {
                                     "waitSeconds": "3",
-                                    "line1": "　　　　　　　　　　　　　　　　　　　　　　　　\\FS[25]ある1つの結末",
+                                    "line1": "\\FS[25]One Possible Ending",
                                     "line2": "\\FS[25]",
-                                    "line3": "　　　　　　　　　　　　　　　　　　　\\FS[35]マゾ羞恥村の奉納物　あんなの甘々搾精ライフのスタート",
+                                    "line3": "\\FS[35]Masochist Shame Village's Offering: The Start of a Sweet Milking Life with Anna",
                                     "line4": "",
                                     "background": "2",
                                     "positionType": "1"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "line1": "　　　　　　　　　　　　　　　　　　　　　　　　\\FS[25]ある1つの結末",
+                                        "line3": "　　　　　　　　　　　　　　　　　　　\\FS[35]マゾ羞恥村の奉納物　あんなの甘々搾精ライフのスタート"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,

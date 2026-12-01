@@ -1552,8 +1552,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（ん……この置物はいったい何だろう）"
-                            ]
+                                "\\SE[1](Hm... What on earth is this ornament?)"
+                            ],
+                            "_original": "\\SE[1]（ん……この置物はいったい何だろう）"
                         },
                         {
                             "code": 101,
@@ -1570,8 +1571,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（なんだろう、これ……これもしかして、ちんぽの形か……？）"
-                            ]
+                                "\\SE[1](What is this...? Wait, is this... shaped like a dick...?)"
+                            ],
+                            "_original": "\\SE[1]（なんだろう、これ……これもしかして、ちんぽの形か……？）"
                         },
                         {
                             "code": 101,
@@ -1588,8 +1590,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（いや、まあ……そういう伝統もあるって言うしな。そういう祭りもあるらしいし……）"
-                            ]
+                                "\\SE[1](Well, I mean... I've heard there are traditions like that.\nApparently there are festivals like that too...)"
+                            ],
+                            "_original": "\\SE[1]（いや、まあ……そういう伝統もあるって言うしな。そういう祭りもあるらしいし……）"
                         },
                         {
                             "code": 0,
@@ -1756,15 +1759,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「あ、今ちょっと忙しいんでｗ」"
-                            ]
+                                "\\SE[3]\"Ah, I'm kinda busy right now lol\""
+                            ],
+                            "_original": "\\SE[3]「あ、今ちょっと忙しいんでｗ」"
                         },
                         {
                             "code": 101,
@@ -1781,8 +1786,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（何をそんなに真剣に……？）"
-                            ]
+                                "\\SE[1](What's she so focused on......?)"
+                            ],
+                            "_original": "\\SE[1]（何をそんなに真剣に……？）"
                         },
                         {
                             "code": 101,
@@ -1799,8 +1805,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（……なんか、ちんこみたいな形のものが並んでる気がする）"
-                            ]
+                                "\\SE[1](......I feel like there's a row of things shaped like dicks\nthere.)"
+                            ],
+                            "_original": "\\SE[1]（……なんか、ちんこみたいな形のものが並んでる気がする）"
                         },
                         {
                             "code": 101,
@@ -1810,15 +1817,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「あとでにしてください～」"
-                            ]
+                                "\\SE[1]\"Come back later～\""
+                            ],
+                            "_original": "\\SE[1]「あとでにしてください～」"
                         },
                         {
                             "code": 117,

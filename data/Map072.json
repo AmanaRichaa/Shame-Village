@@ -5974,8 +5974,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -6161,8 +6162,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -6348,8 +6350,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（まだ配り終えてない人がいる…！）"
-                            ]
+                                "\\SE[5](There's still someone I haven't handed one to yet...!)"
+                            ],
+                            "_original": "\\SE[5]（まだ配り終えてない人がいる…！）"
                         },
                         {
                             "code": 0,
@@ -6572,8 +6575,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「うぅ……ほんとに全裸で放り出された」"
-                            ]
+                                "\\SE[8]\"Ugh... they really did throw me out stark naked.\""
+                            ],
+                            "_original": "\\SE[8]「うぅ……ほんとに全裸で放り出された」"
                         },
                         {
                             "code": 357,
@@ -6628,22 +6632,17 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "【全裸ランニングミニゲーム説明】"
-                            ]
+                                "【Naked Run Minigame Rules】"
+                            ],
+                            "_original": "【全裸ランニングミニゲーム説明】"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "村にいる女性にお酒を配りましょう。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "時間内に全員に配り終えないとお酒が冷めてしまい再スタートになります。"
-                            ]
+                                "Deliver sake to every woman in the village. If you don't\nfinish delivering to everyone within the time limit, the\nsake will go cold and you'll have to start over."
+                            ],
+                            "_original": "村にいる女性にお酒を配りましょう。\n時間内に全員に配り終えないとお酒が冷めてしまい再スタートになります。"
                         },
                         {
                             "code": 357,
@@ -6736,15 +6735,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「それじゃ…用意スタート！」"
-                            ]
+                                "\\SE[1]\"Alright then... ready, start!\""
+                            ],
+                            "_original": "\\SE[1]「それじゃ…用意スタート！」"
                         },
                         {
                             "code": 357,
@@ -6983,15 +6984,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「……なぜ止まっている。走れ」"
-                            ]
+                                "\\SE[8]\"......Why'd you stop? Run.\""
+                            ],
+                            "_original": "\\SE[8]「……なぜ止まっている。走れ」"
                         },
                         {
                             "code": 101,
@@ -7008,8 +7011,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「す、すみません……！」"
-                            ]
+                                "\\SE[6]\"S-sorry......!\""
+                            ],
+                            "_original": "\\SE[6]「す、すみません……！」"
                         },
                         {
                             "code": 0,
@@ -7280,15 +7284,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「あら……全裸で燗酒を持ってきてくれはりましたねぇ」"
-                            ]
+                                "\\SE[3]\"My... you've brought me warm sake, and in the altogether,\nno less.\""
+                            ],
+                            "_original": "\\SE[3]「あら……全裸で燗酒を持ってきてくれはりましたねぇ」"
                         },
                         {
                             "code": 101,
@@ -7305,8 +7311,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「つ、つばきさん……これを受け取ってもらえますか」"
-                            ]
+                                "\\SE[6]\"T-Tsubaki-san... would you accept this?\""
+                            ],
+                            "_original": "\\SE[6]「つ、つばきさん……これを受け取ってもらえますか」"
                         },
                         {
                             "code": 101,
@@ -7316,15 +7323,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「はい、ありがとうございます。神様の御利益が宿りますえ……」"
-                            ]
+                                "\\SE[5]\"Why yes, thank you kindly. The kami's blessings shall dwell\nin it...\""
+                            ],
+                            "_original": "\\SE[5]「はい、ありがとうございます。神様の御利益が宿りますえ……」"
                         },
                         {
                             "code": 101,
@@ -7334,15 +7343,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……お体は冷えてへんですか。あとでゆっくり温めてほしいくらいどすけど」"
-                            ]
+                                "\\SE[2]\"...You're not chilled to the bone, are you? Though I'd half\nlike you to warm me up nice and slow later on.\""
+                            ],
+                            "_original": "\\SE[2]「……お体は冷えてへんですか。あとでゆっくり温めてほしいくらいどすけど」"
                         },
                         {
                             "code": 101,
@@ -7359,8 +7370,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（次行かないと……時間がなくなる）"
-                            ]
+                                "\\SE[5](I have to get to the next one... I'm running out of time.)"
+                            ],
+                            "_original": "\\SE[5]（次行かないと……時間がなくなる）"
                         },
                         {
                             "code": 121,
@@ -7520,15 +7532,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「もう受け取りましたえ。……そないにぶらぶらさせたまま止まらはって、見られたいん？」"
-                            ]
+                                "\\SE[2]\"I've already taken it, you know. ......Standin' there with\nit all danglin' about like that... might it be you want to\nbe seen?\""
+                            ],
+                            "_original": "\\SE[2]「もう受け取りましたえ。……そないにぶらぶらさせたまま止まらはって、見られたいん？」"
                         },
                         {
                             "code": 101,
@@ -7545,8 +7559,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「うっ、わかりました……！」"
-                            ]
+                                "\\SE[6]\"Ugh, r-right......!\""
+                            ],
+                            "_original": "\\SE[6]「うっ、わかりました……！」"
                         },
                         {
                             "code": 0,
@@ -7630,8 +7645,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]（よし……一旦村の中心部へ急ごう）"
-                            ]
+                                "\\SE[5](Okay... let's hurry to the center of the village for now.)"
+                            ],
+                            "_original": "\\SE[5]（よし……一旦村の中心部へ急ごう）"
                         },
                         {
                             "code": 121,
@@ -8151,15 +8167,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「間に合わなかったか……情けないな笑」"
-                            ]
+                                "\\SE[11]\"Didn't make it in time, huh... How pathetic, haha.\""
+                            ],
+                            "_original": "\\SE[11]「間に合わなかったか……情けないな笑」"
                         },
                         {
                             "code": 101,
@@ -8169,15 +8187,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「酒が冷めきってしまったら意味がない。もう一度やり直しだ」"
-                            ]
+                                "\\SE[4]\"It's pointless if the sake goes completely cold. You're\nstarting over.\""
+                            ],
+                            "_original": "\\SE[4]「酒が冷めきってしまったら意味がない。もう一度やり直しだ」"
                         },
                         {
                             "code": 101,
@@ -8194,8 +8214,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「そんなあ…」"
-                            ]
+                                "\\SE[6]\"Aw, come on...\""
+                            ],
+                            "_original": "\\SE[6]「そんなあ…」"
                         },
                         {
                             "code": 101,
@@ -8205,15 +8226,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「それじゃ…用意スタート！」"
-                            ]
+                                "\\SE[1]\"Alright then... ready, set, go!\""
+                            ],
+                            "_original": "\\SE[1]「それじゃ…用意スタート！」"
                         },
                         {
                             "code": 357,
@@ -8416,15 +8439,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "現在地：村東部"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左下：銭湯　　右下：公民館"
-                            ]
+                                "Current Location: East Village Bottom Left: Bathhouse Bottom\nRight: Community Center"
+                            ],
+                            "_original": "現在地：村東部\n左下：銭湯　　右下：公民館"
                         },
                         {
                             "code": 0,

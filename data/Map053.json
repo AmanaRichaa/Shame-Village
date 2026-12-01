@@ -1406,8 +1406,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -1515,8 +1516,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -1666,8 +1668,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、あんなさん」"
-                            ]
+                                "\\SE[2]\"A-Anna-san.\""
+                            ],
+                            "_original": "\\SE[2]「あ、あんなさん」"
                         },
                         {
                             "code": 357,
@@ -1805,15 +1808,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「…も～、おっそ～い！女の子を待たせんなし！」"
-                            ]
+                                "\\SE[8]\"...Jeez, you're so slo～w! Don't keep a girl waiting!\""
+                            ],
+                            "_original": "\\SE[8]「…も～、おっそ～い！女の子を待たせんなし！」"
                         },
                         {
                             "code": 101,
@@ -1830,8 +1835,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ご、ごめんなさい！これでも走ってきたんですけど…」"
-                            ]
+                                "\\SE[2]\"S-sorry! I actually ran all the way here...\""
+                            ],
+                            "_original": "\\SE[2]「ご、ごめんなさい！これでも走ってきたんですけど…」"
                         },
                         {
                             "code": 101,
@@ -1841,33 +1847,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「くす、まぁ…あ～しを選んでくれたって事で許してあげる」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「よかったです…でもどうして学校の教室なんですか？」"
-                            ]
+                                "\\SE[5]\"Heh. Well... you picked me, so I'll let it slide.\""
+                            ],
+                            "_original": "\\SE[5]「くす、まぁ…あ～しを選んでくれたって事で許してあげる」"
                         },
                         {
                             "code": 101,
@@ -1884,44 +1874,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「場所は村の中に色々あるのに」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[8]「え～？なんかめっちゃ上がるくない？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[11]「神聖な学び舎でHな事するって興奮しそう！」"
-                            ]
+                                "\\SE[2]\"Phew... But why a school classroom?\""
+                            ],
+                            "_original": "\\SE[2]「よかったです…でもどうして学校の教室なんですか？」"
                         },
                         {
                             "code": 101,
@@ -1938,8 +1893,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「確かにそう言われたらドキドキするかも…」"
-                            ]
+                                "\\SE[2]\"There are all kinds of places in the village.\""
+                            ],
+                            "_original": "\\SE[2]「場所は村の中に色々あるのに」"
                         },
                         {
                             "code": 101,
@@ -1949,15 +1905,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「まぁとりあえず…あ～しを選んでくれてありがと♡」"
-                            ]
+                                "\\SE[8]\"Hu～h? Doesn't it get you totally hyped?\""
+                            ],
+                            "_original": "\\SE[8]「え～？なんかめっちゃ上がるくない？」"
                         },
                         {
                             "code": 101,
@@ -1967,69 +1925,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「と、当然ですから！あんなさん…1番可愛いし…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「お、口説くの上手になってきたじゃん！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[8]「でもなんで？ことねちゃんとかなぎさん、いおりちゃんとかいるのにあ～しなんだ？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「ひょっとして…おっぱい目当て？」"
-                            ]
+                                "\\SE[11]\"Doing naughty stuff in a holy place of learning sounds so\nhot!\""
+                            ],
+                            "_original": "\\SE[11]「神聖な学び舎でHな事するって興奮しそう！」"
                         },
                         {
                             "code": 101,
@@ -2046,8 +1952,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「そ、そんな！不純な理由じゃなくてその、なんていうか…」"
-                            ]
+                                "\\SE[2]\"Now that you put it that way, my heart's kinda pounding...\""
+                            ],
+                            "_original": "\\SE[2]「確かにそう言われたらドキドキするかも…」"
                         },
                         {
                             "code": 101,
@@ -2057,51 +1964,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「あ～、目が泳いでる！正直に言わないとおっぱい触らせないよ～？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「そ、そんな！うぅ…あんなさんのおっぱいも…好きだからです…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[11]「あはは～♡正直でよろしい～！」"
-                            ]
+                                "\\SE[4]\"Well, anyway... thanks for picking me♡\""
+                            ],
+                            "_original": "\\SE[4]「まぁとりあえず…あ～しを選んでくれてありがと♡」"
                         },
                         {
                             "code": 101,
@@ -2118,8 +1991,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、あんなさん…」"
-                            ]
+                                "\\SE[2]\"O-of course I did! You're... the cutest, Anna-san...\""
+                            ],
+                            "_original": "\\SE[2]「と、当然ですから！あんなさん…1番可愛いし…」"
                         },
                         {
                             "code": 101,
@@ -2129,15 +2003,57 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[9]「ん～？」"
-                            ]
+                                "\\SE[5]\"Ooh, you're getting good at sweet-talking!\""
+                            ],
+                            "_original": "\\SE[5]「お、口説くの上手になってきたじゃん！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[8]\"But why, though? You've got Kotone-chan, Nagi-san,\nIori-chan, and you went with me?\""
+                            ],
+                            "_original": "\\SE[8]「でもなんで？ことねちゃんとかなぎさん、いおりちゃんとかいるのにあ～しなんだ？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Don't tell me... you're after my boobs?\""
+                            ],
+                            "_original": "\\SE[2]「ひょっとして…おっぱい目当て？」"
                         },
                         {
                             "code": 101,
@@ -2154,8 +2070,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「俺…あんなさんが…好きです…っ！」"
-                            ]
+                                "\\SE[2]\"N-no way! It's not some dirty reason, it's, like, um...\""
+                            ],
+                            "_original": "\\SE[2]「そ、そんな！不純な理由じゃなくてその、なんていうか…」"
                         },
                         {
                             "code": 101,
@@ -2165,15 +2082,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「…んふふ～♡そんなの分かってるって～」"
-                            ]
+                                "\\SE[8]\"Ah～, your eyes are darting around! If you don't come clean,\nno touching my boobs～?\""
+                            ],
+                            "_original": "\\SE[8]「あ～、目が泳いでる！正直に言わないとおっぱい触らせないよ～？」"
                         },
                         {
                             "code": 101,
@@ -2183,15 +2102,16 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「あ～しも…好き♡」"
-                            ]
+                                "\\SE[4]\"N-no, please! Ugh... it's because... I like your boobs too,\nAnna-san...\""
+                            ],
+                            "_original": "\\SE[4]「そ、そんな！うぅ…あんなさんのおっぱいも…好きだからです…」"
                         },
                         {
                             "code": 101,
@@ -2201,15 +2121,135 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"Ahaha～♡ Honesty, very good～!\""
+                            ],
+                            "_original": "\\SE[11]「あはは～♡正直でよろしい～！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「ほら、そんなとこ立ってないでこっち来て？…はじめよっか…♡」"
+                                "\\SE[2]\"A-Anna-san...\""
+                            ],
+                            "_original": "\\SE[2]「あ、あんなさん…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[9]\"Mm～?\""
+                            ],
+                            "_original": "\\SE[9]「ん～？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"I... I love you, Anna-san...!\""
+                            ],
+                            "_original": "\\SE[2]「俺…あんなさんが…好きです…っ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"...Nfufu～♡ I already know that～\""
+                            ],
+                            "_original": "\\SE[11]「…んふふ～♡そんなの分かってるって～」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"I... love you too♡\""
+                            ],
+                            "_original": "\\SE[4]「あ～しも…好き♡」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"C'mon, don't just stand there, come over here? ...Let's get\nstarted...♡\""
+                            ],
+                            "_original": "\\SE[11]「ほら、そんなとこ立ってないでこっち来て？…はじめよっか…♡」"
                         },
                         {
                             "code": 357,
@@ -2316,15 +2356,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「じゃあ…目、つぶって？」"
-                            ]
+                                "\"Okay... close your eyes?\""
+                            ],
+                            "_original": "「じゃあ…目、つぶって？」"
                         },
                         {
                             "code": 231,
@@ -2376,8 +2418,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「は、はい…んっ…！」"
-                            ]
+                                "\"O-okay... mmh...!\""
+                            ],
+                            "_original": "「は、はい…んっ…！」"
                         },
                         {
                             "code": 101,
@@ -2387,15 +2430,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んむ…ちゅう…♡はむ…んふぅんっ…♡」"
-                            ]
+                                "\"Nmm... chuu...♡ Hamm... nfuunn...♡\""
+                            ],
+                            "_original": "「んむ…ちゅう…♡はむ…んふぅんっ…♡」"
                         },
                         {
                             "code": 101,
@@ -2412,8 +2457,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…キス…あんなさんとキスできるなんて夢みたいです…」"
-                            ]
+                                "\"Ah... a kiss... Getting to kiss you is like a dream,\nAnna-san...\""
+                            ],
+                            "_original": "「あ…キス…あんなさんとキスできるなんて夢みたいです…」"
                         },
                         {
                             "code": 231,
@@ -2439,15 +2485,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ウケるし笑こんなんいつでもしてあげるってば～」"
-                            ]
+                                "\"That's hilarious, haha. I'll do this for you anytime,\nsilly～\""
+                            ],
+                            "_original": "「ウケるし笑こんなんいつでもしてあげるってば～」"
                         },
                         {
                             "code": 231,
@@ -2478,15 +2526,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…てか超ちんぽバキってんだけど♡」"
-                            ]
+                                "\"...Also, your cock is super rock-hard♡\""
+                            ],
+                            "_original": "「…てか超ちんぽバキってんだけど♡」"
                         },
                         {
                             "code": 101,
@@ -2496,15 +2546,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「やっぱエロエロだね～？ほら、ぎゅって握られてるのどう？」"
-                            ]
+                                "\"You really are a total perv, huh～? C'mon, how's it feel\nwhen I squeeze it tight?\""
+                            ],
+                            "_original": "「やっぱエロエロだね～？ほら、ぎゅって握られてるのどう？」"
                         },
                         {
                             "code": 231,
@@ -2537,8 +2589,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うくっ！あんなさんの手、めっちゃ気持ちいいです…！」"
-                            ]
+                                "\"Ngh! Your hand feels so good, Anna-san...!\""
+                            ],
+                            "_original": "「うくっ！あんなさんの手、めっちゃ気持ちいいです…！」"
                         },
                         {
                             "code": 231,
@@ -2564,15 +2617,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えへへ♡今度から好きな時にちんぽシコシコしてあげるから…」"
-                            ]
+                                "\"Ehehe♡ From now on I'll stroke your cock whenever you\nwant...\""
+                            ],
+                            "_original": "「えへへ♡今度から好きな時にちんぽシコシコしてあげるから…」"
                         },
                         {
                             "code": 101,
@@ -2582,15 +2637,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だからあ～しの前では我慢はダメだからね～？」"
-                            ]
+                                "\"So no holding back in front of me, got it～?\""
+                            ],
+                            "_original": "「だからあ～しの前では我慢はダメだからね～？」"
                         },
                         {
                             "code": 231,
@@ -2635,15 +2692,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ん…我慢汁どくどくって出てきてる」"
-                            ]
+                                "\"Mm... your precum's gushing out.\""
+                            ],
+                            "_original": "「ん…我慢汁どくどくって出てきてる」"
                         },
                         {
                             "code": 231,
@@ -2669,15 +2728,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「シコりやすくなってきてんね？」"
-                            ]
+                                "\"Getting easier to stroke now, huh?\""
+                            ],
+                            "_original": "「シコりやすくなってきてんね？」"
                         },
                         {
                             "code": 231,
@@ -2710,8 +2771,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅっ！すごい…あんなさんっ！」"
-                            ]
+                                "\"Ahh! Amazing... Anna-san!\""
+                            ],
+                            "_original": "「あぅっ！すごい…あんなさんっ！」"
                         },
                         {
                             "code": 101,
@@ -2728,8 +2790,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「おっぱいも当たって…気持ちい…」"
-                            ]
+                                "\"Your boobs are pressing against me too... feels so good...\""
+                            ],
+                            "_original": "「おっぱいも当たって…気持ちい…」"
                         },
                         {
                             "code": 231,
@@ -2767,15 +2830,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「とろけた顔になってる～♡んむ…」"
-                            ]
+                                "\"Your face is all melty～♡ Nmm...\""
+                            ],
+                            "_original": "「とろけた顔になってる～♡んむ…」"
                         },
                         {
                             "code": 231,
@@ -2801,15 +2866,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もっとべろちゅーしてあげるから～、ほら、いっぱい舌出してぇ…？」"
-                            ]
+                                "\"I'll give you more tongue kisses～, so c'mon, stick your\ntongue way out...?\""
+                            ],
+                            "_original": "「もっとべろちゅーしてあげるから～、ほら、いっぱい舌出してぇ…？」"
                         },
                         {
                             "code": 231,
@@ -2842,8 +2909,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふぁ、ふぁい…べー…」"
-                            ]
+                                "\"Y-yeth... bleh...\""
+                            ],
+                            "_original": "「ふぁ、ふぁい…べー…」"
                         },
                         {
                             "code": 231,
@@ -2876,8 +2944,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んふぅんっ！んむっ…ちゅ…ぢゅるるるっ♡」"
-                            ]
+                                "\"Nfuunn! Nmm... chu... shlurrrp♡\""
+                            ],
+                            "_original": "「んふぅんっ！んむっ…ちゅ…ぢゅるるるっ♡」"
                         },
                         {
                             "code": 231,
@@ -2903,15 +2972,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ぷはぁ、口の周り、ヨダレでどろどろになってるよ？」"
-                            ]
+                                "\"Pwah, your mouth's all sloppy with drool, y'know?\""
+                            ],
+                            "_original": "「ぷはぁ、口の周り、ヨダレでどろどろになってるよ？」"
                         },
                         {
                             "code": 101,
@@ -2928,8 +2999,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はい、もっとドロドロにしてほしい…あんなさんとのキス、気持ちいいです」"
-                            ]
+                                "\"Yes, I want you to make it even sloppier... Kissing you\nfeels so good, Anna-san.\""
+                            ],
+                            "_original": "「はい、もっとドロドロにしてほしい…あんなさんとのキス、気持ちいいです」"
                         },
                         {
                             "code": 231,
@@ -2960,15 +3032,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「マジウケっし♡じゃあちんぽももっとドロドロにしてあげる～」"
-                            ]
+                                "\"Seriously, that's hilarious♡ Then I'll make your cock even\nsloppier too～\""
+                            ],
+                            "_original": "「マジウケっし♡じゃあちんぽももっとドロドロにしてあげる～」"
                         },
                         {
                             "code": 231,
@@ -2994,15 +3068,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほらくちゅくちゅってエッチな音聞こえるね？」"
-                            ]
+                                "\"Hear that? All those naughty squishy-squelchy sounds?\""
+                            ],
+                            "_original": "「ほらくちゅくちゅってエッチな音聞こえるね？」"
                         },
                         {
                             "code": 231,
@@ -3035,8 +3111,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅ…くぅんっ！腰…浮いちゃいますぅ…」"
-                            ]
+                                "\"Ahh... kuhn! My hips... are lifting up...\""
+                            ],
+                            "_original": "「あぅ…くぅんっ！腰…浮いちゃいますぅ…」"
                         },
                         {
                             "code": 231,
@@ -3081,15 +3158,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あは♡もっと気持ちよくしてあげる～♡こうやって激しくしたら…」"
-                            ]
+                                "\"Aha♡ I'll make it feel even better～♡ If I go rough like\nthis...\""
+                            ],
+                            "_original": "「あは♡もっと気持ちよくしてあげる～♡こうやって激しくしたら…」"
                         },
                         {
                             "code": 101,
@@ -3106,8 +3185,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぁぁんっ！それ…ヤバいですぅっ…！」"
-                            ]
+                                "\"Aaahhn! That's... too much...!\""
+                            ],
+                            "_original": "「あぁぁんっ！それ…ヤバいですぅっ…！」"
                         },
                         {
                             "code": 101,
@@ -3117,15 +3197,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「腰めっちゃヘコヘコしてんだけど笑興奮しすぎっしょ～？」"
-                            ]
+                                "\"Your hips are humping like crazy, haha. Aren't you way too\nturned on～?\""
+                            ],
+                            "_original": "「腰めっちゃヘコヘコしてんだけど笑興奮しすぎっしょ～？」"
                         },
                         {
                             "code": 231,
@@ -3158,8 +3240,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だ、だってぇ…んんっ！はぁんっ！」"
-                            ]
+                                "\"B-But... nngh! Hahn!\""
+                            ],
+                            "_original": "「だ、だってぇ…んんっ！はぁんっ！」"
                         },
                         {
                             "code": 231,
@@ -3185,15 +3268,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あーあー、どんどんエッチな顔になってる」"
-                            ]
+                                "\"Aww, your face keeps gettin' lewder and lewder.\""
+                            ],
+                            "_original": "「あーあー、どんどんエッチな顔になってる」"
                         },
                         {
                             "code": 231,
@@ -3219,15 +3304,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「教室にエッチなちんぽの匂いが染み付いちゃうかもね～？」"
-                            ]
+                                "\"The classroom might end up reeking of your horny cock,\ny'know～?\""
+                            ],
+                            "_original": "「教室にエッチなちんぽの匂いが染み付いちゃうかもね～？」"
                         },
                         {
                             "code": 101,
@@ -3244,8 +3331,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んくぅ…だ、だって…あんなさんが上手すぎるから」"
-                            ]
+                                "\"Nkuh... B-But... it's 'cause you're way too good at this,\nAnna-san.\""
+                            ],
+                            "_original": "「んくぅ…だ、だって…あんなさんが上手すぎるから」"
                         },
                         {
                             "code": 101,
@@ -3255,15 +3343,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くす、だって…好きな人のちんぽは気持ちよくしたいっしょ♡」"
-                            ]
+                                "\"Heh, well duh... you wanna make the cock of the guy you\nlove feel good, right♡\""
+                            ],
+                            "_original": "「くす、だって…好きな人のちんぽは気持ちよくしたいっしょ♡」"
                         },
                         {
                             "code": 231,
@@ -3289,15 +3379,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほらほらぁ、おっぱいもムギュゥって押し付けながら…ちんぽをシコシコ～♡」"
-                            ]
+                                "\"C'mon, c'mon～ I'll squish my boobs right up against you...\nwhile I stroke your cock～♡\""
+                            ],
+                            "_original": "「ほらほらぁ、おっぱいもムギュゥって押し付けながら…ちんぽをシコシコ～♡」"
                         },
                         {
                             "code": 101,
@@ -3314,8 +3406,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぐぅっ！？それヤバいぃっ！」"
-                            ]
+                                "\"Aguh?! That's way too mu-uch!\""
+                            ],
+                            "_original": "「あぐぅっ！？それヤバいぃっ！」"
                         },
                         {
                             "code": 231,
@@ -3341,15 +3434,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「カリのとこも弱いの～？ちんぽ弱点だらけじゃん笑」"
-                            ]
+                                "\"You're weak right at the tip too～? Your cock's nothin' but\nweak spots, haha.\""
+                            ],
+                            "_original": "「カリのとこも弱いの～？ちんぽ弱点だらけじゃん笑」"
                         },
                         {
                             "code": 101,
@@ -3359,15 +3454,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「まだイくの禁止だからね～？てかタマがヤバいくらいヒクついてんだけど笑」"
-                            ]
+                                "\"No cumming yet, 'kay～? Also your balls are twitchin' like\ncrazy, haha.\""
+                            ],
+                            "_original": "「まだイくの禁止だからね～？てかタマがヤバいくらいヒクついてんだけど笑」"
                         },
                         {
                             "code": 231,
@@ -3400,8 +3497,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…あ、あんなさんとこういう風にしたかったから…」"
-                            ]
+                                "\"Kuh... I-I wanted to do this kinda thing with you,\nAnna-san...\""
+                            ],
+                            "_original": "「くぅ…あ、あんなさんとこういう風にしたかったから…」"
                         },
                         {
                             "code": 101,
@@ -3418,8 +3516,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「たくさん溜めて…きましたぁ…あぁんっ！」"
-                            ]
+                                "\"So I saved... up a whole lot... Aahn!\""
+                            ],
+                            "_original": "「たくさん溜めて…きましたぁ…あぁんっ！」"
                         },
                         {
                             "code": 101,
@@ -3429,15 +3528,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んふふ～♡可愛い事ばっか言っちゃって～！」"
-                            ]
+                                "\"Nfufu～♡ You keep sayin' such cute stuff～!\""
+                            ],
+                            "_original": "「んふふ～♡可愛い事ばっか言っちゃって～！」"
                         },
                         {
                             "code": 231,
@@ -3463,15 +3564,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そんなに頑張ってくれたなら…たくさんご褒美あげないとだね～♡」"
-                            ]
+                                "\"If you worked that hard for me... guess I gotta give you a\nbuncha rewards～♡\""
+                            ],
+                            "_original": "「そんなに頑張ってくれたなら…たくさんご褒美あげないとだね～♡」"
                         },
                         {
                             "code": 101,
@@ -3488,8 +3591,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ひぎっ！んくぅっ！手でわっか作って…カリの部分刺激してるぅ…」"
-                            ]
+                                "\"Higih! Nkuh! You're making a ring with your hand... rubbing\nright on the tip...\""
+                            ],
+                            "_original": "「ひぎっ！んくぅっ！手でわっか作って…カリの部分刺激してるぅ…」"
                         },
                         {
                             "code": 231,
@@ -3515,15 +3619,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「も～、ちんぽに夢中になってこっちがおろそかになってんだけど～！」"
-                            ]
+                                "\"Geez～, you're so into your cock you're slackin' off up\nhere～!\""
+                            ],
+                            "_original": "「も～、ちんぽに夢中になってこっちがおろそかになってんだけど～！」"
                         },
                         {
                             "code": 101,
@@ -3540,8 +3646,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ご、ごめんなしゃ…むちゅっ！んちゅぅ…れろ…ちゅぷっ！」"
-                            ]
+                                "\"S-Sorry... mmchu! Nchuu... lick... chupu!\""
+                            ],
+                            "_original": "「ご、ごめんなしゃ…むちゅっ！んちゅぅ…れろ…ちゅぷっ！」"
                         },
                         {
                             "code": 101,
@@ -3551,15 +3658,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んふふ…もう恋人同士なんらからぁ…キスは大事なの～、分かった～？」"
-                            ]
+                                "\"Nfufu... we're a couple now, sho... kissin' is important～\nGot it～?\""
+                            ],
+                            "_original": "「んふふ…もう恋人同士なんらからぁ…キスは大事なの～、分かった～？」"
                         },
                         {
                             "code": 101,
@@ -3576,8 +3685,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふぁ、ふぁい…あんなさんの唇…柔らかいぃ…」"
-                            ]
+                                "\"Y-Yesh... your lips... are so soft, Anna-san...\""
+                            ],
+                            "_original": "「ふぁ、ふぁい…あんなさんの唇…柔らかいぃ…」"
                         },
                         {
                             "code": 231,
@@ -3603,15 +3713,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くす、もう限界じゃね？タマから精子昇ってきてるっしょ～？」"
-                            ]
+                                "\"Heh, you're at your limit, huh? The cum's risin' up from\nyour balls, right～?\""
+                            ],
+                            "_original": "「くす、もう限界じゃね？タマから精子昇ってきてるっしょ～？」"
                         },
                         {
                             "code": 231,
@@ -3644,8 +3756,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んあぁっ！バレちゃってるぅ…も、もう出そうです、ずっと我慢してますぅ…」"
-                            ]
+                                "\"Nnaah! You can tell... I-I'm gonna cum, I've been holding\nit in this whole time...\""
+                            ],
+                            "_original": "「んあぁっ！バレちゃってるぅ…も、もう出そうです、ずっと我慢してますぅ…」"
                         },
                         {
                             "code": 231,
@@ -3671,15 +3784,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「よく頑張ったね～？えらいえらい♡そんじゃ…」"
-                            ]
+                                "\"You held on so well～ Good boy, good boy♡ Alrighty then...\""
+                            ],
+                            "_original": "「よく頑張ったね～？えらいえらい♡そんじゃ…」"
                         },
                         {
                             "code": 231,
@@ -3705,15 +3820,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「竿の部分思いっきりぐちゅぐちゅ手マンコしてあげる～♡」"
-                            ]
+                                "\"I'm gonna squelch-squelch your shaft as hard as I can with\nmy hand-pussy～♡\""
+                            ],
+                            "_original": "「竿の部分思いっきりぐちゅぐちゅ手マンコしてあげる～♡」"
                         },
                         {
                             "code": 101,
@@ -3723,15 +3840,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「自分の好きな時にびゅっびゅしてもい～よ～♡」"
-                            ]
+                                "\"Squirt it out whenever you want～♡\""
+                            ],
+                            "_original": "「自分の好きな時にびゅっびゅしてもい～よ～♡」"
                         },
                         {
                             "code": 231,
@@ -3776,8 +3895,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う、嬉しいですぅ…んくぁっ！ぐちゅぐちゅ激しくなってきたぁっ！」"
-                            ]
+                                "\"I-I'm so happy... nkuah! The squelching's getting rougher!\""
+                            ],
+                            "_original": "「う、嬉しいですぅ…んくぁっ！ぐちゅぐちゅ激しくなってきたぁっ！」"
                         },
                         {
                             "code": 231,
@@ -3810,8 +3930,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ、あんなさん…好き…しゅきぃ…♡」"
-                            ]
+                                "\"A-Anna-san... I love you... wuv you...♡\""
+                            ],
+                            "_original": "「あ、あんなさん…好き…しゅきぃ…♡」"
                         },
                         {
                             "code": 231,
@@ -3837,15 +3958,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んちゅぅ…♡あ～しもぉ♡ん…イけ♡」"
-                            ]
+                                "\"Nchuu...♡ Me toooo♡ Mm... cum♡\""
+                            ],
+                            "_original": "「んちゅぅ…♡あ～しもぉ♡ん…イけ♡」"
                         },
                         {
                             "code": 231,
@@ -3871,15 +3994,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「手マンコでシコシコされながら…思いっきりびゅ～びゅ～しろし♡」"
-                            ]
+                                "\"While I'm strokin' you with my hand-pussy... squirt it all\nout as hard as you can♡\""
+                            ],
+                            "_original": "「手マンコでシコシコされながら…思いっきりびゅ～びゅ～しろし♡」"
                         },
                         {
                             "code": 231,
@@ -3912,8 +4037,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ちゅぅっ…んむぅ…らめ…も…イく…」"
-                            ]
+                                "\"Chuu... mmuh... no... I'm... cumming...\""
+                            ],
+                            "_original": "「ちゅぅっ…んむぅ…らめ…も…イく…」"
                         },
                         {
                             "code": 101,
@@ -3930,8 +4056,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…イっぐ…イグイグイグ…イっぐぅぅぅ～～！！」"
-                            ]
+                                "\"Ah... I'm cummin'... cumming-cumming-cumming... I'm\ncummiiiing～～!!\""
+                            ],
+                            "_original": "「あ…イっぐ…イグイグイグ…イっぐぅぅぅ～～！！」"
                         },
                         {
                             "code": 231,
@@ -3988,8 +4115,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んあぁぁぁぁ～～～！！」"
-                            ]
+                                "\"Nnaaaaaah～～～!!\""
+                            ],
+                            "_original": "「んあぁぁぁぁ～～～！！」"
                         },
                         {
                             "code": 231,
@@ -4027,15 +4155,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あは♡出せ出せ♡タマの中空っぽになるくらいびゅ～びゅ～しろ♡」"
-                            ]
+                                "\"Aha♡ Let it out, let it out♡ Squirt till your balls are\ntotally empty♡\""
+                            ],
+                            "_original": "「あは♡出せ出せ♡タマの中空っぽになるくらいびゅ～びゅ～しろ♡」"
                         },
                         {
                             "code": 101,
@@ -4052,8 +4182,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぐっ！んあぁ！出るっ！飛ぶぅっ！！」"
-                            ]
+                                "\"Aguh! Nnaah! It's coming! It's shooting out!!\""
+                            ],
+                            "_original": "「あぐっ！んあぁ！出るっ！飛ぶぅっ！！」"
                         },
                         {
                             "code": 231,
@@ -4086,8 +4217,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お”♡へぁ…はぁんっ…！」"
-                            ]
+                                "\"Oh'♡ Heah... hahn...!\""
+                            ],
+                            "_original": "「お”♡へぁ…はぁんっ…！」"
                         },
                         {
                             "code": 231,
@@ -4118,15 +4250,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「超出たじゃ～ん、手もドロドロ…教室中にめっちゃ精子の匂い漂ってんだけど笑」"
-                            ]
+                                "\"Whoa, that was a ton～ My hand's all gooey... the whole\nclassroom totally reeks of cum, haha.\""
+                            ],
+                            "_original": "「超出たじゃ～ん、手もドロドロ…教室中にめっちゃ精子の匂い漂ってんだけど笑」"
                         },
                         {
                             "code": 231,
@@ -4159,8 +4293,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…ご、ごめんなさ…ふぁぁっ！」"
-                            ]
+                                "\"Ah... I-I'm sorr... fuaah!\""
+                            ],
+                            "_original": "「あ…ご、ごめんなさ…ふぁぁっ！」"
                         },
                         {
                             "code": 101,
@@ -4170,15 +4305,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ちゃんと全部出した～？まだ精子隠し持ってんじゃないの～？」"
-                            ]
+                                "\"Did you get it all out～? You're not hidin' any more cum in\nthere, are ya～?\""
+                            ],
+                            "_original": "「ちゃんと全部出した～？まだ精子隠し持ってんじゃないの～？」"
                         },
                         {
                             "code": 231,
@@ -4211,8 +4348,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ぐぁっ！もっ！出ましたからぁ！あぐっ！イったばっかりで刺激…強いぃっ！！」"
-                            ]
+                                "\"Guah! Stop! It's all out! Aguh! I just came, it's... too\nintense!!\""
+                            ],
+                            "_original": "「ぐぁっ！もっ！出ましたからぁ！あぐっ！イったばっかりで刺激…強いぃっ！！」"
                         },
                         {
                             "code": 231,
@@ -4238,15 +4376,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んふふ♡濃いのい～っぱい出たね…♡」"
-                            ]
+                                "\"Nfufu♡ You shot out a whole looot of thick stuff...♡\""
+                            ],
+                            "_original": "「んふふ♡濃いのい～っぱい出たね…♡」"
                         },
                         {
                             "code": 122,
@@ -4395,8 +4535,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…あ、あの、あんなさん！」"
-                            ]
+                                "\\SE[2]\"...U-Um, Anna-san!\""
+                            ],
+                            "_original": "\\SE[2]「…あ、あの、あんなさん！」"
                         },
                         {
                             "code": 357,
@@ -4489,15 +4630,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[9]「ん～？またシコってほしいの～？」"
-                            ]
+                                "\\SE[9]\"Hm～? You want me to jerk you off again～?\""
+                            ],
+                            "_original": "\\SE[9]「ん～？またシコってほしいの～？」"
                         },
                         {
                             "code": 101,
@@ -4514,8 +4657,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「いや、シコってはほしいですけど…でも俺、あんなさんの事本気で好きですから」"
-                            ]
+                                "\\SE[4]\"No, I mean, I do want that... but I seriously love you,\nAnna-san.\""
+                            ],
+                            "_original": "\\SE[4]「いや、シコってはほしいですけど…でも俺、あんなさんの事本気で好きですから」"
                         },
                         {
                             "code": 101,
@@ -4532,8 +4676,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「こんな俺の告白を受けてくれてありがと…んむっ！？」"
-                            ]
+                                "\\SE[4]\"Thanks for accepting a confession from a guy like me...\nmmph?!\""
+                            ],
+                            "_original": "\\SE[4]「こんな俺の告白を受けてくれてありがと…んむっ！？」"
                         },
                         {
                             "code": 101,
@@ -4543,15 +4688,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[14]「ちゅ…♡」"
-                            ]
+                                "\\SE[14]\"Chu...♡\""
+                            ],
+                            "_original": "\\SE[14]「ちゅ…♡」"
                         },
                         {
                             "code": 101,
@@ -4561,15 +4708,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「…てかさ～？もうあ～しの彼氏なんだから！」"
-                            ]
+                                "\\SE[4]\"...Like, hello～? You're my boyfriend now!\""
+                            ],
+                            "_original": "\\SE[4]「…てかさ～？もうあ～しの彼氏なんだから！」"
                         },
                         {
                             "code": 101,
@@ -4579,15 +4728,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「こんな俺とか言うの禁止ね～！」"
-                            ]
+                                "\\SE[8]\"No more of this 'a guy like me' stuff, 'kay～!\""
+                            ],
+                            "_original": "\\SE[8]「こんな俺とか言うの禁止ね～！」"
                         },
                         {
                             "code": 101,
@@ -4597,105 +4748,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「もっと堂々としてろし笑」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「あ…は、はい！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「…でもマジであ～しの事選んでくれて嬉しかったよ…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「あ～しさ、こんな村だから結構目立っちゃうじゃん？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「もっと女の子っぽい子もいっぱいいるから、選んでくれないんじゃないかって思ってた」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「だから…あ～しを選んでくれてマジで嬉しかったよ♡」"
-                            ]
+                                "\\SE[5]\"Act a little more confident, haha.\""
+                            ],
+                            "_original": "\\SE[5]「もっと堂々としてろし笑」"
                         },
                         {
                             "code": 101,
@@ -4712,8 +4775,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、あんなさん…！」"
-                            ]
+                                "\\SE[4]\"Ah... y-yes!\""
+                            ],
+                            "_original": "\\SE[4]「あ…は、はい！」"
                         },
                         {
                             "code": 101,
@@ -4723,15 +4787,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「こんな村だけど、あ～しとずっと一緒にいてほしいな」"
-                            ]
+                                "\\SE[4]\"...But for real, I was super happy you picked me...\""
+                            ],
+                            "_original": "\\SE[4]「…でもマジであ～しの事選んでくれて嬉しかったよ…」"
                         },
                         {
                             "code": 101,
@@ -4741,15 +4807,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「も、もちろんですから！」"
-                            ]
+                                "\\SE[7]\"I mean, in a village like this, I kinda stick out, y'know?\""
+                            ],
+                            "_original": "\\SE[7]「あ～しさ、こんな村だから結構目立っちゃうじゃん？」"
                         },
                         {
                             "code": 101,
@@ -4759,15 +4827,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「あとさ～！あ～し、マジで子供好きなんだよね！」"
-                            ]
+                                "\\SE[7]\"There's tons of girls who are way more girly, so I figured\nyou wouldn't pick me.\""
+                            ],
+                            "_original": "\\SE[7]「もっと女の子っぽい子もいっぱいいるから、選んでくれないんじゃないかって思ってた」"
                         },
                         {
                             "code": 101,
@@ -4777,33 +4847,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「たくさんの子供たちに囲まれてさ、楽しく暮らすのが夢だったんだ～」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「…俺、その夢が叶えられるように頑張ります！」"
-                            ]
+                                "\\SE[5]\"So... I was seriously happy you picked me♡\""
+                            ],
+                            "_original": "\\SE[5]「だから…あ～しを選んでくれてマジで嬉しかったよ♡」"
                         },
                         {
                             "code": 101,
@@ -4820,8 +4874,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「この村で、村の皆に信頼してもらえるようにずっと頑張りますから！」"
-                            ]
+                                "\\SE[2]\"A-Anna-san...!\""
+                            ],
+                            "_original": "\\SE[2]「あ、あんなさん…！」"
                         },
                         {
                             "code": 101,
@@ -4831,33 +4886,17 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
-                            ]
+                                "Anna"
+                            ],
+                            "_original": "あんな"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「…くす、じゃあ約束ね～！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あんな"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[11]「次は…手コキじゃなくて子作りしてみよっか～♡」"
-                            ]
+                                "\\SE[11]\"I know this village is kinda weird, but I want you to stay\nwith me forever, 'kay?\""
+                            ],
+                            "_original": "\\SE[11]「こんな村だけど、あ～しとずっと一緒にいてほしいな」"
                         },
                         {
                             "code": 101,
@@ -4874,8 +4913,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「も、もちろん！よろしくお願いします！」"
-                            ]
+                                "\\SE[2]\"O-Of course I will!\""
+                            ],
+                            "_original": "\\SE[2]「も、もちろんですから！」"
                         },
                         {
                             "code": 101,
@@ -4885,15 +4925,154 @@
                                 0,
                                 0,
                                 2,
-                                "あんな"
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[8]\"Oh, and also～! I seriously love kids, y'know!\""
+                            ],
+                            "_original": "\\SE[8]「あとさ～！あ～し、マジで子供好きなんだよね！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"It's always been my dream to live a fun life surrounded by\ntons of kids～\""
+                            ],
+                            "_original": "\\SE[11]「たくさんの子供たちに囲まれてさ、楽しく暮らすのが夢だったんだ～」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「んふふ…期待してるよ～？ダーリン♡」"
+                                "\\SE[2]\"...I'll do my best to make that dream come true!\""
+                            ],
+                            "_original": "\\SE[2]「…俺、その夢が叶えられるように頑張ります！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"I'll keep working hard so everyone in this village can\ntrust me!\""
+                            ],
+                            "_original": "\\SE[2]「この村で、村の皆に信頼してもらえるようにずっと頑張りますから！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"...Heh, then it's a promise～!\""
+                            ],
+                            "_original": "\\SE[5]「…くす、じゃあ約束ね～！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[11]\"Next time... instead of a handjob, let's try making a\nbaby～♡\""
+                            ],
+                            "_original": "\\SE[11]「次は…手コキじゃなくて子作りしてみよっか～♡」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"O-Of course! I'm all yours!\""
+                            ],
+                            "_original": "\\SE[2]「も、もちろん！よろしくお願いします！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Anna"
+                            ],
+                            "_original": "あんな"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"Nfufu... I'm counting on you～? Darling♡\""
+                            ],
+                            "_original": "\\SE[5]「んふふ…期待してるよ～？ダーリン♡」"
                         },
                         {
                             "code": 357,
@@ -5041,10 +5220,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "儀式のために北の神社へ向かう",
+                                    "destination": "Heading to the shrine in the north for the ritual.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "儀式のために北の神社へ向かう"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -5098,8 +5284,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「俺を…呼んでる声がする…」"
-                            ]
+                                "\\SE[2]\"I hear... a voice calling me...\""
+                            ],
+                            "_original": "\\SE[2]「俺を…呼んでる声がする…」"
                         },
                         {
                             "code": 101,
@@ -5116,8 +5303,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「そうだ、大切な事を忘れてる」"
-                            ]
+                                "\\SE[2]\"That's right, I'm forgetting something important.\""
+                            ],
+                            "_original": "\\SE[2]「そうだ、大切な事を忘れてる」"
                         },
                         {
                             "code": 101,
@@ -5134,8 +5322,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「神社に…神社に行かなくちゃ、俺を待ってくれてるんだ…」"
-                            ]
+                                "\\SE[2]\"The shrine... I have to go to the shrine. They're waiting\nfor me...\""
+                            ],
+                            "_original": "\\SE[2]「神社に…神社に行かなくちゃ、俺を待ってくれてるんだ…」"
                         },
                         {
                             "code": 108,

@@ -3687,8 +3687,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「鍵が閉まっているようだ…」"
-                            ]
+                                "\\SE[2]\"Looks like it's locked...\""
+                            ],
+                            "_original": "\\SE[2]「鍵が閉まっているようだ…」"
                         },
                         {
                             "code": 0,
@@ -3844,8 +3845,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「鍵が閉まっているようだ…」"
-                            ]
+                                "\\SE[2]\"Looks like it's locked...\""
+                            ],
+                            "_original": "\\SE[2]「鍵が閉まっているようだ…」"
                         },
                         {
                             "code": 0,
@@ -4972,8 +4974,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5081,8 +5084,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5190,8 +5194,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5299,8 +5304,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5408,8 +5414,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5517,8 +5524,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5626,8 +5634,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -5879,22 +5888,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "現在地：村中央部　　北：神社"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左上：小屋　    　　右上：カフェ・雑貨屋"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左下：美容院　　　　右下：公衆トイレ"
-                            ]
+                                "Current Location: Village Center North: Shrine Upper Left:\nHut Upper Right: Cafe / General Store Lower Left: Beauty\nSalon Lower Right: Public Restroom"
+                            ],
+                            "_original": "現在地：村中央部　　北：神社\n左上：小屋　    　　右上：カフェ・雑貨屋\n左下：美容院　　　　右下：公衆トイレ"
                         },
                         {
                             "code": 0,
@@ -5971,8 +5967,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今はやるべきことがある…」"
-                            ]
+                                "\\SE[2]\"Right now, I've got something I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「今はやるべきことがある…」"
                         },
                         {
                             "code": 205,
@@ -6073,10 +6070,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "儀式のために北の神社へ向かう",
+                                    "destination": "Heading to the shrine in the north for the ritual.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "儀式のために北の神社へ向かう"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -6228,8 +6232,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（……空き瓶、いっぱいあるな）"
-                            ]
+                                "\\SE[1](...There are a lot of empty bottles here.)"
+                            ],
+                            "_original": "\\SE[1]（……空き瓶、いっぱいあるな）"
                         },
                         {
                             "code": 101,
@@ -6246,8 +6251,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（これは「精力増強剤」、こっちは「興奮剤」、そっちは「バイアグランド」……？）"
-                            ]
+                                "\\SE[1](This one's \"Stamina Booster,\" that one's \"Arousal Agent,\"\nand that one's \"Viagrand\"...?)"
+                            ],
+                            "_original": "\\SE[1]（これは「精力増強剤」、こっちは「興奮剤」、そっちは「バイアグランド」……？）"
                         },
                         {
                             "code": 101,
@@ -6264,8 +6270,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（なんでこんなものがここに……？）"
-                            ]
+                                "\\SE[1](Why would stuff like this be here...?)"
+                            ],
+                            "_original": "\\SE[1]（なんでこんなものがここに……？）"
                         },
                         {
                             "code": 0,

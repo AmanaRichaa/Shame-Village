@@ -5947,8 +5947,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
-                            ]
+                                "\\SE[1](Whoa... looking at it again, it's really wrecked...)"
+                            ],
+                            "_original": "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
                         },
                         {
                             "code": 101,
@@ -5965,8 +5966,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
-                            ]
+                                "\\SE[1](Forget fixing it, I doubt I could even get it moving like\nthis.)"
+                            ],
+                            "_original": "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
                         },
                         {
                             "code": 101,
@@ -5983,8 +5985,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
-                            ]
+                                "\\SE[1](If I want to get home... I guess I'll have to rely on the\nvillagers after all.)"
+                            ],
+                            "_original": "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
                         },
                         {
                             "code": 101,
@@ -6001,8 +6004,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
-                            ]
+                                "\\SE[1](...Hm? Is that a nail stuck in the tire...?)"
+                            ],
+                            "_original": "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
                         },
                         {
                             "code": 101,
@@ -6019,8 +6023,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
-                            ]
+                                "\\SE[1](Would there really be nails lying around on a mountain road\nlike this...? Nah, I'm overthinking it.)"
+                            ],
+                            "_original": "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
                         },
                         {
                             "code": 0,
@@ -6097,8 +6102,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
-                            ]
+                                "\\SE[1](Whoa... looking at it again, it's really wrecked...)"
+                            ],
+                            "_original": "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
                         },
                         {
                             "code": 101,
@@ -6115,8 +6121,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
-                            ]
+                                "\\SE[1](Forget fixing it, I doubt I could even get it moving like\nthis.)"
+                            ],
+                            "_original": "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
                         },
                         {
                             "code": 101,
@@ -6133,8 +6140,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
-                            ]
+                                "\\SE[1](If I want to get home... I guess I'll have to rely on the\nvillagers after all.)"
+                            ],
+                            "_original": "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
                         },
                         {
                             "code": 101,
@@ -6151,8 +6159,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
-                            ]
+                                "\\SE[1](...Hm? Is that a nail stuck in the tire...?)"
+                            ],
+                            "_original": "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
                         },
                         {
                             "code": 101,
@@ -6169,8 +6178,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
-                            ]
+                                "\\SE[1](Would there really be nails lying around on a mountain road\nlike this...? Nah, I'm overthinking it.)"
+                            ],
+                            "_original": "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
                         },
                         {
                             "code": 0,
@@ -6247,8 +6257,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
-                            ]
+                                "\\SE[1](Whoa... looking at it again, it's really wrecked...)"
+                            ],
+                            "_original": "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
                         },
                         {
                             "code": 101,
@@ -6265,8 +6276,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
-                            ]
+                                "\\SE[1](Forget fixing it, I doubt I could even get it moving like\nthis.)"
+                            ],
+                            "_original": "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
                         },
                         {
                             "code": 101,
@@ -6283,8 +6295,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
-                            ]
+                                "\\SE[1](If I want to get home... I guess I'll have to rely on the\nvillagers after all.)"
+                            ],
+                            "_original": "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
                         },
                         {
                             "code": 101,
@@ -6301,8 +6314,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
-                            ]
+                                "\\SE[1](...Hm? Is that a nail stuck in the tire...?)"
+                            ],
+                            "_original": "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
                         },
                         {
                             "code": 101,
@@ -6319,8 +6333,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
-                            ]
+                                "\\SE[1](Would there really be nails lying around on a mountain road\nlike this...? Nah, I'm overthinking it.)"
+                            ],
+                            "_original": "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
                         },
                         {
                             "code": 0,
@@ -6397,8 +6412,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
-                            ]
+                                "\\SE[1](Whoa... looking at it again, it's really wrecked...)"
+                            ],
+                            "_original": "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
                         },
                         {
                             "code": 101,
@@ -6415,8 +6431,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
-                            ]
+                                "\\SE[1](Forget fixing it, I doubt I could even get it moving like\nthis.)"
+                            ],
+                            "_original": "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
                         },
                         {
                             "code": 101,
@@ -6433,8 +6450,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
-                            ]
+                                "\\SE[1](If I want to get home... I guess I'll have to rely on the\nvillagers after all.)"
+                            ],
+                            "_original": "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
                         },
                         {
                             "code": 101,
@@ -6451,8 +6469,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
-                            ]
+                                "\\SE[1](...Hm? Is that a nail stuck in the tire...?)"
+                            ],
+                            "_original": "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
                         },
                         {
                             "code": 101,
@@ -6469,8 +6488,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
-                            ]
+                                "\\SE[1](Would there really be nails lying around on a mountain road\nlike this...? Nah, I'm overthinking it.)"
+                            ],
+                            "_original": "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
                         },
                         {
                             "code": 0,
@@ -6547,8 +6567,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
-                            ]
+                                "\\SE[1](Whoa... looking at it again, it's really wrecked...)"
+                            ],
+                            "_original": "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
                         },
                         {
                             "code": 101,
@@ -6565,8 +6586,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
-                            ]
+                                "\\SE[1](Forget fixing it, I doubt I could even get it moving like\nthis.)"
+                            ],
+                            "_original": "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
                         },
                         {
                             "code": 101,
@@ -6583,8 +6605,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
-                            ]
+                                "\\SE[1](If I want to get home... I guess I'll have to rely on the\nvillagers after all.)"
+                            ],
+                            "_original": "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
                         },
                         {
                             "code": 101,
@@ -6601,8 +6624,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
-                            ]
+                                "\\SE[1](...Hm? Is that a nail stuck in the tire...?)"
+                            ],
+                            "_original": "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
                         },
                         {
                             "code": 101,
@@ -6619,8 +6643,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
-                            ]
+                                "\\SE[1](Would there really be nails lying around on a mountain road\nlike this...? Nah, I'm overthinking it.)"
+                            ],
+                            "_original": "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
                         },
                         {
                             "code": 0,
@@ -6697,8 +6722,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
-                            ]
+                                "\\SE[1](Whoa... looking at it again, it's really wrecked...)"
+                            ],
+                            "_original": "\\SE[1]（うわ…改めて見るとひどい壊れ方だな…）"
                         },
                         {
                             "code": 101,
@@ -6715,8 +6741,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
-                            ]
+                                "\\SE[1](Forget fixing it, I doubt I could even get it moving like\nthis.)"
+                            ],
+                            "_original": "\\SE[1]（これじゃ修理どころか動かすのも無理そうだ）"
                         },
                         {
                             "code": 101,
@@ -6733,8 +6760,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
-                            ]
+                                "\\SE[1](If I want to get home... I guess I'll have to rely on the\nvillagers after all.)"
+                            ],
+                            "_original": "\\SE[1]（帰るには…やっぱり村の人たちを頼るしかないか）"
                         },
                         {
                             "code": 101,
@@ -6751,8 +6779,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
-                            ]
+                                "\\SE[1](...Hm? Is that a nail stuck in the tire...?)"
+                            ],
+                            "_original": "\\SE[1]（…ん？タイヤに釘みたいなのが刺さってる…）"
                         },
                         {
                             "code": 101,
@@ -6769,8 +6798,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
-                            ]
+                                "\\SE[1](Would there really be nails lying around on a mountain road\nlike this...? Nah, I'm overthinking it.)"
+                            ],
+                            "_original": "\\SE[1]（こんな山道に釘なんて落ちてるものか…？いや、考えすぎか）"
                         },
                         {
                             "code": 0,

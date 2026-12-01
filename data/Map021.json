@@ -2543,8 +2543,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「身体検査をまだ終えていない」"
-                            ]
+                                "\\SE[1]\"I haven't finished the physical exam yet.\""
+                            ],
+                            "_original": "\\SE[1]「身体検査をまだ終えていない」"
                         },
                         {
                             "code": 205,
@@ -2703,8 +2704,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（歴史資料…せっかくだし読んでみるか）"
-                            ]
+                                "\\SE[1](Historical records... Might as well give them a read while\nI'm here.)"
+                            ],
+                            "_original": "\\SE[1]（歴史資料…せっかくだし読んでみるか）"
                         },
                         {
                             "code": 205,
@@ -2938,8 +2940,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「身体検査をまだ終えていない」"
-                            ]
+                                "\\SE[1]\"I haven't finished the physical exam yet.\""
+                            ],
+                            "_original": "\\SE[1]「身体検査をまだ終えていない」"
                         },
                         {
                             "code": 205,
@@ -3098,8 +3101,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（歴史資料…せっかくだし読んでみるか）"
-                            ]
+                                "\\SE[1](Historical records... Might as well give them a read while\nI'm here.)"
+                            ],
+                            "_original": "\\SE[1]（歴史資料…せっかくだし読んでみるか）"
                         },
                         {
                             "code": 205,
@@ -3333,8 +3337,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「身体検査をまだ終えていない」"
-                            ]
+                                "\\SE[1]\"I haven't finished the physical exam yet.\""
+                            ],
+                            "_original": "\\SE[1]「身体検査をまだ終えていない」"
                         },
                         {
                             "code": 205,
@@ -3493,8 +3498,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（歴史資料…せっかくだし読んでみるか）"
-                            ]
+                                "\\SE[1](Historical records... Might as well give them a read while\nI'm here.)"
+                            ],
+                            "_original": "\\SE[1]（歴史資料…せっかくだし読んでみるか）"
                         },
                         {
                             "code": 205,
@@ -4241,8 +4247,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](ここが役場か、身体測定なんて久々に受けるな)"
-                            ]
+                                "\\SE[1](So this is the village office. It's been ages since I had a\nphysical exam.)"
+                            ],
+                            "_original": "\\SE[1](ここが役場か、身体測定なんて久々に受けるな)"
                         },
                         {
                             "code": 101,
@@ -4259,8 +4266,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](まぁ確かにここの村は女性ばっかり)"
-                            ]
+                                "\\SE[1](Well, it's true that this village is nothing but women.)"
+                            ],
+                            "_original": "\\SE[1](まぁ確かにここの村は女性ばっかり)"
                         },
                         {
                             "code": 101,
@@ -4277,8 +4285,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](よそから来た男性に防犯意識を持つ事はいい事だよな)"
-                            ]
+                                "\\SE[1](It's a good thing they're security-conscious about men from\noutside.)"
+                            ],
+                            "_original": "\\SE[1](よそから来た男性に防犯意識を持つ事はいい事だよな)"
                         },
                         {
                             "code": 101,
@@ -4295,8 +4304,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](それに全然運動してなかったし、自分の体がどうなってるか知りたい)"
-                            ]
+                                "\\SE[1](Besides, I haven't been exercising at all, so I'd like to\nknow what shape my body's in.)"
+                            ],
+                            "_original": "\\SE[1](それに全然運動してなかったし、自分の体がどうなってるか知りたい)"
                         },
                         {
                             "code": 101,
@@ -4313,8 +4323,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](いい機会だからしっかり診てもらう事にしよう！)"
-                            ]
+                                "\\SE[1](It's a good opportunity, so I'll have them give me a\nthorough checkup!)"
+                            ],
+                            "_original": "\\SE[1](いい機会だからしっかり診てもらう事にしよう！)"
                         },
                         {
                             "code": 357,
@@ -4482,8 +4493,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「えぇと、受付は…あ、こんにちは」"
-                            ]
+                                "\\SE[2]\"Umm, where's the reception... Oh, hello.\""
+                            ],
+                            "_original": "\\SE[2]「えぇと、受付は…あ、こんにちは」"
                         },
                         {
                             "code": 357,
@@ -4576,15 +4588,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…\\N[1]さんですね、なぎ…村長からお話は聞いています」"
-                            ]
+                                "\\SE[1]\"...You must be \\N[1]-san. I've heard about you from Nagi... from\nthe Village Chief.\""
+                            ],
+                            "_original": "\\SE[1]「…\\N[1]さんですね、なぎ…村長からお話は聞いています」"
                         },
                         {
                             "code": 101,
@@ -4601,8 +4615,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](なぎ…村長さんかな？って事はこの人は村長のお友達か)"
-                            ]
+                                "\\SE[1](Nagi... that's the Village Chief, I guess? So this person\nmust be a friend of hers.)"
+                            ],
+                            "_original": "\\SE[1](なぎ…村長さんかな？って事はこの人は村長のお友達か)"
                         },
                         {
                             "code": 101,
@@ -4612,105 +4627,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「私はなつき、この村の役場で働いています、以後お見知りおきを」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「はい、よろしくお願いいたします」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なつき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「では早速こちらで身体測定をさせて頂きます」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なつき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「身体測定とは言いますが、一応防犯を兼ねておりますのでお気を悪くせずに」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なつき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「この村ではよそから来る方は滅多におりませんから」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なつき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「男性は特に村としてもしっかり把握しておきたいという目的があります」"
-                            ]
+                                "\\SE[4]\"I'm Natsuki. I work at the village office. A pleasure to\nmake your acquaintance.\""
+                            ],
+                            "_original": "\\SE[4]「私はなつき、この村の役場で働いています、以後お見知りおきを」"
                         },
                         {
                             "code": 101,
@@ -4727,8 +4654,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「はい、当然ですよね、むしろその方が自然だと思います」"
-                            ]
+                                "\\SE[2]\"Yes, it's nice to meet you.\""
+                            ],
+                            "_original": "\\SE[2]「はい、よろしくお願いいたします」"
                         },
                         {
                             "code": 101,
@@ -4738,15 +4666,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「理解いただきありがとうございます」"
-                            ]
+                                "\\SE[1]\"Then, without further ado, I'll be conducting your physical\nexam here.\""
+                            ],
+                            "_original": "\\SE[1]「では早速こちらで身体測定をさせて頂きます」"
                         },
                         {
                             "code": 101,
@@ -4756,15 +4686,57 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ではすぐに身体測定の方に移らせて頂きます」"
-                            ]
+                                "\\SE[7]\"I call it a physical exam, but it also serves a\ncrime-prevention purpose, so please don't take offense.\""
+                            ],
+                            "_original": "\\SE[7]「身体測定とは言いますが、一応防犯を兼ねておりますのでお気を悪くせずに」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Visitors from outside rarely come to this village, you\nsee.\""
+                            ],
+                            "_original": "\\SE[1]「この村ではよそから来る方は滅多におりませんから」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"Men in particular are people the village wishes to keep\nthorough track of.\""
+                            ],
+                            "_original": "\\SE[4]「男性は特に村としてもしっかり把握しておきたいという目的があります」"
                         },
                         {
                             "code": 101,
@@ -4781,8 +4753,49 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](この村でお世話になるんだもん、当然の事だよな)"
-                            ]
+                                "\\SE[2]\"Yes, of course. If anything, I think that's only natural.\""
+                            ],
+                            "_original": "\\SE[2]「はい、当然ですよね、むしろその方が自然だと思います」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[7]\"Thank you for your understanding.\""
+                            ],
+                            "_original": "\\SE[7]「理解いただきありがとうございます」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Then let us move straight on to the physical exam.\""
+                            ],
+                            "_original": "\\SE[1]「ではすぐに身体測定の方に移らせて頂きます」"
                         },
                         {
                             "code": 101,
@@ -4799,8 +4812,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](よし、しっかりと協力的な姿勢を見せて少しでも早く村に受け入れてもらおう)"
+                                "\\SE[1](I'm going to be relying on this village, so it's only\nnatural.)"
+                            ],
+                            "_original": "\\SE[1](この村でお世話になるんだもん、当然の事だよな)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](Alright, I'll show them I'm fully cooperative so they'll\naccept me into the village as soon as possible.)"
+                            ],
+                            "_original": "\\SE[1](よし、しっかりと協力的な姿勢を見せて少しでも早く村に受け入れてもらおう)"
                         },
                         {
                             "code": 357,
@@ -5094,10 +5127,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "なつきについていき、身体測定を受ける",
+                                    "destination": "Follow Natsuki and take the physical exam",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "なつきについていき、身体測定を受ける"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -5362,15 +5402,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ではこちらの方で身体測定をしますので、お召し物を全て脱いでください」"
-                            ]
+                                "\\SE[1]\"We'll be conducting the physical exam over here, so please\nremove all of your clothing.\""
+                            ],
+                            "_original": "\\SE[1]「ではこちらの方で身体測定をしますので、お召し物を全て脱いでください」"
                         },
                         {
                             "code": 101,
@@ -5387,8 +5429,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「え…ぬ、脱ぐって…全部ですか？」"
-                            ]
+                                "\\SE[2]\"Huh... R-Remove... You mean everything?\""
+                            ],
+                            "_original": "\\SE[2]「え…ぬ、脱ぐって…全部ですか？」"
                         },
                         {
                             "code": 101,
@@ -5398,15 +5441,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「はい、全裸になってください」"
-                            ]
+                                "\\SE[7]\"Yes. Please strip completely naked.\""
+                            ],
+                            "_original": "\\SE[7]「はい、全裸になってください」"
                         },
                         {
                             "code": 250,
@@ -5540,8 +5585,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(言われるままに全部脱いだけど…やっぱり恥ずかしいな)"
-                            ]
+                                "(I took everything off like she said... but this is still\nembarrassing.)"
+                            ],
+                            "_original": "(言われるままに全部脱いだけど…やっぱり恥ずかしいな)"
                         },
                         {
                             "code": 357,
@@ -5577,8 +5623,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(それになつきさんみたいなクールな人に見られるって思うと…なんかむずむずする)"
-                            ]
+                                "(And knowing someone as cool as Natsuki-san is looking at\nme... it makes me feel all antsy.)"
+                            ],
+                            "_original": "(それになつきさんみたいなクールな人に見られるって思うと…なんかむずむずする)"
                         },
                         {
                             "code": 101,
@@ -5588,15 +5635,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…全部脱ぎましたか？では早速身体測定を、身長の方から計っていきますね」"
-                            ]
+                                "\"...Have you removed everything? Then let's begin the\nphysical exam, starting with your height.\""
+                            ],
+                            "_original": "「…全部脱ぎましたか？では早速身体測定を、身長の方から計っていきますね」"
                         },
                         {
                             "code": 231,
@@ -5629,8 +5678,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「よ、よろしくお願いします」"
-                            ]
+                                "\"P-Please go ahead.\""
+                            ],
+                            "_original": "「よ、よろしくお願いします」"
                         },
                         {
                             "code": 101,
@@ -5640,15 +5690,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「まずは身長が…あれ、良く見えませんね」"
-                            ]
+                                "\"First, the height... Hm, I can't quite see.\""
+                            ],
+                            "_original": "「まずは身長が…あれ、良く見えませんね」"
                         },
                         {
                             "code": 101,
@@ -5665,8 +5717,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(うわ…ち、近すぎる…！)"
-                            ]
+                                "(Whoa... s-she's way too close...!)"
+                            ],
+                            "_original": "(うわ…ち、近すぎる…！)"
                         },
                         {
                             "code": 231,
@@ -5699,8 +5752,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(ふわっといい香りがして…うぅ、ダメだ、意識して緊張しちゃうよ)"
-                            ]
+                                "(She smells so nice... Ugh, no good, I'm getting all\nself-conscious and nervous.)"
+                            ],
+                            "_original": "(ふわっといい香りがして…うぅ、ダメだ、意識して緊張しちゃうよ)"
                         },
                         {
                             "code": 101,
@@ -5710,15 +5764,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…あの、もっとしっかり立ってくれませんか？」"
-                            ]
+                                "\"...Excuse me, could you please stand up properly?\""
+                            ],
+                            "_original": "「…あの、もっとしっかり立ってくれませんか？」"
                         },
                         {
                             "code": 101,
@@ -5735,8 +5791,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「え？あ、いや…」"
-                            ]
+                                "\"Huh? Ah, well...\""
+                            ],
+                            "_original": "「え？あ、いや…」"
                         },
                         {
                             "code": 101,
@@ -5746,15 +5803,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もじもじして、中腰ではちゃんとした身長が計れませんよ」"
-                            ]
+                                "\"If you fidget and stay hunched over like that, I can't get\nan accurate height measurement.\""
+                            ],
+                            "_original": "「もじもじして、中腰ではちゃんとした身長が計れませんよ」"
                         },
                         {
                             "code": 231,
@@ -5780,15 +5839,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「男の人なんですからぴしっと立つ」"
-                            ]
+                                "\"You're a man, so stand up straight.\""
+                            ],
+                            "_original": "「男の人なんですからぴしっと立つ」"
                         },
                         {
                             "code": 101,
@@ -5798,33 +5859,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「両手もしっかり脇に置いていただかないと計れませんので」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「す、すいません…」"
-                            ]
+                                "\"I'll also need both of your hands firmly at your sides, or\nI can't take the measurement.\""
+                            ],
+                            "_original": "「両手もしっかり脇に置いていただかないと計れませんので」"
                         },
                         {
                             "code": 101,
@@ -5841,8 +5886,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(これじゃちんぽが丸見えなのに、こんな綺麗な人の前でフルチンになるなんて…)"
+                                "\"S-Sorry...\""
+                            ],
+                            "_original": "「す、すいません…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(But then my cock's in full view... Standing here with\neverything hanging out in front of such a beautiful\nwoman...)"
+                            ],
+                            "_original": "(これじゃちんぽが丸見えなのに、こんな綺麗な人の前でフルチンになるなんて…)"
                         },
                         {
                             "code": 231,
@@ -5868,15 +5933,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…可愛いサイズになっていますね、緊張しているんですか？」"
-                            ]
+                                "\"...It's quite a cute size. Are you nervous?\""
+                            ],
+                            "_original": "「…可愛いサイズになっていますね、緊張しているんですか？」"
                         },
                         {
                             "code": 101,
@@ -5893,8 +5960,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！い、いや…これは…」"
-                            ]
+                                "\"Ah! N-No... this is...\""
+                            ],
+                            "_original": "「あっ！い、いや…これは…」"
                         },
                         {
                             "code": 101,
@@ -5904,15 +5972,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「隠してるからどんな大きさになっているかと思ったら」"
-                            ]
+                                "\"You were hiding it, so I wondered what size it might be,\nbut...\""
+                            ],
+                            "_original": "「隠してるからどんな大きさになっているかと思ったら」"
                         },
                         {
                             "code": 101,
@@ -5922,15 +5992,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「園児の方がもう少し立派なサイズなんじゃないですか？」"
-                            ]
+                                "\"Wouldn't a kindergartner have something a bit more\nimpressive?\""
+                            ],
+                            "_original": "「園児の方がもう少し立派なサイズなんじゃないですか？」"
                         },
                         {
                             "code": 231,
@@ -5956,15 +6028,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…赤ちゃんペニスサイズ…っと…」"
-                            ]
+                                "\"...Baby penis size... noted...\""
+                            ],
+                            "_original": "「…赤ちゃんペニスサイズ…っと…」"
                         },
                         {
                             "code": 101,
@@ -5981,8 +6055,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(な、何をメモしてるんだよ…！)"
-                            ]
+                                "(Wh-What is she writing down...!)"
+                            ],
+                            "_original": "(な、何をメモしてるんだよ…！)"
                         },
                         {
                             "code": 101,
@@ -5992,15 +6067,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…はい、では次に体重を測定していきます」"
-                            ]
+                                "\"...Very well. Next, we'll measure your weight.\""
+                            ],
+                            "_original": "「…はい、では次に体重を測定していきます」"
                         },
                         {
                             "code": 231,
@@ -6026,15 +6103,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こちらの測定器に乗ってください」"
-                            ]
+                                "\"Please step onto this scale.\""
+                            ],
+                            "_original": "「こちらの測定器に乗ってください」"
                         },
                         {
                             "code": 101,
@@ -6051,8 +6130,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「分かりました…」"
-                            ]
+                                "\"Understood...\""
+                            ],
+                            "_original": "「分かりました…」"
                         },
                         {
                             "code": 101,
@@ -6062,15 +6142,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えぇと…体重は…」"
-                            ]
+                                "\"Let's see... your weight is...\""
+                            ],
+                            "_original": "「えぇと…体重は…」"
                         },
                         {
                             "code": 231,
@@ -6103,8 +6185,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(か、顔が…俺のちんぽに近くなってる…！やめて…意識したら…)"
-                            ]
+                                "(H-Her face... it's getting close to my cock...! Stop... if\nI start thinking about it...)"
+                            ],
+                            "_original": "(か、顔が…俺のちんぽに近くなってる…！やめて…意識したら…)"
                         },
                         {
                             "code": 101,
@@ -6114,15 +6197,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…なるほど、体重は…ん…？」"
-                            ]
+                                "\"...I see, your weight is... Hm...?\""
+                            ],
+                            "_original": "「…なるほど、体重は…ん…？」"
                         },
                         {
                             "code": 101,
@@ -6139,8 +6224,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ど、どうしたんですか…？」"
-                            ]
+                                "\"Wh-What's wrong...?\""
+                            ],
+                            "_original": "「ど、どうしたんですか…？」"
                         },
                         {
                             "code": 231,
@@ -6166,15 +6252,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…先ほどとサイズが違うものがありますね」"
-                            ]
+                                "\"...There's something here that's a different size from\nearlier.\""
+                            ],
+                            "_original": "「…先ほどとサイズが違うものがありますね」"
                         },
                         {
                             "code": 101,
@@ -6191,8 +6279,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…え、えと…」"
-                            ]
+                                "\"Ah... uh, um...\""
+                            ],
+                            "_original": "「あ…え、えと…」"
                         },
                         {
                             "code": 231,
@@ -6218,15 +6307,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…どうして勃起されてるんですか？」"
-                            ]
+                                "\"...Why do you have an erection?\""
+                            ],
+                            "_original": "「…どうして勃起されてるんですか？」"
                         },
                         {
                             "code": 101,
@@ -6243,8 +6334,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ご、ごめんなさい！」"
-                            ]
+                                "\"I-I'm sorry!\""
+                            ],
+                            "_original": "「ご、ごめんなさい！」"
                         },
                         {
                             "code": 231,
@@ -6277,8 +6369,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(しまった…意識しないようにって思ってたのに…体が反応してしまってる…！)"
-                            ]
+                                "(Crap... I was trying not to think about it... but my body's\nreacting on its own...!)"
+                            ],
+                            "_original": "(しまった…意識しないようにって思ってたのに…体が反応してしまってる…！)"
                         },
                         {
                             "code": 101,
@@ -6288,15 +6381,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…はぁ…困ります、せっかくさっき入力したのに」"
-                            ]
+                                "\"...Haa... This is a problem. I'd just finished entering the\ndata.\""
+                            ],
+                            "_original": "「…はぁ…困ります、せっかくさっき入力したのに」"
                         },
                         {
                             "code": 101,
@@ -6306,15 +6401,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「また測定しなおさなければならないじゃないですか」"
-                            ]
+                                "\"Now I'll have to measure it all over again.\""
+                            ],
+                            "_original": "「また測定しなおさなければならないじゃないですか」"
                         },
                         {
                             "code": 101,
@@ -6331,8 +6428,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅ…ごめんなさい…」"
-                            ]
+                                "\"Auu... I'm sorry...\""
+                            ],
+                            "_original": "「あぅ…ごめんなさい…」"
                         },
                         {
                             "code": 231,
@@ -6358,15 +6456,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「私の顔が男性器に近づいたから勃起してしまったんですか？」"
-                            ]
+                                "\"Did you get an erection because my face came close to your\ngenitals?\""
+                            ],
+                            "_original": "「私の顔が男性器に近づいたから勃起してしまったんですか？」"
                         },
                         {
                             "code": 101,
@@ -6383,8 +6483,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そ、そんな事は…」"
-                            ]
+                                "\"Th-That's not...\""
+                            ],
+                            "_original": "「そ、そんな事は…」"
                         },
                         {
                             "code": 101,
@@ -6394,15 +6495,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…もういいです、ではこちらの方も測定しておきますね」"
-                            ]
+                                "\"...Never mind. In that case, I'll measure this as well.\""
+                            ],
+                            "_original": "「…もういいです、ではこちらの方も測定しておきますね」"
                         },
                         {
                             "code": 101,
@@ -6412,15 +6515,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「え…えぇ！？」"
-                            ]
+                                "\"Eh... Ehh?!\""
+                            ],
+                            "_original": "「え…えぇ！？」"
                         },
                         {
                             "code": 101,
@@ -6430,15 +6535,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…ですが困りましたね、測定するものがありません…」"
-                            ]
+                                "\"...But this is a problem. I don't have anything to measure\nit with...\""
+                            ],
+                            "_original": "「…ですが困りましたね、測定するものがありません…」"
                         },
                         {
                             "code": 231,
@@ -6464,15 +6571,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「目視で観察しておきますね、大きさは…」"
-                            ]
+                                "\"I'll observe it visually, then. The size is...\""
+                            ],
+                            "_original": "「目視で観察しておきますね、大きさは…」"
                         },
                         {
                             "code": 101,
@@ -6482,33 +6591,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…あの、測定するのでビクビク男性器を動かさないでいてもらえませんか？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "「すみません…」"
-                            ]
+                                "\"...Excuse me, I'm trying to measure, so could you please\nkeep your genitals from twitching?\""
+                            ],
+                            "_original": "「…あの、測定するのでビクビク男性器を動かさないでいてもらえませんか？」"
                         },
                         {
                             "code": 101,
@@ -6525,8 +6618,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(くぅ…とは言っても…こんな綺麗な人が…俺のちんぽのすぐそばに指を置いてるって思ったら…)"
+                                "\"Sorry...\""
+                            ],
+                            "_original": "「すみません…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "(Ngh... Even so... when I think about this beautiful woman\nhaving her fingers right next to my cock...)"
+                            ],
+                            "_original": "(くぅ…とは言っても…こんな綺麗な人が…俺のちんぽのすぐそばに指を置いてるって思ったら…)"
                         },
                         {
                             "code": 231,
@@ -6552,15 +6665,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…何回言っても分かりませんか？」"
-                            ]
+                                "\"...Do you not understand no matter how many times I tell\nyou?\""
+                            ],
+                            "_original": "「…何回言っても分かりませんか？」"
                         },
                         {
                             "code": 101,
@@ -6570,15 +6685,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「これでは測定できませんよ」"
-                            ]
+                                "\"I can't measure it like this.\""
+                            ],
+                            "_original": "「これでは測定できませんよ」"
                         },
                         {
                             "code": 101,
@@ -6595,8 +6712,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぅ…と、吐息がかかってますから…」"
-                            ]
+                                "\"Hauu... Y-Your breath is hitting it, so...\""
+                            ],
+                            "_original": "「はぅ…と、吐息がかかってますから…」"
                         },
                         {
                             "code": 101,
@@ -6606,15 +6724,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「失礼、ですがもうこれ以上サイズを変えないでいただけますか？測定に影響しますから」"
-                            ]
+                                "\"Excuse me, but could you please stop changing size? It's\naffecting the measurement.\""
+                            ],
+                            "_original": "「失礼、ですがもうこれ以上サイズを変えないでいただけますか？測定に影響しますから」"
                         },
                         {
                             "code": 231,
@@ -6647,8 +6767,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ご、ごめんなさい…」"
-                            ]
+                                "\"S-Sorry...\""
+                            ],
+                            "_original": "「ご、ごめんなさい…」"
                         },
                         {
                             "code": 101,
@@ -6658,15 +6779,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「仕方ありませんね、では目視でこのまま測定します」"
-                            ]
+                                "\"It can't be helped. I'll measure it visually as is, then.\""
+                            ],
+                            "_original": "「仕方ありませんね、では目視でこのまま測定します」"
                         },
                         {
                             "code": 231,
@@ -6699,8 +6822,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(こ、今度はこんな至近距離で…ちんぽを観察されてる…！)"
-                            ]
+                                "(N-Now she's observing my cock from this close...!)"
+                            ],
+                            "_original": "(こ、今度はこんな至近距離で…ちんぽを観察されてる…！)"
                         },
                         {
                             "code": 101,
@@ -6717,8 +6841,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(ヤバい…もう…我慢できそうにない…)"
-                            ]
+                                "(Oh no... I don't think... I can hold out anymore...)"
+                            ],
+                            "_original": "(ヤバい…もう…我慢できそうにない…)"
                         },
                         {
                             "code": 101,
@@ -6735,8 +6860,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ、あの、なつきさん…ヤバいです…」"
-                            ]
+                                "\"U-Um, Natsuki-san... this is bad...\""
+                            ],
+                            "_original": "「あ、あの、なつきさん…ヤバいです…」"
                         },
                         {
                             "code": 101,
@@ -6746,15 +6872,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ヤバい？何がですか？」"
-                            ]
+                                "\"Bad? What is?\""
+                            ],
+                            "_original": "「ヤバい？何がですか？」"
                         },
                         {
                             "code": 231,
@@ -6787,8 +6915,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そ、その…興奮が…すごすぎて…」"
-                            ]
+                                "\"W-Well... I'm just... way too turned on...\""
+                            ],
+                            "_original": "「そ、その…興奮が…すごすぎて…」"
                         },
                         {
                             "code": 101,
@@ -6798,15 +6927,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「どうしたんですか？男性器をビクビク跳ねさせて」"
-                            ]
+                                "\"What's the matter? Your genitals are twitching and\njumping.\""
+                            ],
+                            "_original": "「どうしたんですか？男性器をビクビク跳ねさせて」"
                         },
                         {
                             "code": 101,
@@ -6816,15 +6947,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「睾丸までぎゅぅっと縮み上がっていますよ、見られているだけで興奮状態になっているんですか？」"
-                            ]
+                                "\"Even your testicles have drawn up tight. Are you becoming\naroused just from being looked at?\""
+                            ],
+                            "_original": "「睾丸までぎゅぅっと縮み上がっていますよ、見られているだけで興奮状態になっているんですか？」"
                         },
                         {
                             "code": 101,
@@ -6841,8 +6974,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぅ…だ、だめ…イっちゃう…」"
-                            ]
+                                "\"Hah... n-no... I'm gonna cum...\""
+                            ],
+                            "_original": "「はぅ…だ、だめ…イっちゃう…」"
                         },
                         {
                             "code": 231,
@@ -6894,8 +7028,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「イくっ！あぁぁぁっ！！」"
-                            ]
+                                "\"I'm cumming! Aaaaah!!\""
+                            ],
+                            "_original": "「イくっ！あぁぁぁっ！！」"
                         },
                         {
                             "code": 101,
@@ -6905,15 +7040,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…射精してしまいましたね、少々驚きです」"
-                            ]
+                                "\"...You've ejaculated. I'm a little surprised.\""
+                            ],
+                            "_original": "「…射精してしまいましたね、少々驚きです」"
                         },
                         {
                             "code": 231,
@@ -6939,15 +7076,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「まさか見られただけで、外部からの刺激もなく射精するなんて」"
-                            ]
+                                "\"I never imagined you'd ejaculate just from being looked at,\nwith no external stimulation.\""
+                            ],
+                            "_original": "「まさか見られただけで、外部からの刺激もなく射精するなんて」"
                         },
                         {
                             "code": 101,
@@ -6957,15 +7096,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「対象者は早漏、及び接触なしでの射精が可能…っと…」"
-                            ]
+                                "\"Subject is a premature ejaculator, and capable of\nejaculating without contact... noted...\""
+                            ],
+                            "_original": "「対象者は早漏、及び接触なしでの射精が可能…っと…」"
                         },
                         {
                             "code": 231,
@@ -6991,15 +7132,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はい、もう結構です」"
-                            ]
+                                "\"All right, that's quite enough.\""
+                            ],
+                            "_original": "「はい、もう結構です」"
                         },
                         {
                             "code": 101,
@@ -7009,15 +7152,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「これで一通りの測定は終了となります」"
-                            ]
+                                "\"That concludes all of the measurements.\""
+                            ],
+                            "_original": "「これで一通りの測定は終了となります」"
                         },
                         {
                             "code": 101,
@@ -7034,8 +7179,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅ…しゃ、射精してしまってごめんなさい…」"
-                            ]
+                                "\"Ugh... s-sorry for ejaculating...\""
+                            ],
+                            "_original": "「あぅ…しゃ、射精してしまってごめんなさい…」"
                         },
                         {
                             "code": 231,
@@ -7061,15 +7207,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…大丈夫です、まき散らした精子の方はこちらで処理しておきますので」"
-                            ]
+                                "\"...It's fine. I'll take care of the semen you sprayed\neverywhere.\""
+                            ],
+                            "_original": "「…大丈夫です、まき散らした精子の方はこちらで処理しておきますので」"
                         },
                         {
                             "code": 101,
@@ -7086,8 +7234,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(精子の処理だなんて…淡々と言われてる…恥ずかしすぎてもう帰りたいよ…)"
-                            ]
+                                "(\"Take care of the semen\"... she said it so\nmatter-of-factly... This is so embarrassing, I just want to\ngo home...)"
+                            ],
+                            "_original": "(精子の処理だなんて…淡々と言われてる…恥ずかしすぎてもう帰りたいよ…)"
                         },
                         {
                             "code": 122,
@@ -7229,15 +7378,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…はい、ではこれにて検査は全て終了です」"
-                            ]
+                                "\\SE[1]\"...Very well, that concludes the entire examination.\""
+                            ],
+                            "_original": "\\SE[1]「…はい、ではこれにて検査は全て終了です」"
                         },
                         {
                             "code": 101,
@@ -7247,15 +7398,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「もう服を着ても構いませんよ」"
-                            ]
+                                "\\SE[4]\"You may put your clothes back on now.\""
+                            ],
+                            "_original": "\\SE[4]「もう服を着ても構いませんよ」"
                         },
                         {
                             "code": 101,
@@ -7272,8 +7425,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[8]「は、はい…ありがとう…ございました…」"
-                            ]
+                                "\\SE[8]\"Y-Yes... thank you... very much...\""
+                            ],
+                            "_original": "\\SE[8]「は、はい…ありがとう…ございました…」"
                         },
                         {
                             "code": 250,
@@ -7437,15 +7591,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…今日の検査結果はなぎの方に私から伝えておきます」"
-                            ]
+                                "\\SE[1]\"...I'll report today's examination results to Nagi myself.\""
+                            ],
+                            "_original": "\\SE[1]「…今日の検査結果はなぎの方に私から伝えておきます」"
                         },
                         {
                             "code": 101,
@@ -7455,33 +7611,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「異常は見られませんでしたが…まぁ色々と話しておきますね」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3](い、色々って…！？うぅ…もしかして射精したことも全部村長さんに言われてしまうのかな…)"
-                            ]
+                                "\\SE[7]\"No abnormalities were found, but... well, I'll fill her in\non various things.\""
+                            ],
+                            "_original": "\\SE[7]「異常は見られませんでしたが…まぁ色々と話しておきますね」"
                         },
                         {
                             "code": 101,
@@ -7498,62 +7638,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](もしも変態だなんて伝えられたら…今後村での生活はどうなってしまうんだ…)"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なつき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「そうそう、それと伝えておかないといけない事がもう1つ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なつき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「今夜なぎが主催であなたの歓迎会を行うそうです」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なつき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「今日の夜、村の公民館に来てくれとのことでした」"
-                            ]
+                                "\\SE[3](V-Various things...!? Ugh... is she going to tell the\nVillage Chief everything, even that I came...?)"
+                            ],
+                            "_original": "\\SE[3](い、色々って…！？うぅ…もしかして射精したことも全部村長さんに言われてしまうのかな…)"
                         },
                         {
                             "code": 101,
@@ -7570,8 +7657,69 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あなたの…？俺の歓迎会を開いてくれるんですか、ありがとうございます」"
-                            ]
+                                "\\SE[1](If she tells her I'm some kind of pervert... what's going\nto happen to my life in this village...?)"
+                            ],
+                            "_original": "\\SE[1](もしも変態だなんて伝えられたら…今後村での生活はどうなってしまうんだ…)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Oh yes, there's one more thing I need to tell you.\""
+                            ],
+                            "_original": "\\SE[2]「そうそう、それと伝えておかないといけない事がもう1つ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Nagi is apparently hosting your welcome party tonight.\""
+                            ],
+                            "_original": "\\SE[1]「今夜なぎが主催であなたの歓迎会を行うそうです」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"She asked that you come to the village Community Center\nthis evening.\""
+                            ],
+                            "_original": "\\SE[4]「今日の夜、村の公民館に来てくれとのことでした」"
                         },
                         {
                             "code": 101,
@@ -7588,26 +7736,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「連れも一緒に参加させてもらっていいんですか？いおりがいるのですが…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なつき"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[7]「あ、これは失礼致しました、もちろんいおり様の方もご参加いただければと思います」"
-                            ]
+                                "\\SE[2]\"My...? You're throwing a welcome party for me? Thank you so\nmuch.\""
+                            ],
+                            "_original": "\\SE[2]「あなたの…？俺の歓迎会を開いてくれるんですか、ありがとうございます」"
                         },
                         {
                             "code": 101,
@@ -7624,8 +7755,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](歓迎会を開いてくれるなんて嬉しいな…)"
-                            ]
+                                "\\SE[2]\"Is it okay if my companion comes along too? Iori's with\nme...\""
+                            ],
+                            "_original": "\\SE[2]「連れも一緒に参加させてもらっていいんですか？いおりがいるのですが…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[7]\"Ah, my apologies. Of course, we'd be glad to have Iori-sama\njoin as well.\""
+                            ],
+                            "_original": "\\SE[7]「あ、これは失礼致しました、もちろんいおり様の方もご参加いただければと思います」"
                         },
                         {
                             "code": 101,
@@ -7642,8 +7794,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](突然現れたよそ者なのに、村をあげて受け入れてくれるなんて感謝しかないや)"
-                            ]
+                                "\\SE[1](I'm really happy they're throwing me a welcome party...)"
+                            ],
+                            "_original": "\\SE[1](歓迎会を開いてくれるなんて嬉しいな…)"
                         },
                         {
                             "code": 101,
@@ -7660,8 +7813,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](それにしてもさっきのなつきさんの言い方がちょっと気になるな…)"
-                            ]
+                                "\\SE[1](I'm just some outsider who showed up out of nowhere, and\nthe whole village is welcoming me. I can't thank them\nenough.)"
+                            ],
+                            "_original": "\\SE[1](突然現れたよそ者なのに、村をあげて受け入れてくれるなんて感謝しかないや)"
                         },
                         {
                             "code": 101,
@@ -7678,8 +7832,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](いおりがいるってわかってるはずなのにあなたの…なんて)"
-                            ]
+                                "\\SE[1](Still, the way Natsuki-san put it just now kind of bugs\nme...)"
+                            ],
+                            "_original": "\\SE[1](それにしてもさっきのなつきさんの言い方がちょっと気になるな…)"
                         },
                         {
                             "code": 101,
@@ -7696,8 +7851,28 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](…まぁ気のせいか、とにかく今夜は楽しみにしておこう！)"
+                                "\\SE[1](She must've known Iori was here, but she still said\n\"your\"...)"
+                            ],
+                            "_original": "\\SE[1](いおりがいるってわかってるはずなのにあなたの…なんて)"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](...Well, I'm probably just imagining it. Anyway, I'll look\nforward to tonight!)"
+                            ],
+                            "_original": "\\SE[1](…まぁ気のせいか、とにかく今夜は楽しみにしておこう！)"
                         },
                         {
                             "code": 357,
@@ -7948,15 +8123,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…あ、そうです。奥の棚に村の歴史をまとめた資料を置いてあります」"
-                            ]
+                                "\\SE[1]\"...Ah, yes. We keep materials summarizing the village's\nhistory on the shelf in the back.\""
+                            ],
+                            "_original": "\\SE[1]「…あ、そうです。奥の棚に村の歴史をまとめた資料を置いてあります」"
                         },
                         {
                             "code": 205,
@@ -7997,15 +8174,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「せっかくですからご自由にご覧になってください」"
-                            ]
+                                "\\SE[4]\"Since you're here, please feel free to have a look.\""
+                            ],
+                            "_original": "\\SE[4]「せっかくですからご自由にご覧になってください」"
                         },
                         {
                             "code": 101,
@@ -8022,8 +8201,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（歴史資料か…せっかくだし読んでみるか）"
-                            ]
+                                "\\SE[1](Historical records, huh... Since I'm here anyway, might as\nwell give them a read.)"
+                            ],
+                            "_original": "\\SE[1]（歴史資料か…せっかくだし読んでみるか）"
                         },
                         {
                             "code": 357,
@@ -8184,8 +8364,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（本が何冊か並んでいる。目についたのはきれいに製本されたものと…ボロボロのものが1冊）"
-                            ]
+                                "\\SE[1](There are several books lined up here. The ones that catch\nmy eye are a neatly bound one and... a single tattered one.)"
+                            ],
+                            "_original": "\\SE[1]（本が何冊か並んでいる。目についたのはきれいに製本されたものと…ボロボロのものが1冊）"
                         },
                         {
                             "code": 357,
@@ -8221,8 +8402,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "どちらから読みますか？"
-                            ]
+                                "Which one will you read first?"
+                            ],
+                            "_original": "どちらから読みますか？"
                         },
                         {
                             "code": 111,
@@ -8247,13 +8429,17 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "「村のお話」を読む",
-                                    "ボロボロの手記を読む"
+                                    "Read \"Village Tales\"",
+                                    "Read the Tattered Journal"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "「村のお話」を読む",
+                                "ボロボロの手記を読む"
                             ]
                         },
                         {
@@ -8327,8 +8513,9 @@
                             "code": 401,
                             "indent": 3,
                             "parameters": [
-                                "ボロボロの手記を入手した。"
-                            ]
+                                "Obtained the Tattered Journal."
+                            ],
+                            "_original": "ボロボロの手記を入手した。"
                         },
                         {
                             "code": 126,
@@ -8374,12 +8561,15 @@
                             "indent": 2,
                             "parameters": [
                                 [
-                                    "「村のお話」を読む"
+                                    "Read \"The Village's Story\""
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "「村のお話」を読む"
                             ]
                         },
                         {
@@ -8441,12 +8631,15 @@
                             "indent": 1,
                             "parameters": [
                                 [
-                                    "ボロボロの手記を読む"
+                                    "Read the tattered journal"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "ボロボロの手記を読む"
                             ]
                         },
                         {
@@ -8491,8 +8684,9 @@
                             "code": 401,
                             "indent": 2,
                             "parameters": [
-                                "ボロボロの手記を入手した。"
-                            ]
+                                "Obtained the Tattered Journal."
+                            ],
+                            "_original": "ボロボロの手記を入手した。"
                         },
                         {
                             "code": 126,
@@ -8620,8 +8814,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（さて、夜まで時間もあるし、村を散歩してみるか。）"
-                            ]
+                                "\\SE[1](Well, I've got some time until night, so maybe I'll take a\nwalk around the village.)"
+                            ],
+                            "_original": "\\SE[1]（さて、夜まで時間もあるし、村を散歩してみるか。）"
                         },
                         {
                             "code": 101,
@@ -8638,8 +8833,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（疲れたら小屋で休憩して夜を待とう。）"
-                            ]
+                                "\\SE[1](If I get tired, I'll rest in the hut and wait for\nnightfall.)"
+                            ],
+                            "_original": "\\SE[1]（疲れたら小屋で休憩して夜を待とう。）"
                         },
                         {
                             "code": 357,
@@ -8682,10 +8878,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "村を探索し、満足したら小屋に戻る",
+                                    "destination": "Explore the village, and return to the hut once you're satisfied.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "村を探索し、満足したら小屋に戻る"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -9490,15 +9693,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…まだ何かありましたか」"
-                            ]
+                                "\\SE[1]\"...Was there something else?\""
+                            ],
+                            "_original": "\\SE[1]「…まだ何かありましたか」"
                         },
                         {
                             "code": 101,
@@ -9515,8 +9720,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いえ、特には……」"
-                            ]
+                                "\\SE[2]\"No, not really...\""
+                            ],
+                            "_original": "\\SE[2]「いえ、特には……」"
                         },
                         {
                             "code": 101,
@@ -9526,15 +9732,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[14]「先ほどのデータは正確に記録してあります。ご安心を」"
-                            ]
+                                "\\SE[14]\"The data from earlier has been recorded accurately. Rest\nassured.\""
+                            ],
+                            "_original": "\\SE[14]「先ほどのデータは正確に記録してあります。ご安心を」"
                         },
                         {
                             "code": 101,
@@ -9551,8 +9759,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（安心していいのかわからないけど……）"
-                            ]
+                                "\\SE[1](I'm not sure that's something I should be reassured by...)"
+                            ],
+                            "_original": "\\SE[1]（安心していいのかわからないけど……）"
                         },
                         {
                             "code": 101,
@@ -9562,15 +9771,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「他にご用がなければ、業務に戻ります」"
-                            ]
+                                "\\SE[1]\"If there's nothing else you need, I'll be returning to my\nduties.\""
+                            ],
+                            "_original": "\\SE[1]「他にご用がなければ、業務に戻ります」"
                         },
                         {
                             "code": 0,
@@ -9728,15 +9939,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「\\N[1]さん、いらっしゃいませ。何かご用でしたか」"
-                            ]
+                                "\\SE[1]\"Welcome, \\N[1]-san. Is there something I can help you with?\""
+                            ],
+                            "_original": "\\SE[1]「\\N[1]さん、いらっしゃいませ。何かご用でしたか」"
                         },
                         {
                             "code": 101,
@@ -9753,8 +9966,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いえ、ちょっと立ち寄っただけです」"
-                            ]
+                                "\\SE[2]\"No, I was just stopping by.\""
+                            ],
+                            "_original": "\\SE[2]「いえ、ちょっと立ち寄っただけです」"
                         },
                         {
                             "code": 101,
@@ -9764,15 +9978,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「そうですか。…昨日の資料はご覧になれましたか？」"
-                            ]
+                                "\\SE[4]\"I see. ...Were you able to look over yesterday's\nmaterials?\""
+                            ],
+                            "_original": "\\SE[4]「そうですか。…昨日の資料はご覧になれましたか？」"
                         },
                         {
                             "code": 101,
@@ -9789,8 +10005,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、はい……少しだけ」"
-                            ]
+                                "\\SE[2]\"Ah, yes... a little.\""
+                            ],
+                            "_original": "\\SE[2]「あ、はい……少しだけ」"
                         },
                         {
                             "code": 101,
@@ -9800,15 +10017,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「それはよかったです」"
-                            ]
+                                "\\SE[7]\"I'm glad to hear it.\""
+                            ],
+                            "_original": "\\SE[7]「それはよかったです」"
                         },
                         {
                             "code": 0,
@@ -9966,15 +10185,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「\\N[1]さん、今日は美容院にいらっしゃるとか」"
-                            ]
+                                "\\SE[1]\"\\N[1]-san, I hear you're visiting the beauty salon today.\""
+                            ],
+                            "_original": "\\SE[1]「\\N[1]さん、今日は美容院にいらっしゃるとか」"
                         },
                         {
                             "code": 101,
@@ -9991,8 +10212,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「はい……まあそういうことで」"
-                            ]
+                                "\\SE[2]\"Yes... well, that's the plan.\""
+                            ],
+                            "_original": "\\SE[2]「はい……まあそういうことで」"
                         },
                         {
                             "code": 101,
@@ -10002,15 +10224,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「つるつるになったおちんちん、似合いそうですね」"
-                            ]
+                                "\\SE[7]\"I imagine a smooth, hairless willy will suit you quite\nwell.\""
+                            ],
+                            "_original": "\\SE[7]「つるつるになったおちんちん、似合いそうですね」"
                         },
                         {
                             "code": 101,
@@ -10027,8 +10251,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「なんでそんなことさらっと言えるんですか……」"
-                            ]
+                                "\\SE[2]\"How can you say something like that so casually...?\""
+                            ],
+                            "_original": "\\SE[2]「なんでそんなことさらっと言えるんですか……」"
                         },
                         {
                             "code": 101,
@@ -10038,15 +10263,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「業務上の見解です」"
-                            ]
+                                "\\SE[1]\"It's my professional opinion.\""
+                            ],
+                            "_original": "\\SE[1]「業務上の見解です」"
                         },
                         {
                             "code": 0,
@@ -10204,15 +10431,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「今日は相撲ですね。お時間になりましたら公民館へどうぞ」"
-                            ]
+                                "\\SE[1]\"Today is the sumo. When the time comes, please make your\nway to the Community Center.\""
+                            ],
+                            "_original": "\\SE[1]「今日は相撲ですね。お時間になりましたら公民館へどうぞ」"
                         },
                         {
                             "code": 101,
@@ -10229,8 +10458,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「なつきさんは来ないんですか」"
-                            ]
+                                "\\SE[2]\"You're not coming, Natsuki-san?\""
+                            ],
+                            "_original": "\\SE[2]「なつきさんは来ないんですか」"
                         },
                         {
                             "code": 101,
@@ -10240,15 +10470,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「業務がありますので。でも記録はしっかり残しますよ」"
-                            ]
+                                "\\SE[4]\"I have work to attend to. But I will be sure to keep a\nthorough record.\""
+                            ],
+                            "_original": "\\SE[4]「業務がありますので。でも記録はしっかり残しますよ」"
                         },
                         {
                             "code": 101,
@@ -10265,8 +10497,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「何の記録ですか」"
-                            ]
+                                "\\SE[2]\"A record of what?\""
+                            ],
+                            "_original": "\\SE[2]「何の記録ですか」"
                         },
                         {
                             "code": 101,
@@ -10276,15 +10509,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「村の行事記録です。ご活躍を期待しています」"
-                            ]
+                                "\\SE[11]\"The village's record of events. I look forward to your\nperformance.\""
+                            ],
+                            "_original": "\\SE[11]「村の行事記録です。ご活躍を期待しています」"
                         },
                         {
                             "code": 0,
@@ -10442,15 +10677,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「お疲れ様でした、\\N[1]さん」"
-                            ]
+                                "\\SE[1]\"Thank you for your hard work, \\N[1]-san.\""
+                            ],
+                            "_original": "\\SE[1]「お疲れ様でした、\\N[1]さん」"
                         },
                         {
                             "code": 101,
@@ -10467,8 +10704,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ありがとうございます……」"
-                            ]
+                                "\\SE[2]\"Thank you......\""
+                            ],
+                            "_original": "\\SE[2]「ありがとうございます……」"
                         },
                         {
                             "code": 101,
@@ -10478,15 +10716,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「途中、大変よく見えた瞬間がありましたね」"
-                            ]
+                                "\\SE[7]\"Partway through, there was a moment when things were\nextremely visible.\""
+                            ],
+                            "_original": "\\SE[7]「途中、大変よく見えた瞬間がありましたね」"
                         },
                         {
                             "code": 101,
@@ -10503,8 +10743,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……見てたんですか」"
-                            ]
+                                "\\SE[2]\"......You were watching?\""
+                            ],
+                            "_original": "\\SE[2]「……見てたんですか」"
                         },
                         {
                             "code": 101,
@@ -10514,15 +10755,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「記録済みです」"
-                            ]
+                                "\\SE[1]\"It's been recorded.\""
+                            ],
+                            "_original": "\\SE[1]「記録済みです」"
                         },
                         {
                             "code": 0,
@@ -11086,8 +11329,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（本棚の奥に、暗い部屋がある…？）"
-                            ]
+                                "\\SE[1](There's a dark room behind the bookshelf...?)"
+                            ],
+                            "_original": "\\SE[1]（本棚の奥に、暗い部屋がある…？）"
                         },
                         {
                             "code": 101,
@@ -11104,8 +11348,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（うわ、真っ暗だ。これ以上は進めそうにないな）"
-                            ]
+                                "\\SE[1](Whoa, it's pitch black. Doesn't look like I can go any\nfurther.)"
+                            ],
+                            "_original": "\\SE[1]（うわ、真っ暗だ。これ以上は進めそうにないな）"
                         },
                         {
                             "code": 117,
@@ -11218,8 +11463,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（奥に明かりが灯ってる……壁一面に、古い記録みたいなものが並んでる）"
-                            ]
+                                "\\SE[1](There's a light on in the back... The whole wall is lined\nwith what look like old records.)"
+                            ],
+                            "_original": "\\SE[1]（奥に明かりが灯ってる……壁一面に、古い記録みたいなものが並んでる）"
                         },
                         {
                             "code": 101,
@@ -11236,21 +11482,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "記録を見返しますか？"
-                            ]
+                                "Look through the records again?"
+                            ],
+                            "_original": "記録を見返しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "見返す",
-                                    "見返さない"
+                                    "Look back through them",
+                                    "Leave them be"
                                 ],
                                 1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "見返す",
+                                "見返さない"
                             ]
                         },
                         {
@@ -11519,8 +11770,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（古い壁時計だ…何か数字を入れられる場所があるぞ）"
-                            ]
+                                "\\SE[1](An old wall clock... There's a spot where I can enter some\nnumbers.)"
+                            ],
+                            "_original": "\\SE[1]（古い壁時計だ…何か数字を入れられる場所があるぞ）"
                         },
                         {
                             "code": 103,
@@ -11577,8 +11829,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（あ、奥でなにか動いたような音がしたな…）"
-                            ]
+                                "\\SE[1](Huh, I think I heard something move in the back...)"
+                            ],
+                            "_original": "\\SE[1]（あ、奥でなにか動いたような音がしたな…）"
                         },
                         {
                             "code": 0,
@@ -11605,8 +11858,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（……なにも起きない。数字が違うのかな）"
-                            ]
+                                "\\SE[1](......Nothing's happening. Maybe it's the wrong number.)"
+                            ],
+                            "_original": "\\SE[1]（……なにも起きない。数字が違うのかな）"
                         },
                         {
                             "code": 0,

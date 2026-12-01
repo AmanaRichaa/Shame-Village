@@ -1128,15 +1128,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…ふっ…外では我慢するんだぞ？」"
-                            ]
+                                "\\SE[2]\"...Heh... You'll hold it in when you're out in public, got\nit?\""
+                            ],
+                            "_original": "\\SE[2]「…ふっ…外では我慢するんだぞ？」"
                         },
                         {
                             "code": 101,
@@ -1146,15 +1148,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「そうじゃないと笑われてしまうぞ」"
-                            ]
+                                "\\SE[5]\"Otherwise people are gonna laugh at you.\""
+                            ],
+                            "_original": "\\SE[5]「そうじゃないと笑われてしまうぞ」"
                         },
                         {
                             "code": 101,
@@ -1171,8 +1175,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うっ…」"
-                            ]
+                                "\\SE[2]\"Ugh...\""
+                            ],
+                            "_original": "\\SE[2]「うっ…」"
                         },
                         {
                             "code": 0,
@@ -1323,15 +1328,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…また来たのか」"
-                            ]
+                                "\\SE[2]\"...You're back again?\""
+                            ],
+                            "_original": "\\SE[2]「…また来たのか」"
                         },
                         {
                             "code": 101,
@@ -1348,8 +1355,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ…えっと」"
-                            ]
+                                "\\SE[2]\"Ah... um...\""
+                            ],
+                            "_original": "\\SE[2]「あ…えっと」"
                         },
                         {
                             "code": 101,
@@ -1359,51 +1367,17 @@
                                 0,
                                 0,
                                 2,
-                                "あかね"
-                            ]
+                                "Akane"
+                            ],
+                            "_original": "あかね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「…相撲、うまくやれ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]（あの日のこと、やっぱり覚えてるよな……）"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "あかね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「…次からは自分でコントロールしろ」"
-                            ]
+                                "\\SE[5]\"...Do well at the sumo.\""
+                            ],
+                            "_original": "\\SE[5]「…相撲、うまくやれ」"
                         },
                         {
                             "code": 101,
@@ -1420,8 +1394,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（まだ言うのか……っ）"
+                                "\\SE[1](She definitely still remembers that day, huh......)"
+                            ],
+                            "_original": "\\SE[1]（あの日のこと、やっぱり覚えてるよな……）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Akane"
+                            ],
+                            "_original": "あかね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"...From now on, control yourself.\""
+                            ],
+                            "_original": "\\SE[2]「…次からは自分でコントロールしろ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](She's still bringing it up......!)"
+                            ],
+                            "_original": "\\SE[1]（まだ言うのか……っ）"
                         },
                         {
                             "code": 0,

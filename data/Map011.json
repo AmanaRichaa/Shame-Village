@@ -1619,8 +1619,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（やっと着いた……ここか）"
-                            ]
+                                "\\SE[1](Finally made it... So this is the place.)"
+                            ],
+                            "_original": "\\SE[1]（やっと着いた……ここか）"
                         },
                         {
                             "code": 101,
@@ -1637,8 +1638,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（よいしょ……）"
-                            ]
+                                "\\SE[1](Hup...)"
+                            ],
+                            "_original": "\\SE[1]（よいしょ……）"
                         },
                         {
                             "code": 101,
@@ -1655,8 +1657,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（よいしょっと…思ったより重かったな）"
-                            ]
+                                "\\SE[1](Hup, there... That was heavier than I expected.)"
+                            ],
+                            "_original": "\\SE[1]（よいしょっと…思ったより重かったな）"
                         },
                         {
                             "code": 101,
@@ -1673,8 +1676,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（あのギャルの頼みだ。これでいいだろう）"
-                            ]
+                                "\\SE[1](That's what the gyaru asked for. This should do it.)"
+                            ],
+                            "_original": "\\SE[1]（あのギャルの頼みだ。これでいいだろう）"
                         },
                         {
                             "code": 357,
@@ -1717,10 +1721,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "村を探索し、満足したら小屋に戻る",
+                                    "destination": "Explore the village, and return to the hut once you're satisfied.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "村を探索し、満足したら小屋に戻る"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -1954,8 +1965,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（昨夜の会話で…紫の本の下に何かあると言ってた）"
-                            ]
+                                "\\SE[1](In last night's conversation... they said there was\nsomething under the purple book.)"
+                            ],
+                            "_original": "\\SE[1]（昨夜の会話で…紫の本の下に何かあると言ってた）"
                         },
                         {
                             "code": 101,
@@ -1972,8 +1984,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（紫の本の下…どこだ）"
-                            ]
+                                "\\SE[1](Under the purple book... where is it?)"
+                            ],
+                            "_original": "\\SE[1]（紫の本の下…どこだ）"
                         },
                         {
                             "code": 357,
@@ -2148,8 +2161,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（…あった。これか）"
-                            ]
+                                "\\SE[1](...Found it. This must be it.)"
+                            ],
+                            "_original": "\\SE[1]（…あった。これか）"
                         },
                         {
                             "code": 357,
@@ -2185,21 +2199,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "本をどけて探しますか？"
-                            ]
+                                "Move the books aside and search?"
+                            ],
+                            "_original": "本をどけて探しますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "本をどけて探す",
-                                    "本をどけて探さない"
+                                    "Move the books and search",
+                                    "Don't move the books"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "本をどけて探す",
+                                "本をどけて探さない"
                             ]
                         },
                         {
@@ -2232,8 +2251,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（…巻物のようなものがあった）"
-                            ]
+                                "\\SE[1](...There's something like a scroll here.)"
+                            ],
+                            "_original": "\\SE[1]（…巻物のようなものがあった）"
                         },
                         {
                             "code": 101,
@@ -2250,8 +2270,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（読めるか…？）"
-                            ]
+                                "\\SE[1](Can I read it...?)"
+                            ],
+                            "_original": "\\SE[1]（読めるか…？）"
                         },
                         {
                             "code": 117,
@@ -2275,29 +2296,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "　　　　　　　　　　　　　　　　　　　「恥ノ神ハ此ノ地ニ古ヨリ在リ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "　　　　　　　　　　　　　　　　　　　　男ノ恥ヲ糧トシテ力ヲ得ル神也"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "　　　　　　　　　　　　　　　　　　　　外ヨリ来タル男ヲ見定メ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "　　　　　　　　　　　　　　　　　　　　其ノ辱メヲ以テ村ニ恵ミヲ与エタモウ"
-                            ]
+                                "\"The Deity of Shame hath dwelt in this land since days of\nold. A deity that taketh the shame of men as sustenance and\nthereby gaineth power. It appraiseth men who come from\nwithout, and by their humiliation bestoweth blessings upon\nthe village."
+                            ],
+                            "_original": "　　　　　　　　　　　　　　　　　　　「恥ノ神ハ此ノ地ニ古ヨリ在リ\n　　　　　　　　　　　　　　　　　　　　男ノ恥ヲ糧トシテ力ヲ得ル神也\n　　　　　　　　　　　　　　　　　　　　外ヨリ来タル男ヲ見定メ\n　　　　　　　　　　　　　　　　　　　　其ノ辱メヲ以テ村ニ恵ミヲ与エタモウ"
                         },
                         {
                             "code": 101,
@@ -2314,15 +2315,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "　　　　　　　　　　　　　　　　　　　　村ノ女ハ神ノ加護ノ下ニ生キ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 1,
-                            "parameters": [
-                                "　　　　　　　　　　　　　　　　　　　　男ヲ辱メル事ヲ以テ神ニ奉ズル也」"
-                            ]
+                                "The women of the village live under the deity's protection,\nand by the humiliation of men do they offer worship unto\nit.\""
+                            ],
+                            "_original": "　　　　　　　　　　　　　　　　　　　　村ノ女ハ神ノ加護ノ下ニ生キ\n　　　　　　　　　　　　　　　　　　　　男ヲ辱メル事ヲ以テ神ニ奉ズル也」"
                         },
                         {
                             "code": 101,
@@ -2339,8 +2334,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（…難しくて全部は読めないけど）"
-                            ]
+                                "\\SE[1](...It's too hard to read all of it, but...)"
+                            ],
+                            "_original": "\\SE[1]（…難しくて全部は読めないけど）"
                         },
                         {
                             "code": 101,
@@ -2357,8 +2353,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（なんか…ゼミで聞いた話に似てる気がする）"
-                            ]
+                                "\\SE[1](Somehow... it feels like a story I heard in my seminar.)"
+                            ],
+                            "_original": "\\SE[1]（なんか…ゼミで聞いた話に似てる気がする）"
                         },
                         {
                             "code": 101,
@@ -2375,8 +2372,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（男が神様の前で恥ずかしい思いをするとか…そんな昔話）"
-                            ]
+                                "\\SE[1](Some old tale about men being put to shame before the\nkami... something like that.)"
+                            ],
+                            "_original": "\\SE[1]（男が神様の前で恥ずかしい思いをするとか…そんな昔話）"
                         },
                         {
                             "code": 101,
@@ -2393,8 +2391,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（…昨夜の「若い獲物」「儀式の準備」って会話も引っかかってたし）"
-                            ]
+                                "\\SE[1](...And that conversation last night about a \"young prey\"\nand \"preparing the ritual\" has been bugging me too.)"
+                            ],
+                            "_original": "\\SE[1]（…昨夜の「若い獲物」「儀式の準備」って会話も引っかかってたし）"
                         },
                         {
                             "code": 101,
@@ -2411,8 +2410,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（この村…なんかおかしい気がする）"
-                            ]
+                                "\\SE[1](I get the feeling something's off about this village.)"
+                            ],
+                            "_original": "\\SE[1]（この村…なんかおかしい気がする）"
                         },
                         {
                             "code": 101,
@@ -2429,8 +2429,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（もっと調べたいけど…なぎさんやことねちゃんに夜は出歩くなって言われたし）"
-                            ]
+                                "\\SE[1](I want to look into it more... but Nagi-san and Kotone-chan\ntold me not to wander around at night.)"
+                            ],
+                            "_original": "\\SE[1]（もっと調べたいけど…なぎさんやことねちゃんに夜は出歩くなって言われたし）"
                         },
                         {
                             "code": 101,
@@ -2447,8 +2448,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（でも…そう言われると余計に怪しく見えてくる）"
-                            ]
+                                "\\SE[1](But... them telling me that only makes it look even more\nsuspicious.)"
+                            ],
+                            "_original": "\\SE[1]（でも…そう言われると余計に怪しく見えてくる）"
                         },
                         {
                             "code": 101,
@@ -2465,8 +2467,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（…「見定メ」か）"
-                            ]
+                                "\\SE[1](...\"Appraiseth,\" huh.)"
+                            ],
+                            "_original": "\\SE[1]（…「見定メ」か）"
                         },
                         {
                             "code": 101,
@@ -2483,8 +2486,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（そういえばお清めの儀式って…神社でやったよな）"
-                            ]
+                                "\\SE[1](Come to think of it, that Purification Rite... we did it at\nthe shrine, didn't we?)"
+                            ],
+                            "_original": "\\SE[1]（そういえばお清めの儀式って…神社でやったよな）"
                         },
                         {
                             "code": 101,
@@ -2501,8 +2505,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（あれが「見定め」だったのか…？）"
-                            ]
+                                "\\SE[1](Was that the \"appraisal\"...?)"
+                            ],
+                            "_original": "\\SE[1]（あれが「見定め」だったのか…？）"
                         },
                         {
                             "code": 101,
@@ -2519,8 +2524,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（だとしたら神社に何か手がかりがあるかもしれない）"
-                            ]
+                                "\\SE[1](If so, there might be some clue at the shrine.)"
+                            ],
+                            "_original": "\\SE[1]（だとしたら神社に何か手がかりがあるかもしれない）"
                         },
                         {
                             "code": 101,
@@ -2537,8 +2543,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（今日の夜、こっそり調べてみようかな）"
-                            ]
+                                "\\SE[1](Maybe I'll sneak out tonight and look around.)"
+                            ],
+                            "_original": "\\SE[1]（今日の夜、こっそり調べてみようかな）"
                         },
                         {
                             "code": 357,
@@ -2635,8 +2642,9 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]（…やめておこう）"
-                            ]
+                                "\\SE[1](...Better not.)"
+                            ],
+                            "_original": "\\SE[1]（…やめておこう）"
                         },
                         {
                             "code": 357,

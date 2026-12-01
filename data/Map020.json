@@ -6911,15 +6911,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ！人がいる！」"
-                            ]
+                                "\\SE[2]\"Ah! There's someone here!\""
+                            ],
+                            "_original": "\\SE[2]「あ！人がいる！」"
                         },
                         {
                             "code": 101,
@@ -6936,8 +6938,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ほんとだ！」"
-                            ]
+                                "\\SE[2]\"You're right!\""
+                            ],
+                            "_original": "\\SE[2]「ほんとだ！」"
                         },
                         {
                             "code": 101,
@@ -6954,8 +6957,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（ワンピースの少女だ。まるで何かを待っているように座っている…）"
-                            ]
+                                "\\SE[1](It's a girl in a sundress. She's sitting there like she's\nwaiting for something...)"
+                            ],
+                            "_original": "\\SE[1]（ワンピースの少女だ。まるで何かを待っているように座っている…）"
                         },
                         {
                             "code": 357,
@@ -7133,15 +7137,17 @@
                                 0,
                                 0,
                                 2,
-                                "高校生くらいの少女"
-                            ]
+                                "Girl in a Sundress"
+                            ],
+                            "_original": "高校生くらいの少女"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「…あ！お兄さんとお姉さん！」"
-                            ]
+                                "\\SE[7]\"...Ah! Mister! Miss!\""
+                            ],
+                            "_original": "\\SE[7]「…あ！お兄さんとお姉さん！」"
                         },
                         {
                             "code": 357,
@@ -7234,15 +7240,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「よかった…日も暮れそうだったし、人に会えて…」"
-                            ]
+                                "\\SE[2]\"Thank goodness... The sun was about to set, so I'm glad we\nran into someone...\""
+                            ],
+                            "_original": "\\SE[2]「よかった…日も暮れそうだったし、人に会えて…」"
                         },
                         {
                             "code": 357,
@@ -7335,15 +7343,17 @@
                                 0,
                                 0,
                                 2,
-                                "高校生くらいの少女"
-                            ]
+                                "Girl in a Sundress"
+                            ],
+                            "_original": "高校生くらいの少女"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「さっきそこの崖から凄い音がしたから見に来たんだ。お兄さん達、大丈夫？」"
-                            ]
+                                "\\SE[1]\"I heard a really loud noise from that cliff over there, so\nI came to check. Are you two okay?\""
+                            ],
+                            "_original": "\\SE[1]「さっきそこの崖から凄い音がしたから見に来たんだ。お兄さん達、大丈夫？」"
                         },
                         {
                             "code": 101,
@@ -7360,8 +7370,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん、なんか奇跡的にケガはしてないんだけど…」"
-                            ]
+                                "\\SE[2]\"Yeah, somehow we didn't get hurt at all, by some miracle,\nbut...\""
+                            ],
+                            "_original": "\\SE[2]「うん、なんか奇跡的にケガはしてないんだけど…」"
                         },
                         {
                             "code": 101,
@@ -7371,15 +7382,17 @@
                                 0,
                                 0,
                                 2,
-                                "高校生くらいの少女"
-                            ]
+                                "Girl in a Sundress"
+                            ],
+                            "_original": "高校生くらいの少女"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ほんと！？良かったあ。」"
-                            ]
+                                "\\SE[2]\"Really!? Phew, that's good.\""
+                            ],
+                            "_original": "\\SE[2]「ほんと！？良かったあ。」"
                         },
                         {
                             "code": 101,
@@ -7389,15 +7402,17 @@
                                 0,
                                 0,
                                 2,
-                                "高校生くらいの少女"
-                            ]
+                                "Girl in a Sundress"
+                            ],
+                            "_original": "高校生くらいの少女"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「でもさ、いろいろ困ってるよね？車も壊れてるし、連絡手段もないでしょ？」"
-                            ]
+                                "\\SE[1]\"But you're in a pretty tough spot, right? Your car's\nwrecked, and you've got no way to contact anyone, huh?\""
+                            ],
+                            "_original": "\\SE[1]「でもさ、いろいろ困ってるよね？車も壊れてるし、連絡手段もないでしょ？」"
                         },
                         {
                             "code": 357,
@@ -7490,15 +7505,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「そうなの…私たち困ってて…」"
-                            ]
+                                "\\SE[7]\"Yeah... We're kind of stuck...\""
+                            ],
+                            "_original": "\\SE[7]「そうなの…私たち困ってて…」"
                         },
                         {
                             "code": 357,
@@ -7591,22 +7608,17 @@
                                 0,
                                 0,
                                 2,
-                                "高校生くらいの少女"
-                            ]
+                                "Girl in a Sundress"
+                            ],
+                            "_original": "高校生くらいの少女"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「そうなんだ…それなら私たちの村においでよ！"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "みんないい人だし、困ってるなら助けてくれるよ。」"
-                            ]
+                                "\\SE[1]\"I see... Then come to our village! Everyone's really nice,\nand they'll help you out if you're in trouble.\""
+                            ],
+                            "_original": "\\SE[1]「そうなんだ…それなら私たちの村においでよ！\nみんないい人だし、困ってるなら助けてくれるよ。」"
                         },
                         {
                             "code": 357,
@@ -7699,15 +7711,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「ほんと！？ありがとう！」"
-                            ]
+                                "\\SE[5]\"Really!? Thank you!\""
+                            ],
+                            "_original": "\\SE[5]「ほんと！？ありがとう！」"
                         },
                         {
                             "code": 101,
@@ -7724,8 +7738,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「た、助かった…」"
-                            ]
+                                "\\SE[2]\"W-We're saved...\""
+                            ],
+                            "_original": "\\SE[2]「た、助かった…」"
                         },
                         {
                             "code": 357,
@@ -7818,22 +7833,17 @@
                                 0,
                                 0,
                                 2,
-                                "高校生くらいの少女"
-                            ]
+                                "Girl in a Sundress"
+                            ],
+                            "_original": "高校生くらいの少女"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ラッキーだったね！じゃあ私に着いてきて。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "…恥神様、ありがとうございます…」"
-                            ]
+                                "\\SE[1]\"Lucky you! Okay, follow me. ...Thank you, Goddess of\nShame...\""
+                            ],
+                            "_original": "\\SE[1]「ラッキーだったね！じゃあ私に着いてきて。\n…恥神様、ありがとうございます…」"
                         },
                         {
                             "code": 101,
@@ -7850,8 +7860,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ん？何か言った？」"
-                            ]
+                                "\\SE[2]\"Hm? Did you say something?\""
+                            ],
+                            "_original": "\\SE[2]「ん？何か言った？」"
                         },
                         {
                             "code": 101,
@@ -7861,15 +7872,17 @@
                                 0,
                                 0,
                                 2,
-                                "高校生くらいの少女"
-                            ]
+                                "Girl in a Sundress"
+                            ],
+                            "_original": "高校生くらいの少女"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ううん、何でもない！村はこの先だよ！」"
-                            ]
+                                "\\SE[2]\"Nope, nothing! The village is just up ahead!\""
+                            ],
+                            "_original": "\\SE[2]「ううん、何でもない！村はこの先だよ！」"
                         },
                         {
                             "code": 357,
@@ -8148,15 +8161,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「良かったね、ほんと、一時はどうなることかと…」"
-                            ]
+                                "\\SE[2]\"Lucky us, seriously. For a while there, I didn't know what\nwas gonna happen...\""
+                            ],
+                            "_original": "\\SE[2]「良かったね、ほんと、一時はどうなることかと…」"
                         },
                         {
                             "code": 101,
@@ -8173,8 +8188,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ああ…というかごめん。俺の運転のせいで…」"
-                            ]
+                                "\\SE[2]\"Yeah... Actually, I'm sorry. It was my driving that...\""
+                            ],
+                            "_original": "\\SE[2]「ああ…というかごめん。俺の運転のせいで…」"
                         },
                         {
                             "code": 101,
@@ -8184,58 +8200,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「え？そんなこと気にしてないよ。運転してない側に怒る権利ないもん笑」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「いやいや、本当にごめん。帰ったら色々弁償する。」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "いおり"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「そこまで言うなら帰ったらいろいろ買ってもらおうかな～笑"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "スマホも変えたかったし笑」"
-                            ]
+                                "\\SE[2]\"Huh? I'm not worried about that. The one who wasn't driving\nhas no right to complain, haha.\""
+                            ],
+                            "_original": "\\SE[2]「え？そんなこと気にしてないよ。運転してない側に怒る権利ないもん笑」"
                         },
                         {
                             "code": 101,
@@ -8252,8 +8227,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「お前それはずるいぞ笑」"
-                            ]
+                                "\\SE[2]\"No, no, I'm really sorry. When we get back, I'll make it up\nto you for everything.\""
+                            ],
+                            "_original": "\\SE[2]「いやいや、本当にごめん。帰ったら色々弁償する。」"
                         },
                         {
                             "code": 101,
@@ -8263,33 +8239,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ま、まずは生きて帰ろ。あの女の子についていかないと」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]（…よく考えてみると、なんだか、すべてがあまりにスムーズだ…まるで何かに仕組まれているかのように…）"
-                            ]
+                                "\\SE[5]\"Well, if you insist, maybe I'll have you buy me a bunch of\nstuff when we get back～ Haha. I wanted a new phone anyway,\nhaha.\""
+                            ],
+                            "_original": "\\SE[5]「そこまで言うなら帰ったらいろいろ買ってもらおうかな～笑\nスマホも変えたかったし笑」"
                         },
                         {
                             "code": 101,
@@ -8306,8 +8266,67 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（ま、今日はもういいか…疲れちゃったし…）"
+                                "\\SE[2]\"Hey, that's not fair, haha.\""
+                            ],
+                            "_original": "\\SE[2]「お前それはずるいぞ笑」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Iori"
+                            ],
+                            "_original": "いおり"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Well, first let's get home alive. We'd better follow that\ngirl.\""
+                            ],
+                            "_original": "\\SE[2]「ま、まずは生きて帰ろ。あの女の子についていかないと」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](...Now that I think about it, everything's going way too\nsmoothly... Almost like something set this all up...)"
+                            ],
+                            "_original": "\\SE[1]（…よく考えてみると、なんだか、すべてがあまりにスムーズだ…まるで何かに仕組まれているかのように…）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](Eh, whatever, enough for today... I'm beat...)"
+                            ],
+                            "_original": "\\SE[1]（ま、今日はもういいか…疲れちゃったし…）"
                         },
                         {
                             "code": 357,
@@ -8470,22 +8489,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "現在地：村の入口"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "直進：村"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "右：川（奥に混浴温泉）"
-                            ]
+                                "Current location: Village Entrance Straight: Village Right:\nRiver (Mixed Hot Spring beyond)"
+                            ],
+                            "_original": "現在地：村の入口\n直進：村\n右：川（奥に混浴温泉）"
                         },
                         {
                             "code": 0,
@@ -8645,15 +8651,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「あ、\\N[1]お兄さん！村、見て回ってるの？」"
-                            ]
+                                "\\SE[7]\"Ah, \\N[1]-oniisan! Are you looking around the village?\""
+                            ],
+                            "_original": "\\SE[7]「あ、\\N[1]お兄さん！村、見て回ってるの？」"
                         },
                         {
                             "code": 101,
@@ -8670,8 +8678,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん、ちょっとね」"
-                            ]
+                                "\\SE[2]\"Yeah, a little.\""
+                            ],
+                            "_original": "\\SE[2]「うん、ちょっとね」"
                         },
                         {
                             "code": 101,
@@ -8681,51 +8690,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「えへへ、ここ自然が感じられてすきなんだよね」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「ことねちゃんはここで何してたの？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「ただのんびりしてた！」"
-                            ]
+                                "\\SE[2]\"Ehehe, I love this spot. You can really feel the nature\nhere.\""
+                            ],
+                            "_original": "\\SE[2]「えへへ、ここ自然が感じられてすきなんだよね」"
                         },
                         {
                             "code": 101,
@@ -8742,8 +8717,48 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（なんか不思議な子だな……）"
+                                "\\SE[2]\"What were you doing here, Kotone-chan?\""
+                            ],
+                            "_original": "\\SE[2]「ことねちゃんはここで何してたの？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Just taking it easy!\""
+                            ],
+                            "_original": "\\SE[1]「ただのんびりしてた！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](She's kind of a strange girl...)"
+                            ],
+                            "_original": "\\SE[1]（なんか不思議な子だな……）"
                         },
                         {
                             "code": 0,

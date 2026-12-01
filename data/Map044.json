@@ -918,15 +918,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[14]「中はこんな感じだ、…狭くて古くて申し訳ない、今空いているのがここしかないんだ」"
-                            ]
+                                "\\SE[14]\"This is what it looks like inside... Sorry it's so cramped\nand old. It's the only place free right now.\""
+                            ],
+                            "_original": "\\SE[14]「中はこんな感じだ、…狭くて古くて申し訳ない、今空いているのがここしかないんだ」"
                         },
                         {
                             "code": 357,
@@ -1019,15 +1021,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いえいえ！お部屋を貸していただけるだけでありがたいです」"
-                            ]
+                                "\\SE[2]\"No, no! We're just grateful you're letting us borrow a\nroom!\""
+                            ],
+                            "_original": "\\SE[2]「いえいえ！お部屋を貸していただけるだけでありがたいです」"
                         },
                         {
                             "code": 101,
@@ -1044,8 +1048,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「はい、本当に」"
-                            ]
+                                "\\SE[2]\"Yeah, seriously.\""
+                            ],
+                            "_original": "\\SE[2]「はい、本当に」"
                         },
                         {
                             "code": 357,
@@ -1138,22 +1143,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ありがとね、トイレはそこの公衆トイレを好きに使ってくれていいし、お風呂は村の温泉を好きに使ってくれ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "私から言っておくからタダで使える」"
-                            ]
+                                "\\SE[1]\"Thanks. Feel free to use the public toilet over there, and\nuse the village hot spring for baths. I'll put in a word, so\nit's free for you.\""
+                            ],
+                            "_original": "\\SE[1]「ありがとね、トイレはそこの公衆トイレを好きに使ってくれていいし、お風呂は村の温泉を好きに使ってくれ\n私から言っておくからタダで使える」"
                         },
                         {
                             "code": 101,
@@ -1170,8 +1170,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「本当ですか？」"
-                            ]
+                                "\\SE[2]\"Really?\""
+                            ],
+                            "_original": "\\SE[2]「本当ですか？」"
                         },
                         {
                             "code": 357,
@@ -1264,15 +1265,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「温泉…！楽しみ！」"
-                            ]
+                                "\\SE[5]\"A hot spring...! I can't wait!\""
+                            ],
+                            "_original": "\\SE[5]「温泉…！楽しみ！」"
                         },
                         {
                             "code": 357,
@@ -1365,15 +1368,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「この辺の温泉は最高だ、何もない村だけど、温泉だけでも楽しんでいってくれ」"
-                            ]
+                                "\\SE[11]\"The hot springs around here are the best. There's nothing\nelse in this village, but at least enjoy the hot spring\nwhile you're here.\""
+                            ],
+                            "_original": "\\SE[11]「この辺の温泉は最高だ、何もない村だけど、温泉だけでも楽しんでいってくれ」"
                         },
                         {
                             "code": 357,
@@ -1466,15 +1471,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「ありがとうございます！」"
-                            ]
+                                "\\SE[5]\"Thank you so much!\""
+                            ],
+                            "_original": "\\SE[5]「ありがとうございます！」"
                         },
                         {
                             "code": 357,
@@ -1567,15 +1574,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「あ、そうだ。君、男の子の君」"
-                            ]
+                                "\\SE[5]\"Oh, right. You. You, the boy.\""
+                            ],
+                            "_original": "\\SE[5]「あ、そうだ。君、男の子の君」"
                         },
                         {
                             "code": 101,
@@ -1592,8 +1601,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「はい？なんですか？」"
-                            ]
+                                "\\SE[2]\"Yes? What is it?\""
+                            ],
+                            "_original": "\\SE[2]「はい？なんですか？」"
                         },
                         {
                             "code": 101,
@@ -1603,58 +1613,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「君はこの後神社の方に来てくれないか、ちょっとした儀式に参加してほしい」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「儀式…ですか？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "なぎ"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「ああ、この村に来た男性に受けてもらう儀式だ。"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "悪いようにはしないから、大丈夫だ」"
-                            ]
+                                "\\SE[1]\"Could you come over to the shrine after this? I'd like you\nto take part in a little ritual.\""
+                            ],
+                            "_original": "\\SE[1]「君はこの後神社の方に来てくれないか、ちょっとした儀式に参加してほしい」"
                         },
                         {
                             "code": 101,
@@ -1671,8 +1640,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「わ、わかりました…」"
-                            ]
+                                "\\SE[2]\"A ritual...?\""
+                            ],
+                            "_original": "\\SE[2]「儀式…ですか？」"
                         },
                         {
                             "code": 101,
@@ -1682,15 +1652,56 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"Yeah, it's a ritual for men who come to this village.\nNothing bad's gonna happen to you, so don't worry.\""
+                            ],
+                            "_original": "\\SE[4]「ああ、この村に来た男性に受けてもらう儀式だ。\n悪いようにはしないから、大丈夫だ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「それじゃ、神社で待ってるぞ」"
-                            ]
+                                "\\SE[2]\"O-Okay...\""
+                            ],
+                            "_original": "\\SE[2]「わ、わかりました…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Well then, I'll be waiting at the shrine.\""
+                            ],
+                            "_original": "\\SE[1]「それじゃ、神社で待ってるぞ」"
                         },
                         {
                             "code": 357,
@@ -1783,15 +1794,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「待ってるね～」"
-                            ]
+                                "\\SE[2]\"We'll be waiting～\""
+                            ],
+                            "_original": "\\SE[2]「待ってるね～」"
                         },
                         {
                             "code": 357,
@@ -2357,15 +2370,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「この小屋、確かに少し狭いけど布団もあるしありがたいね」"
-                            ]
+                                "\\SE[2]\"This hut's a little cramped, sure, but there are futons, so\nI'm grateful.\""
+                            ],
+                            "_original": "\\SE[2]「この小屋、確かに少し狭いけど布団もあるしありがたいね」"
                         },
                         {
                             "code": 101,
@@ -2382,8 +2397,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ああ、本当にみんな優しいな」"
-                            ]
+                                "\\SE[2]\"Yeah, everyone's really nice here.\""
+                            ],
+                            "_original": "\\SE[2]「ああ、本当にみんな優しいな」"
                         },
                         {
                             "code": 108,
@@ -2431,15 +2447,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、ポスター、さっきの村長のなぎさんじゃん」"
-                            ]
+                                "\\SE[2]\"Oh, a poster. Hey, it's Nagi-san, the village chief from\njust now.\""
+                            ],
+                            "_original": "\\SE[2]「あ、ポスター、さっきの村長のなぎさんじゃん」"
                         },
                         {
                             "code": 231,
@@ -2503,8 +2521,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「お～、本当に村長だったんだね」"
-                            ]
+                                "\\SE[2]\"Ooh～ so she really is the village chief.\""
+                            ],
+                            "_original": "\\SE[2]「お～、本当に村長だったんだね」"
                         },
                         {
                             "code": 101,
@@ -2514,15 +2533,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「若いのにすごいね、村長さんって」"
-                            ]
+                                "\\SE[2]\"That's amazing, being village chief at her age.\""
+                            ],
+                            "_original": "\\SE[2]「若いのにすごいね、村長さんって」"
                         },
                         {
                             "code": 101,
@@ -2539,8 +2560,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ああ……なんか色々と、ただ者じゃなさそうだったしな」"
-                            ]
+                                "\\SE[2]\"Yeah... She seemed like no ordinary person, in a lot of\nways.\""
+                            ],
+                            "_original": "\\SE[2]「ああ……なんか色々と、ただ者じゃなさそうだったしな」"
                         },
                         {
                             "code": 108,
@@ -2564,15 +2586,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…さっき言ってた儀式ってなんだろうね？男の子だけなんだ」"
-                            ]
+                                "\\SE[2]\"...I wonder what that ritual she mentioned is. It's just\nfor guys, huh.\""
+                            ],
+                            "_original": "\\SE[2]「…さっき言ってた儀式ってなんだろうね？男の子だけなんだ」"
                         },
                         {
                             "code": 101,
@@ -2589,8 +2613,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「な、…まだこういう因習って残ってるんだな、外から人が来た時にやるような」"
-                            ]
+                                "\\SE[2]\"Yeah... So these old customs are still around, huh? The\nkind they do when someone comes from outside.\""
+                            ],
+                            "_original": "\\SE[2]「な、…まだこういう因習って残ってるんだな、外から人が来た時にやるような」"
                         },
                         {
                             "code": 101,
@@ -2600,15 +2625,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ね、まあそんな大変な感じじゃなさそうだし、行ってみたら感想教えてね」"
-                            ]
+                                "\\SE[2]\"Right? Well, it doesn't sound like anything too rough, so\ngo check it out and tell me how it was.\""
+                            ],
+                            "_original": "\\SE[2]「ね、まあそんな大変な感じじゃなさそうだし、行ってみたら感想教えてね」"
                         },
                         {
                             "code": 101,
@@ -2625,8 +2652,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「おっけ～」"
-                            ]
+                                "\\SE[2]\"Okay～\""
+                            ],
+                            "_original": "\\SE[2]「おっけ～」"
                         },
                         {
                             "code": 357,

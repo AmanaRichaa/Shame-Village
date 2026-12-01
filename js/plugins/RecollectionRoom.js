@@ -372,9 +372,9 @@
         itemsPerPage: Number(rawParams.itemsPerPage || 9),
         cols: Number(rawParams.cols || 3),
         rows: Number(rawParams.rows || 3),
-        headerTitle: String(rawParams.headerTitle || '回 想 録'),
+        headerTitle: String(rawParams.headerTitle || 'Recollections'),
         headerSubtitle: String(rawParams.headerSubtitle || 'RECOLLECTION'),
-        lockedText: String(rawParams.lockedText || '？？？'),
+        lockedText: String(rawParams.lockedText || '???'),
         accentColor: String(rawParams.accentColor || '#d4a857'),
         bgColor: String(rawParams.bgColor || '#13172a'),
         lockedBgColor: String(rawParams.lockedBgColor || '#1c1f2e'),
@@ -913,7 +913,7 @@
 
             b.fontSize = 22;
             b.textColor = CONFIG.mutedColor;
-            const uLabel = '開放　';
+            const uLabel = 'UNLOCKED　';
             const uLabelW = b.measureTextWidth(uLabel);
             x -= uLabelW;
             b.drawText(uLabel, x, 76, uLabelW, 28);
@@ -984,7 +984,7 @@
             b.fontSize = 14;
             b.textColor = CONFIG.mutedColor;
             b.fontSize = 18;
-            b.drawText('Q W  ページ　　↑↓←→  選択　　Z / Enter  再生　　X / Esc  戻る',
+            b.drawText('Q W  Page    ↑↓←→  Select    Z / Enter  Play    X / Esc  Back',
                 80, 13, Layout.screenW - 160, 28);
         }
 
@@ -998,7 +998,7 @@
             let text = '';
             if (item) {
                 const unlocked = isUnlocked(item);
-                text = unlocked ? `選択中：${item.title}` : `選択中：${CONFIG.lockedText}（未開放）`;
+                text = unlocked ? `Selected: ${item.title}` : `Selected: ${CONFIG.lockedText} (Locked)`;
             }
             b.fontFace = 'serif';
             b.fontSize = 18;

@@ -2441,15 +2441,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「いらっしゃい～、困った事あったら声かけてね～」"
-                            ]
+                                "\\SE[3]\"Welcome～ If you need anything, just give me a shout～\""
+                            ],
+                            "_original": "\\SE[3]「いらっしゃい～、困った事あったら声かけてね～」"
                         },
                         {
                             "code": 101,
@@ -2466,8 +2468,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ありがとうございます、なんか落ち着く雰囲気ですね」"
-                            ]
+                                "\\SE[2]\"Thank you. This place has a really calming vibe.\""
+                            ],
+                            "_original": "\\SE[2]「ありがとうございます、なんか落ち着く雰囲気ですね」"
                         },
                         {
                             "code": 101,
@@ -2477,15 +2480,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「嬉しいな～、またいつでも来てよ～」"
-                            ]
+                                "\\SE[1]\"Aww, that makes me happy～ Come by anytime～\""
+                            ],
+                            "_original": "\\SE[1]「嬉しいな～、またいつでも来てよ～」"
                         },
                         {
                             "code": 101,
@@ -2502,8 +2507,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（ここなら気が楽になれそうだな）"
-                            ]
+                                "\\SE[1](I feel like I could actually relax here.)"
+                            ],
+                            "_original": "\\SE[1]（ここなら気が楽になれそうだな）"
                         },
                         {
                             "code": 101,
@@ -2513,15 +2519,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「何か飲む～？」"
-                            ]
+                                "\\SE[1]\"Want something to drink～?\""
+                            ],
+                            "_original": "\\SE[1]「何か飲む～？」"
                         },
                         {
                             "code": 0,
@@ -2679,15 +2687,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「今日相撲なんだって～？大変そうだね～」"
-                            ]
+                                "\\SE[1]\"I heard you've got sumo today～? Sounds rough～\""
+                            ],
+                            "_original": "\\SE[1]「今日相撲なんだって～？大変そうだね～」"
                         },
                         {
                             "code": 101,
@@ -2704,8 +2714,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「楽しめる気がしないです……」"
-                            ]
+                                "\\SE[2]\"I really don't think I'm gonna enjoy it......\""
+                            ],
+                            "_original": "\\SE[2]「楽しめる気がしないです……」"
                         },
                         {
                             "code": 101,
@@ -2715,15 +2726,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「あはは～、頑張ってよ～、終わったら来てね～」"
-                            ]
+                                "\\SE[3]\"Ahaha～, hang in there～, come by when it's over～\""
+                            ],
+                            "_original": "\\SE[3]「あはは～、頑張ってよ～、終わったら来てね～」"
                         },
                         {
                             "code": 101,
@@ -2740,8 +2753,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……行ってきます」"
-                            ]
+                                "\\SE[2]\"......I'm off, then.\""
+                            ],
+                            "_original": "\\SE[2]「……行ってきます」"
                         },
                         {
                             "code": 101,
@@ -2751,15 +2765,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「待ってるよ～」"
-                            ]
+                                "\\SE[1]\"I'll be waiting～\""
+                            ],
+                            "_original": "\\SE[1]「待ってるよ～」"
                         },
                         {
                             "code": 0,
@@ -2917,15 +2933,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「あ、お疲れ様～！相撲終わったんだね～？」"
-                            ]
+                                "\\SE[1]\"Oh, good work～! Sumo's all done, huh～?\""
+                            ],
+                            "_original": "\\SE[1]「あ、お疲れ様～！相撲終わったんだね～？」"
                         },
                         {
                             "code": 101,
@@ -2942,8 +2960,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……なんとかなりました」"
-                            ]
+                                "\\SE[2]\"......I somehow made it through.\""
+                            ],
+                            "_original": "\\SE[2]「……なんとかなりました」"
                         },
                         {
                             "code": 101,
@@ -2953,15 +2972,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「あはは～、頑張ったじゃん～」"
-                            ]
+                                "\\SE[3]\"Ahaha～, you really hung in there～\""
+                            ],
+                            "_original": "\\SE[3]「あはは～、頑張ったじゃん～」"
                         },
                         {
                             "code": 101,
@@ -2978,8 +2999,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ボロボロですけどね……」"
-                            ]
+                                "\\SE[2]\"I'm completely wrecked, though......\""
+                            ],
+                            "_original": "\\SE[2]「ボロボロですけどね……」"
                         },
                         {
                             "code": 101,
@@ -2989,15 +3011,17 @@
                                 0,
                                 0,
                                 2,
-                                "ゆめ"
-                            ]
+                                "Yume"
+                            ],
+                            "_original": "ゆめ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「またゆっくり来てね～」"
-                            ]
+                                "\\SE[1]\"Come back and relax sometime～\""
+                            ],
+                            "_original": "\\SE[1]「またゆっくり来てね～」"
                         },
                         {
                             "code": 0,

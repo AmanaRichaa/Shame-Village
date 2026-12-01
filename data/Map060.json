@@ -3184,15 +3184,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「こちらが本日のお宿でございます。ご自由にお使いください」"
-                            ]
+                                "\\SE[1]\"This will be your lodging for tonight. Please make yourself\nat home.\""
+                            ],
+                            "_original": "\\SE[1]「こちらが本日のお宿でございます。ご自由にお使いください」"
                         },
                         {
                             "code": 101,
@@ -3209,8 +3211,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うわぁ…こんな立派な宿を用意してくれてたなんて…」"
-                            ]
+                                "\\SE[2]\"Whoa... I can't believe you got such a nice place ready for\nme...\""
+                            ],
+                            "_original": "\\SE[2]「うわぁ…こんな立派な宿を用意してくれてたなんて…」"
                         },
                         {
                             "code": 101,
@@ -3220,15 +3223,17 @@
                                 0,
                                 0,
                                 2,
-                                "なつき"
-                            ]
+                                "Natsuki"
+                            ],
+                            "_original": "なつき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[14]「それでは、ごゆっくりお楽しみください」"
-                            ]
+                                "\\SE[14]\"Well then, please relax and enjoy yourself.\""
+                            ],
+                            "_original": "\\SE[14]「それでは、ごゆっくりお楽しみください」"
                         },
                         {
                             "code": 357,
@@ -3342,8 +3347,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「お楽しみ…？……まあ、いいか」"
-                            ]
+                                "\\SE[2]\"Enjoy myself...? ...Well, whatever.\""
+                            ],
+                            "_original": "\\SE[2]「お楽しみ…？……まあ、いいか」"
                         },
                         {
                             "code": 101,
@@ -3360,8 +3366,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今日は疲れてもう何も考えられないし、ゆっくり休ませてもらおう」"
-                            ]
+                                "\\SE[2]\"I'm too tired to think about anything today, so I'll just\nget some good rest.\""
+                            ],
+                            "_original": "\\SE[2]「今日は疲れてもう何も考えられないし、ゆっくり休ませてもらおう」"
                         },
                         {
                             "code": 108,
@@ -3385,10 +3392,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "ベッドで寝る",
+                                    "destination": "Sleep in the bed",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "ベッドで寝る"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -3582,8 +3596,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「それにしても…ふぁ…急に眠気が」"
-                            ]
+                                "\\SE[2]\"Still... *yawn*... I'm suddenly so sleepy.\""
+                            ],
+                            "_original": "\\SE[2]「それにしても…ふぁ…急に眠気が」"
                         },
                         {
                             "code": 101,
@@ -3600,8 +3615,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今日は丸1日運動しっぱなしだったからな、体もギシギシ言ってる」"
-                            ]
+                                "\\SE[2]\"I was moving around all day today, so my whole body's\ncreaking.\""
+                            ],
+                            "_original": "\\SE[2]「今日は丸1日運動しっぱなしだったからな、体もギシギシ言ってる」"
                         },
                         {
                             "code": 101,
@@ -3618,8 +3634,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「普段こんな風に体を動かす事がないし、気持ちよかったけど」"
-                            ]
+                                "\\SE[2]\"I never get to move my body like this normally, so it felt\ngood, but...\""
+                            ],
+                            "_original": "\\SE[2]「普段こんな風に体を動かす事がないし、気持ちよかったけど」"
                         },
                         {
                             "code": 101,
@@ -3636,8 +3653,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「明日はきっと全身筋肉痛だろうな」"
-                            ]
+                                "\\SE[2]\"I'm definitely gonna be sore all over tomorrow.\""
+                            ],
+                            "_original": "\\SE[2]「明日はきっと全身筋肉痛だろうな」"
                         },
                         {
                             "code": 101,
@@ -3654,8 +3672,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「早く寝ちゃおうかな、絶対に爆睡する自信がある」"
-                            ]
+                                "\\SE[2]\"Maybe I'll just go to sleep early. I'm positive I'll be out\nlike a light.\""
+                            ],
+                            "_original": "\\SE[2]「早く寝ちゃおうかな、絶対に爆睡する自信がある」"
                         },
                         {
                             "code": 101,
@@ -3672,8 +3691,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「おやすみなさい…っと…」"
-                            ]
+                                "\\SE[2]\"Good night... there we go...\""
+                            ],
+                            "_original": "\\SE[2]「おやすみなさい…っと…」"
                         },
                         {
                             "code": 357,
@@ -3995,8 +4015,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…さん…おに…さん…」"
-                            ]
+                                "\"...ster... Mis...ter...\""
+                            ],
+                            "_original": "「…さん…おに…さん…」"
                         },
                         {
                             "code": 357,
@@ -4096,8 +4117,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ん…んん…？なんだか呼ぶ声が聞こえるような…？」"
-                            ]
+                                "\\SE[2]\"Mm... mmn...? I feel like I can hear someone calling\nme...?\""
+                            ],
+                            "_original": "\\SE[2]「ん…んん…？なんだか呼ぶ声が聞こえるような…？」"
                         },
                         {
                             "code": 357,
@@ -4190,15 +4212,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「お兄さん、こんばんは」"
-                            ]
+                                "\\SE[1]\"Good evening, Mister.\""
+                            ],
+                            "_original": "\\SE[1]「お兄さん、こんばんは」"
                         },
                         {
                             "code": 101,
@@ -4215,8 +4239,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「え…あ、えぇ！？ことねちゃん！？こ、これってっ夢！？」"
-                            ]
+                                "\\SE[2]\"Huh... ah, whaaat!? Kotone-chan!? I-Is this a dream!?\""
+                            ],
+                            "_original": "\\SE[2]「え…あ、えぇ！？ことねちゃん！？こ、これってっ夢！？」"
                         },
                         {
                             "code": 101,
@@ -4226,15 +4251,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「くすくす、夢なんかじゃないよ」"
-                            ]
+                                "\\SE[2]\"Kusu kusu, it's not a dream.\""
+                            ],
+                            "_original": "\\SE[2]「くすくす、夢なんかじゃないよ」"
                         },
                         {
                             "code": 101,
@@ -4244,69 +4271,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「お兄さんの事、起こしちゃった♪」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「ど、どうしてことねちゃんがこんな所に…！？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「今日はお兄さん、すっごく頑張ってたよね」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「村の神技にも参加してくれて、皆を盛り上げてくれてすっごく嬉しかったよ」"
-                            ]
+                                "\\SE[2]\"I woke you up, Mister♪\""
+                            ],
+                            "_original": "\\SE[2]「お兄さんの事、起こしちゃった♪」"
                         },
                         {
                             "code": 101,
@@ -4323,8 +4298,49 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、あはは…俺はそんな…当然の事をしただけっていうか…」"
-                            ]
+                                "\\SE[2]\"W-Why are you here, Kotone-chan...!?\""
+                            ],
+                            "_original": "\\SE[2]「ど、どうしてことねちゃんがこんな所に…！？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"You worked super hard today, didn't you, Mister?\""
+                            ],
+                            "_original": "\\SE[1]「今日はお兄さん、すっごく頑張ってたよね」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"You even joined the village's Sacred Games and got everyone\nso excited. It made me super happy.\""
+                            ],
+                            "_original": "\\SE[2]「村の神技にも参加してくれて、皆を盛り上げてくれてすっごく嬉しかったよ」"
                         },
                         {
                             "code": 101,
@@ -4341,8 +4357,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](この前も思ったけど…ことねちゃん、なんだかたまに深い闇を感じる目つきになる時があるな…)"
-                            ]
+                                "\\SE[2]\"Ah, ahaha... I didn't really... I just did what anyone\nwould, you know...\""
+                            ],
+                            "_original": "\\SE[2]「あ、あはは…俺はそんな…当然の事をしただけっていうか…」"
                         },
                         {
                             "code": 101,
@@ -4359,8 +4376,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](何か俺には計り知れないものを抱えてるのか…？)"
-                            ]
+                                "\\SE[1](I thought so last time too... but sometimes Kotone-chan\ngets this look in her eyes, like there's some deep darkness\nin them...)"
+                            ],
+                            "_original": "\\SE[1](この前も思ったけど…ことねちゃん、なんだかたまに深い闇を感じる目つきになる時があるな…)"
                         },
                         {
                             "code": 101,
@@ -4377,8 +4395,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「で、でもことねちゃん、一体ここで何を…」"
-                            ]
+                                "\\SE[1](Is she carrying something I can't even begin to\nimagine...?)"
+                            ],
+                            "_original": "\\SE[1](何か俺には計り知れないものを抱えてるのか…？)"
                         },
                         {
                             "code": 101,
@@ -4388,15 +4407,36 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「頑張った子には…ご褒美あげなくちゃね？」"
-                            ]
+                                "\\SE[2]\"B-But Kotone-chan, what are you doing here...?\""
+                            ],
+                            "_original": "\\SE[2]「で、でもことねちゃん、一体ここで何を…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Someone who worked so hard... deserves a reward, right?\""
+                            ],
+                            "_original": "\\SE[1]「頑張った子には…ご褒美あげなくちゃね？」"
                         },
                         {
                             "code": 357,
@@ -4498,8 +4538,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ご褒美って…うわっ！」"
-                            ]
+                                "\"A reward...? Whoa!\""
+                            ],
+                            "_original": "「ご褒美って…うわっ！」"
                         },
                         {
                             "code": 357,
@@ -4528,15 +4569,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お兄さん、一生懸命頑張ってたから、こうやってお膝で挟んであげるね？」"
-                            ]
+                                "\"You worked so hard, Mister, so I'll squeeze you between my\nknees like this, okay?\""
+                            ],
+                            "_original": "「お兄さん、一生懸命頑張ってたから、こうやってお膝で挟んであげるね？」"
                         },
                         {
                             "code": 231,
@@ -4562,15 +4605,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「セックスはまだダメだけど、こういうのも気持ちいいでしょ」"
-                            ]
+                                "\"Sex isn't allowed yet, but this feels good too, right?\""
+                            ],
+                            "_original": "「セックスはまだダメだけど、こういうのも気持ちいいでしょ」"
                         },
                         {
                             "code": 101,
@@ -4587,8 +4632,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「何これ…初めての感覚だよ…」"
-                            ]
+                                "\"What is this... I've never felt anything like it...\""
+                            ],
+                            "_original": "「何これ…初めての感覚だよ…」"
                         },
                         {
                             "code": 101,
@@ -4605,8 +4651,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「膝の圧迫感が手よりも強くて…気持ちいい…っ」"
-                            ]
+                                "\"The pressure from her knees is stronger than a hand... it\nfeels so good...!\""
+                            ],
+                            "_original": "「膝の圧迫感が手よりも強くて…気持ちいい…っ」"
                         },
                         {
                             "code": 101,
@@ -4623,8 +4670,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(ことねちゃん、まさかこんなサービスしてくれるなんて)"
-                            ]
+                                "(I never thought Kotone-chan would do something like this\nfor me.)"
+                            ],
+                            "_original": "(ことねちゃん、まさかこんなサービスしてくれるなんて)"
                         },
                         {
                             "code": 231,
@@ -4657,8 +4705,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(甘い匂い…花の香りかな？こんな近くでことねちゃんの匂い嗅ぐだけで…興奮してくる)"
-                            ]
+                                "(A sweet smell... flowers, maybe? Just smelling Kotone-chan\nthis close is... getting me worked up.)"
+                            ],
+                            "_original": "(甘い匂い…花の香りかな？こんな近くでことねちゃんの匂い嗅ぐだけで…興奮してくる)"
                         },
                         {
                             "code": 101,
@@ -4668,15 +4717,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あは、もうお兄さん、とろけた顔になっちゃってるよ？」"
-                            ]
+                                "\"Aha, Mister, your face is already all melty, you know?\""
+                            ],
+                            "_original": "「あは、もうお兄さん、とろけた顔になっちゃってるよ？」"
                         },
                         {
                             "code": 231,
@@ -4709,8 +4760,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ、だって…ことねちゃんの体、柔らかくって」"
-                            ]
+                                "\"Kuh, well... your body's so soft, Kotone-chan...\""
+                            ],
+                            "_original": "「くぅ、だって…ことねちゃんの体、柔らかくって」"
                         },
                         {
                             "code": 101,
@@ -4720,15 +4772,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ、こうやってぴったりくっつくのって安心するね」"
-                            ]
+                                "\"Fufu, snuggling up close like this is so comforting.\""
+                            ],
+                            "_original": "「ふふ、こうやってぴったりくっつくのって安心するね」"
                         },
                         {
                             "code": 231,
@@ -4761,8 +4815,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う、うん…でもどうしてことねちゃん、こんな事知ってるの…？」"
-                            ]
+                                "\"Y-Yeah... but Kotone-chan, how do you even know about stuff\nlike this...?\""
+                            ],
+                            "_original": "「う、うん…でもどうしてことねちゃん、こんな事知ってるの…？」"
                         },
                         {
                             "code": 101,
@@ -4772,15 +4827,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「どうしてかなー？お兄さんが気持ちよくなる方法はなんでも知ってるよ」"
-                            ]
+                                "\"Hmm, I wonder how～? I know every way to make you feel good,\nMister.\""
+                            ],
+                            "_original": "「どうしてかなー？お兄さんが気持ちよくなる方法はなんでも知ってるよ」"
                         },
                         {
                             "code": 101,
@@ -4790,15 +4847,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「例えばこんなのとか…」"
-                            ]
+                                "\"Like this, for example...\""
+                            ],
+                            "_original": "「例えばこんなのとか…」"
                         },
                         {
                             "code": 231,
@@ -4831,8 +4890,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うっ！？それ…乳首…ヤバいってば…」"
-                            ]
+                                "\"Ugh!? That's... my nipples... that's too much...\""
+                            ],
+                            "_original": "「うっ！？それ…乳首…ヤバいってば…」"
                         },
                         {
                             "code": 101,
@@ -4842,15 +4902,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あーあー、甘い声出ちゃってるよぉ？」"
-                            ]
+                                "\"Aww, look at you, making such sweet noises～?\""
+                            ],
+                            "_original": "「あーあー、甘い声出ちゃってるよぉ？」"
                         },
                         {
                             "code": 101,
@@ -4860,15 +4922,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お兄さん、ホント乳首弱いんだね」"
-                            ]
+                                "\"Your nipples really are weak, huh, Mister?\""
+                            ],
+                            "_original": "「お兄さん、ホント乳首弱いんだね」"
                         },
                         {
                             "code": 231,
@@ -4913,8 +4977,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ん…ことねちゃん、上手すぎるってば…」"
-                            ]
+                                "\"Nn... Kotone-chan, you're way too good at this...\""
+                            ],
+                            "_original": "「ん…ことねちゃん、上手すぎるってば…」"
                         },
                         {
                             "code": 101,
@@ -4924,15 +4989,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「おちんちんだけじゃなくて乳首まで硬くしちゃって」"
-                            ]
+                                "\"Not just your willy, you got your nipples all hard too.\""
+                            ],
+                            "_original": "「おちんちんだけじゃなくて乳首まで硬くしちゃって」"
                         },
                         {
                             "code": 231,
@@ -4970,15 +5037,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほらほら、膝にもっと力入れてあげる」"
-                            ]
+                                "\"Come on, come on, I'll squeeze my knees even harder.\""
+                            ],
+                            "_original": "「ほらほら、膝にもっと力入れてあげる」"
                         },
                         {
                             "code": 101,
@@ -4995,8 +5064,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぁっ…みちみちって音がするくらい強く締めあげられてる…」"
-                            ]
+                                "\"Kuah...! She's clamping down so hard I can hear it\ncreak...\""
+                            ],
+                            "_original": "「くぁっ…みちみちって音がするくらい強く締めあげられてる…」"
                         },
                         {
                             "code": 101,
@@ -5006,15 +5076,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「乳首かりかり…甘い刺激で気持ちよくなってね？」"
-                            ]
+                                "\"Scritch-scratch on your nipples... feel good from the sweet\ntingles, okay?\""
+                            ],
+                            "_original": "「乳首かりかり…甘い刺激で気持ちよくなってね？」"
                         },
                         {
                             "code": 101,
@@ -5024,15 +5096,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「これはご褒美なんだから、心配しないで思いっきり気持ちよくなっていいんだよ」"
-                            ]
+                                "\"This is a reward, so don't worry. You can feel as good as\nyou want.\""
+                            ],
+                            "_original": "「これはご褒美なんだから、心配しないで思いっきり気持ちよくなっていいんだよ」"
                         },
                         {
                             "code": 101,
@@ -5049,8 +5123,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ありがと…へぁ…」"
-                            ]
+                                "\"Thanks... heah...\""
+                            ],
+                            "_original": "「ありがと…へぁ…」"
                         },
                         {
                             "code": 231,
@@ -5088,15 +5163,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くすくす、気持ちよくなっていいって言われた途端遠慮なく声出しちゃって」"
-                            ]
+                                "\"Kusu kusu, the second I said you could feel good, you\nstarted moaning without holding back.\""
+                            ],
+                            "_original": "「くすくす、気持ちよくなっていいって言われた途端遠慮なく声出しちゃって」"
                         },
                         {
                             "code": 101,
@@ -5106,15 +5183,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ホントお兄さんって可愛いよね」"
-                            ]
+                                "\"You really are so cute, Mister.\""
+                            ],
+                            "_original": "「ホントお兄さんって可愛いよね」"
                         },
                         {
                             "code": 101,
@@ -5131,8 +5210,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(こんな年下の子にリードされて声まで出してる…)"
-                            ]
+                                "(I'm letting a girl this much younger than me take the lead,\nand I'm even moaning...)"
+                            ],
+                            "_original": "(こんな年下の子にリードされて声まで出してる…)"
                         },
                         {
                             "code": 231,
@@ -5177,8 +5257,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(情けないはずなのに…そんな事よりも膝裏でシコシコされてる気持ちよさの方が勝ってる)"
-                            ]
+                                "(It should be pathetic... but the pleasure of getting\nstroked behind her knees wins out over all that.)"
+                            ],
+                            "_original": "(情けないはずなのに…そんな事よりも膝裏でシコシコされてる気持ちよさの方が勝ってる)"
                         },
                         {
                             "code": 101,
@@ -5188,15 +5269,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ほら、もっと声出して…私にお兄さんの声聞かせて？」"
-                            ]
+                                "\"Come on, moan more... let me hear your voice, Mister?\""
+                            ],
+                            "_original": "「ほら、もっと声出して…私にお兄さんの声聞かせて？」"
                         },
                         {
                             "code": 101,
@@ -5213,8 +5296,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うん…自然に声…出ちゃうぅ…っ」"
-                            ]
+                                "\"Yeah... my voice... just keeps coming out...!\""
+                            ],
+                            "_original": "「うん…自然に声…出ちゃうぅ…っ」"
                         },
                         {
                             "code": 231,
@@ -5252,15 +5336,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「…お兄さんがずっと村にいてくれたらいいのに…」"
-                            ]
+                                "\"...I wish you'd stay in the village forever, Mister...\""
+                            ],
+                            "_original": "「…お兄さんがずっと村にいてくれたらいいのに…」"
                         },
                         {
                             "code": 101,
@@ -5277,8 +5363,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えっ？い、今何か言った…あぐっ！！」"
-                            ]
+                                "\"Huh? D-did you just say something...agh!!\""
+                            ],
+                            "_original": "「えっ？い、今何か言った…あぐっ！！」"
                         },
                         {
                             "code": 231,
@@ -5316,15 +5403,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「なんでもないよっ、もっと激しくこすってみるからね」"
-                            ]
+                                "\"It's nothing, I'll just rub it even harder for you.\""
+                            ],
+                            "_original": "「なんでもないよっ、もっと激しくこすってみるからね」"
                         },
                         {
                             "code": 101,
@@ -5341,8 +5430,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んんんっ！それ…刺激つよ…っ！」"
-                            ]
+                                "\"Nnngh! That's...too intense...!\""
+                            ],
+                            "_original": "「んんんっ！それ…刺激つよ…っ！」"
                         },
                         {
                             "code": 101,
@@ -5352,15 +5442,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もうおちんちんからエッチな汁があふれて…にちゃにちゃって音が出てる」"
-                            ]
+                                "\"Your weenie's already overflowing with naughty\njuices...it's making this squishy sound.\""
+                            ],
+                            "_original": "「もうおちんちんからエッチな汁があふれて…にちゃにちゃって音が出てる」"
                         },
                         {
                             "code": 231,
@@ -5391,15 +5483,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「乳首もぎゅってしてあげるね？」"
-                            ]
+                                "\"I'll give your nipples a squeeze too, okay?\""
+                            ],
+                            "_original": "「乳首もぎゅってしてあげるね？」"
                         },
                         {
                             "code": 101,
@@ -5416,8 +5510,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んあぁっ！それっ…その強さ…気持ちいいっ…」"
-                            ]
+                                "\"Ngaah! That...that pressure...feels so good...\""
+                            ],
+                            "_original": "「んあぁっ！それっ…その強さ…気持ちいいっ…」"
                         },
                         {
                             "code": 101,
@@ -5427,15 +5522,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「これ？これがいいの？」"
-                            ]
+                                "\"This? Is this what you like?\""
+                            ],
+                            "_original": "「これ？これがいいの？」"
                         },
                         {
                             "code": 231,
@@ -5473,15 +5570,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ならいっぱいしてあげる、おちんちんも乳首も、皆私が気持ちよくしてあげるから」"
-                            ]
+                                "\"Then I'll do it lots, your weenie and your nipples, I'll\nmake all of them feel good.\""
+                            ],
+                            "_original": "「ならいっぱいしてあげる、おちんちんも乳首も、皆私が気持ちよくしてあげるから」"
                         },
                         {
                             "code": 101,
@@ -5498,8 +5597,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くぅ…ほ、ホントにヤバい…このままされたら…」"
-                            ]
+                                "\"Guh...I-it's really bad...if you keep going like this...\""
+                            ],
+                            "_original": "「くぅ…ほ、ホントにヤバい…このままされたら…」"
                         },
                         {
                             "code": 101,
@@ -5509,15 +5609,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「されたら…なぁに？」"
-                            ]
+                                "\"If I keep going...what?\""
+                            ],
+                            "_original": "「されたら…なぁに？」"
                         },
                         {
                             "code": 101,
@@ -5534,8 +5636,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「出ちゃう…出ちゃうよぉ…」"
-                            ]
+                                "\"I'm gonna cum...I'm gonna cum...\""
+                            ],
+                            "_original": "「出ちゃう…出ちゃうよぉ…」"
                         },
                         {
                             "code": 101,
@@ -5545,15 +5648,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あは、情けない声出しちゃって」"
-                            ]
+                                "\"Ah, what a pathetic little voice you're making.\""
+                            ],
+                            "_original": "「あは、情けない声出しちゃって」"
                         },
                         {
                             "code": 231,
@@ -5591,15 +5696,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「……次の儀式、私を選んでくれたら……もっといろいろしてあげるよ♪」"
-                            ]
+                                "\"...If you pick me for the next ritual......I'll do all\nsorts of things for you♪\""
+                            ],
+                            "_original": "「……次の儀式、私を選んでくれたら……もっといろいろしてあげるよ♪」"
                         },
                         {
                             "code": 101,
@@ -5616,8 +5723,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えっ…そ、それって…」"
-                            ]
+                                "\"Huh...th-that means...\""
+                            ],
+                            "_original": "「えっ…そ、それって…」"
                         },
                         {
                             "code": 101,
@@ -5627,15 +5735,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んふふ、覚えておいてね…」"
-                            ]
+                                "\"Fufu, keep that in mind, okay...\""
+                            ],
+                            "_original": "「んふふ、覚えておいてね…」"
                         },
                         {
                             "code": 231,
@@ -5666,15 +5776,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「じゃあもっと激しくしちゃうよ、乳首も一緒にね」"
-                            ]
+                                "\"Then I'll go even harder, your nipples at the same time.\""
+                            ],
+                            "_original": "「じゃあもっと激しくしちゃうよ、乳首も一緒にね」"
                         },
                         {
                             "code": 101,
@@ -5691,8 +5803,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んあぁぁっ！くぅ…両方同時にされたら…くぅんっ！」"
-                            ]
+                                "\"Ngaaah! Guh...if you do both at once...guhn!\""
+                            ],
+                            "_original": "「んあぁぁっ！くぅ…両方同時にされたら…くぅんっ！」"
                         },
                         {
                             "code": 101,
@@ -5702,15 +5815,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「女の子みたいな声出てる～、もっとその声聞きたいな」"
-                            ]
+                                "\"You're making a voice just like a girl～, I wanna hear that\nvoice more.\""
+                            ],
+                            "_original": "「女の子みたいな声出てる～、もっとその声聞きたいな」"
                         },
                         {
                             "code": 231,
@@ -5743,8 +5858,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅっ…止まんない…喘ぎ声止まんないよぉ」"
-                            ]
+                                "\"Augh...I can't stop...my moans won't stop...\""
+                            ],
+                            "_original": "「あぅっ…止まんない…喘ぎ声止まんないよぉ」"
                         },
                         {
                             "code": 231,
@@ -5782,15 +5898,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こんな声、お姉ちゃんにも聞かせられないでしょ、私の前でだけでなら出していいよ」"
-                            ]
+                                "\"You couldn't let onee-chan hear a voice like this, right?\nYou can let it out, but only in front of me.\""
+                            ],
+                            "_original": "「こんな声、お姉ちゃんにも聞かせられないでしょ、私の前でだけでなら出していいよ」"
                         },
                         {
                             "code": 101,
@@ -5807,8 +5925,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うん…ことねちゃんの前で…だけ…」"
-                            ]
+                                "\"Yeah...only in front of...Kotone-chan...\""
+                            ],
+                            "_original": "「うん…ことねちゃんの前で…だけ…」"
                         },
                         {
                             "code": 231,
@@ -5846,15 +5965,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そう…ほらぁ、くちゅくちゅー、しこしこー♪」"
-                            ]
+                                "\"That's right...here we go, squish squish, stroke stroke♪\""
+                            ],
+                            "_original": "「そう…ほらぁ、くちゅくちゅー、しこしこー♪」"
                         },
                         {
                             "code": 101,
@@ -5871,8 +5992,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！早い…それに…乳首…撮れちゃうくらい強く引っ張られて…」"
-                            ]
+                                "\"Ah! So fast...and...my nipples...you're pulling them so\nhard you could snap a photo...\""
+                            ],
+                            "_original": "「あっ！早い…それに…乳首…撮れちゃうくらい強く引っ張られて…」"
                         },
                         {
                             "code": 101,
@@ -5889,8 +6011,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もう…出ちゃう…イきそう…っ！！」"
-                            ]
+                                "\"I'm...gonna cum...I'm close...!!\""
+                            ],
+                            "_original": "「もう…出ちゃう…イきそう…っ！！」"
                         },
                         {
                             "code": 101,
@@ -5900,15 +6023,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「えー？どうしよっかなぁ？」"
-                            ]
+                                "\"Eh? Hmm, what should I do～?\""
+                            ],
+                            "_original": "「えー？どうしよっかなぁ？」"
                         },
                         {
                             "code": 231,
@@ -5953,8 +6078,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そ、そんなっ…ことねちゃん…お願い…イきたいっ…イかせて…」"
-                            ]
+                                "\"N-no way...Kotone-chan...please...I wanna cum...let me\ncum...\""
+                            ],
+                            "_original": "「そ、そんなっ…ことねちゃん…お願い…イきたいっ…イかせて…」"
                         },
                         {
                             "code": 101,
@@ -5964,15 +6090,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「じゃあちゃんとお願いして？」"
-                            ]
+                                "\"Then ask me properly, okay?\""
+                            ],
+                            "_original": "「じゃあちゃんとお願いして？」"
                         },
                         {
                             "code": 101,
@@ -5989,8 +6117,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うんっ！ことねちゃんっ！もうイきたいですっ！イかせて…イかせて下さいっ！」"
-                            ]
+                                "\"Yeah! Kotone-chan! I really wanna cum! Let me cum...please\nlet me cum!\""
+                            ],
+                            "_original": "「うんっ！ことねちゃんっ！もうイきたいですっ！イかせて…イかせて下さいっ！」"
                         },
                         {
                             "code": 231,
@@ -6021,15 +6150,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「くすくす、もう必死だね？」"
-                            ]
+                                "\"Kusu kusu, you're so desperate already, huh?\""
+                            ],
+                            "_original": "「くすくす、もう必死だね？」"
                         },
                         {
                             "code": 231,
@@ -6067,15 +6198,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「それじゃあいいよ…いーっぱい…ぴゅっぴゅして…♡」"
-                            ]
+                                "\"Then go ahead...spurt out loooots...♡\""
+                            ],
+                            "_original": "「それじゃあいいよ…いーっぱい…ぴゅっぴゅして…♡」"
                         },
                         {
                             "code": 101,
@@ -6092,8 +6225,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あっ！んあぁっ！イく…イくイくイくっ！」"
-                            ]
+                                "\"Ah! Ngaah! Cumming...cumming, cumming, cumming!\""
+                            ],
+                            "_original": "「あっ！んあぁっ！イく…イくイくイくっ！」"
                         },
                         {
                             "code": 231,
@@ -6150,8 +6284,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ああぁぁぁ～～～っ！！」"
-                            ]
+                                "\"Aaaahhh～～～!!\""
+                            ],
+                            "_original": "「ああぁぁぁ～～～っ！！」"
                         },
                         {
                             "code": 101,
@@ -6161,15 +6296,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「わぁっ…あったかい、すっごい勢いでびゅーびゅーしちゃってるよ？」"
-                            ]
+                                "\"Waa...it's warm, you're gushing it out with so much force,\nyou know?\""
+                            ],
+                            "_original": "「わぁっ…あったかい、すっごい勢いでびゅーびゅーしちゃってるよ？」"
                         },
                         {
                             "code": 101,
@@ -6186,8 +6323,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んあぁっ！ことねちゃ…出てるっ…すごい出てるよぉ…」"
-                            ]
+                                "\"Ngaah! Kotone-cha...it's coming out...so much is coming\nout...\""
+                            ],
+                            "_original": "「んあぁっ！ことねちゃ…出てるっ…すごい出てるよぉ…」"
                         },
                         {
                             "code": 101,
@@ -6197,15 +6335,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「可愛い…お兄さん、いっぱいいっぱい出して…最後の1滴まで…」"
-                            ]
+                                "\"So cute...Mister, let out lots and lots...down to the very\nlast drop...\""
+                            ],
+                            "_original": "「可愛い…お兄さん、いっぱいいっぱい出して…最後の1滴まで…」"
                         },
                         {
                             "code": 231,
@@ -6238,8 +6378,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぁっ！くぅ…イったばっかりなのに…ずっとシコシコされて…くぅ…」"
-                            ]
+                                "\"Hah! Guh...even though I just came...you keep stroking\nme...guh...\""
+                            ],
+                            "_original": "「はぁっ！くぅ…イったばっかりなのに…ずっとシコシコされて…くぅ…」"
                         },
                         {
                             "code": 231,
@@ -6272,8 +6413,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「はぁはぁ…ことねちゃん…あ、ありがとう…」"
-                            ]
+                                "\"Hah, hah...Kotone-chan...th-thank you...\""
+                            ],
+                            "_original": "「はぁはぁ…ことねちゃん…あ、ありがとう…」"
                         },
                         {
                             "code": 231,
@@ -6299,15 +6441,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふふ、気持ちよかった？」"
-                            ]
+                                "\"Fufu, did it feel good?\""
+                            ],
+                            "_original": "「ふふ、気持ちよかった？」"
                         },
                         {
                             "code": 101,
@@ -6317,15 +6461,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ホントにいっぱい出たねー？乳首も真っ赤になっちゃった」"
-                            ]
+                                "\"You really came a lot, huh? Your nipples turned all red\ntoo.\""
+                            ],
+                            "_original": "「ホントにいっぱい出たねー？乳首も真っ赤になっちゃった」"
                         },
                         {
                             "code": 101,
@@ -6342,8 +6488,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「う、うん…気持ちよくて…まだぼーっとしちゃってる」"
-                            ]
+                                "\"Y-yeah...it felt so good...I'm still kind of dazed.\""
+                            ],
+                            "_original": "「う、うん…気持ちよくて…まだぼーっとしちゃってる」"
                         },
                         {
                             "code": 231,
@@ -6369,15 +6516,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そう言ってくれて私も嬉しいよ、ご褒美楽しんでもらえてよかった」"
-                            ]
+                                "\"I'm glad you said that, I'm happy you enjoyed your reward.\""
+                            ],
+                            "_original": "「そう言ってくれて私も嬉しいよ、ご褒美楽しんでもらえてよかった」"
                         },
                         {
                             "code": 101,
@@ -6387,15 +6536,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「村の神技、たくさん頑張ってもらえたからお礼もかねてね」"
-                            ]
+                                "\"You worked so hard on the village's Sacred Games, so this\nwas partly a thank-you.\""
+                            ],
+                            "_original": "「村の神技、たくさん頑張ってもらえたからお礼もかねてね」"
                         },
                         {
                             "code": 231,
@@ -6428,8 +6579,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あはは…そう言ってくれて俺も嬉しいよ」"
-                            ]
+                                "\"Ahaha...I'm happy you said that too.\""
+                            ],
+                            "_original": "「あはは…そう言ってくれて俺も嬉しいよ」"
                         },
                         {
                             "code": 122,
@@ -6571,15 +6723,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「…はぁ、私もちょっとだけ汗かいちゃった」"
-                            ]
+                                "\\SE[1]\"...Haa, I worked up a little sweat myself.\""
+                            ],
+                            "_original": "\\SE[1]「…はぁ、私もちょっとだけ汗かいちゃった」"
                         },
                         {
                             "code": 101,
@@ -6589,69 +6743,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「それにお兄さんの事見てるだけでなんかドキドキしちゃったよ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[4]「ホント？なんか照れちゃうね」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「本当はこのままお兄さんとくっついて寝たいんだけど」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「でもそんな事したら興奮して寝られなくなっちゃいそう」"
-                            ]
+                                "\\SE[4]\"And just watching you made my heart go all thump-thump.\""
+                            ],
+                            "_original": "\\SE[4]「それにお兄さんの事見てるだけでなんかドキドキしちゃったよ」"
                         },
                         {
                             "code": 101,
@@ -6668,8 +6770,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん、それは俺も同じ気持ちかも」"
-                            ]
+                                "\\SE[4]\"Really? That's kinda embarrassing.\""
+                            ],
+                            "_original": "\\SE[4]「ホント？なんか照れちゃうね」"
                         },
                         {
                             "code": 101,
@@ -6679,15 +6782,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「じゃあ…2人で一緒に寝るのはまた明日にしよっか」"
-                            ]
+                                "\\SE[1]\"Honestly, I'd love to cuddle up and sleep next to you like\nthis.\""
+                            ],
+                            "_original": "\\SE[1]「本当はこのままお兄さんとくっついて寝たいんだけど」"
                         },
                         {
                             "code": 101,
@@ -6697,105 +6802,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「明日…？どういうこと？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「あのね、」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「明日はいよいよ本番の儀式があるんだよ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「今まで色々やってきたでしょ？あれ全部、明日のための前座だったんだ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「この村の女神様に…お兄さんが直接ご対面できる特別な夜なんだよ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「ずっとお兄さんのためにみんなで準備してたんだよ？」"
-                            ]
+                                "\\SE[2]\"But if I did that, I think I'd get too worked up to sleep.\""
+                            ],
+                            "_original": "\\SE[2]「でもそんな事したら興奮して寝られなくなっちゃいそう」"
                         },
                         {
                             "code": 101,
@@ -6812,8 +6829,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「え…全部、前座…？」"
-                            ]
+                                "\\SE[2]\"Yeah, I might feel the same way about that.\""
+                            ],
+                            "_original": "\\SE[2]「うん、それは俺も同じ気持ちかも」"
                         },
                         {
                             "code": 101,
@@ -6823,33 +6841,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん。夜になったら神社に来てね」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「ことねも一緒にいるから…絶対来てね？」"
-                            ]
+                                "\\SE[1]\"So then...let's save sleeping together for another day,\nokay?\""
+                            ],
+                            "_original": "\\SE[1]「じゃあ…2人で一緒に寝るのはまた明日にしよっか」"
                         },
                         {
                             "code": 101,
@@ -6866,8 +6868,109 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「う、うん…」"
-                            ]
+                                "\\SE[2]\"Tomorrow...? What do you mean?\""
+                            ],
+                            "_original": "\\SE[2]「明日…？どういうこと？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Well, you see,\""
+                            ],
+                            "_original": "\\SE[1]「あのね、」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Tomorrow's finally the real ritual.\""
+                            ],
+                            "_original": "\\SE[1]「明日はいよいよ本番の儀式があるんだよ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"We've done all sorts of things so far, right? All of that\nwas just the warm-up for tomorrow.\""
+                            ],
+                            "_original": "\\SE[2]「今まで色々やってきたでしょ？あれ全部、明日のための前座だったんだ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"It's a special night when you get to meet this village's\nGoddess... face to face, Mister.\""
+                            ],
+                            "_original": "\\SE[1]「この村の女神様に…お兄さんが直接ご対面できる特別な夜なんだよ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Everyone's been preparing for you this whole time, you\nknow?\""
+                            ],
+                            "_original": "\\SE[1]「ずっとお兄さんのためにみんなで準備してたんだよ？」"
                         },
                         {
                             "code": 101,
@@ -6884,8 +6987,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（全部、前座…女神様に、直接会う）"
-                            ]
+                                "\\SE[2]\"Huh... all of it was a warm-up...?\""
+                            ],
+                            "_original": "\\SE[2]「え…全部、前座…？」"
                         },
                         {
                             "code": 101,
@@ -6895,15 +6999,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「そして…お昼にはことねのところに来てほしいな、なんて。"
-                            ]
+                                "\\SE[2]\"Yep. Come to the shrine once night falls, okay?\""
+                            ],
+                            "_original": "\\SE[2]「うん。夜になったら神社に来てね」"
                         },
                         {
                             "code": 101,
@@ -6913,51 +7019,17 @@
                                 0,
                                 0,
                                 2,
-                                "\\N[1]"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ん？今なんて言ったの？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「ううん、なんでもない」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "ことね"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[1]「それじゃ、私は家に帰るね」"
-                            ]
+                                "\\SE[1]\"Kotone will be there with you too... so you have to come,\nokay?\""
+                            ],
+                            "_original": "\\SE[1]「ことねも一緒にいるから…絶対来てね？」"
                         },
                         {
                             "code": 101,
@@ -6974,8 +7046,126 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「「う、うん、それじゃあ、気を付けてね」」"
+                                "\\SE[2]\"O-Okay...\""
+                            ],
+                            "_original": "\\SE[2]「う、うん…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1](All of it, a warm-up... Meeting the Goddess face to face.)"
+                            ],
+                            "_original": "\\SE[1]（全部、前座…女神様に、直接会う）"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"And... I'd kinda like you to come see Kotone around noon,\ntoo."
+                            ],
+                            "_original": "\\SE[4]「そして…お昼にはことねのところに来てほしいな、なんて。"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Hm? What did you just say?\""
+                            ],
+                            "_original": "\\SE[2]「ん？今なんて言ったの？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Nope, nothing.\""
+                            ],
+                            "_original": "\\SE[2]「ううん、なんでもない」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[1]\"Well then, I'm heading home.\""
+                            ],
+                            "_original": "\\SE[1]「それじゃ、私は家に帰るね」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
+                            ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"\"O-Okay, see you, then. Be careful.\"\""
+                            ],
+                            "_original": "\\SE[2]「「う、うん、それじゃあ、気を付けてね」」"
                         },
                         {
                             "code": 357,
@@ -7133,8 +7323,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…行っちゃった、本当にご褒美だったな」"
-                            ]
+                                "\\SE[2]\"...She's gone. That really was a reward.\""
+                            ],
+                            "_original": "\\SE[2]「…行っちゃった、本当にご褒美だったな」"
                         },
                         {
                             "code": 101,
@@ -7151,8 +7342,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「…明日…か、どうするのが正解なのか…」"
-                            ]
+                                "\\SE[2]\"...Tomorrow, huh. What's the right thing to do...?\""
+                            ],
+                            "_original": "\\SE[2]「…明日…か、どうするのが正解なのか…」"
                         },
                         {
                             "code": 101,
@@ -7169,8 +7361,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ダメだ、疲れちゃって何も考えられない…」"
-                            ]
+                                "\\SE[2]\"It's no use, I'm too tired to think about anything...\""
+                            ],
+                            "_original": "\\SE[2]「ダメだ、疲れちゃって何も考えられない…」"
                         },
                         {
                             "code": 101,
@@ -7187,8 +7380,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今日はこのまま寝てしまおう」"
-                            ]
+                                "\\SE[2]\"I'll just go to sleep for today.\""
+                            ],
+                            "_original": "\\SE[2]「今日はこのまま寝てしまおう」"
                         },
                         {
                             "code": 357,
@@ -7236,21 +7430,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ここまでの進行をセーブしますか？"
-                            ]
+                                "Save your progress so far?"
+                            ],
+                            "_original": "ここまでの進行をセーブしますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "ここまでの進行をセーブする",
-                                    "ここまでの進行をセーブしない"
+                                    "Save progress so far",
+                                    "Don't save progress"
                                 ],
                                 1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "ここまでの進行をセーブする",
+                                "ここまでの進行をセーブしない"
                             ]
                         },
                         {
@@ -7438,21 +7637,26 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "ベッドで寝ますか？"
-                            ]
+                                "Sleep in the bed?"
+                            ],
+                            "_original": "ベッドで寝ますか？"
                         },
                         {
                             "code": 102,
                             "indent": 0,
                             "parameters": [
                                 [
-                                    "ベッドで寝る",
-                                    "ベッドで寝ない"
+                                    "Sleep in the bed",
+                                    "Don't sleep"
                                 ],
                                 -1,
                                 0,
                                 1,
                                 0
+                            ],
+                            "_original": [
+                                "ベッドで寝る",
+                                "ベッドで寝ない"
                             ]
                         },
                         {
@@ -7870,8 +8074,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（……これは、夢…？）"
-                            ]
+                                "\\SE[1](......Is this... a dream...?)"
+                            ],
+                            "_original": "\\SE[1]（……これは、夢…？）"
                         },
                         {
                             "code": 357,
@@ -7971,8 +8176,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「よくぞ、この日まで耐えた」"
-                            ]
+                                "\\SE[1]\"You have endured well, to this very day.\""
+                            ],
+                            "_original": "\\SE[1]「よくぞ、この日まで耐えた」"
                         },
                         {
                             "code": 101,
@@ -7989,8 +8195,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（声が聞こえる）"
-                            ]
+                                "\\SE[1](I can hear a voice.)"
+                            ],
+                            "_original": "\\SE[1]（声が聞こえる）"
                         },
                         {
                             "code": 101,
@@ -8007,8 +8214,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「……誰？」"
-                            ]
+                                "\\SE[2]\"......Who's there?\""
+                            ],
+                            "_original": "\\SE[2]「……誰？」"
                         },
                         {
                             "code": 101,
@@ -8025,8 +8233,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ずっと待っていたわ」"
-                            ]
+                                "\\SE[1]\"I have been waiting for you all this time.\""
+                            ],
+                            "_original": "\\SE[1]「ずっと待っていたわ」"
                         },
                         {
                             "code": 101,
@@ -8043,8 +8252,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「明日……何があるの」"
-                            ]
+                                "\\SE[2]\"Tomorrow...... what happens tomorrow?\""
+                            ],
+                            "_original": "\\SE[2]「明日……何があるの」"
                         },
                         {
                             "code": 101,
@@ -8061,8 +8271,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「明日の夜、儀式のために神社に来なさい」"
-                            ]
+                                "\\SE[1]\"Tomorrow night, come to the shrine for the ritual.\""
+                            ],
+                            "_original": "\\SE[1]「明日の夜、儀式のために神社に来なさい」"
                         },
                         {
                             "code": 101,
@@ -8079,8 +8290,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「明日の昼、この村の娘の中から、1人選ぶがよい」"
-                            ]
+                                "\\SE[7]\"Tomorrow at midday, choose one from among the daughters of\nthis village.\""
+                            ],
+                            "_original": "\\SE[7]「明日の昼、この村の娘の中から、1人選ぶがよい」"
                         },
                         {
                             "code": 101,
@@ -8097,8 +8309,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「その子を…お前の妻として与えよう」"
-                            ]
+                                "\\SE[1]\"That girl... I shall give to you as your wife.\""
+                            ],
+                            "_original": "\\SE[1]「その子を…お前の妻として与えよう」"
                         },
                         {
                             "code": 101,
@@ -8115,8 +8328,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]「この村で…一生を共にするための」"
-                            ]
+                                "\\SE[7]\"So that you may spend your whole life... together in this\nvillage.\""
+                            ],
+                            "_original": "\\SE[7]「この村で…一生を共にするための」"
                         },
                         {
                             "code": 101,
@@ -8133,8 +8347,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（この村の娘を…1人、選べ）"
-                            ]
+                                "\\SE[1](Choose... one of the village girls...)"
+                            ],
+                            "_original": "\\SE[1]（この村の娘を…1人、選べ）"
                         },
                         {
                             "code": 101,
@@ -8151,8 +8366,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（俺はその娘と一生を共にする…）"
-                            ]
+                                "\\SE[1](And I'll spend the rest of my life with her...)"
+                            ],
+                            "_original": "\\SE[1]（俺はその娘と一生を共にする…）"
                         },
                         {
                             "code": 101,
@@ -8169,8 +8385,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（でも……それで本当にいいのか）"
-                            ]
+                                "\\SE[1](But...... am I really okay with that?)"
+                            ],
+                            "_original": "\\SE[1]（でも……それで本当にいいのか）"
                         },
                         {
                             "code": 101,
@@ -8187,8 +8404,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]（俺は…いったいどうすれば）"
-                            ]
+                                "\\SE[1](What the hell... am I supposed to do?)"
+                            ],
+                            "_original": "\\SE[1]（俺は…いったいどうすれば）"
                         },
                         {
                             "code": 357,

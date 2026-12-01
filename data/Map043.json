@@ -3680,8 +3680,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -3977,8 +3978,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -4055,8 +4057,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -4733,22 +4736,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "現在地：村中央部　　北：神社"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左上：小屋　    　　右上：カフェ・雑貨屋"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "左下：美容院　　　　右下：公衆トイレ"
-                            ]
+                                "Current Location: Village Center North: Shrine Upper Left:\nHut Upper Right: Cafe / General Store Lower Left: Beauty\nSalon Lower Right: Public Restroom"
+                            ],
+                            "_original": "現在地：村中央部　　北：神社\n左上：小屋　    　　右上：カフェ・雑貨屋\n左下：美容院　　　　右下：公衆トイレ"
                         },
                         {
                             "code": 0,
@@ -4825,8 +4815,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -4903,8 +4894,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -4981,8 +4973,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5059,8 +5052,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5137,8 +5131,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5215,8 +5210,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5293,8 +5289,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5371,8 +5368,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5449,8 +5447,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5527,8 +5526,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5605,8 +5605,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5683,8 +5684,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -5761,8 +5763,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「今は小屋に行かないと！」"
-                            ]
+                                "\\SE[2]\"Right now, I need to get to the hut!\""
+                            ],
+                            "_original": "\\SE[2]「今は小屋に行かないと！」"
                         },
                         {
                             "code": 0,
@@ -6069,15 +6072,17 @@
                                 0,
                                 0,
                                 2,
-                                "高校生くらいの少女"
-                            ]
+                                "Girl in a Sundress"
+                            ],
+                            "_original": "高校生くらいの少女"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「着いたよ、ここが私たちの村」"
-                            ]
+                                "\\SE[2]\"We're here. This is our village.\""
+                            ],
+                            "_original": "\\SE[2]「着いたよ、ここが私たちの村」"
                         },
                         {
                             "code": 101,
@@ -6094,8 +6099,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「おお、良かった…助かった」"
-                            ]
+                                "\\SE[2]\"Oh, thank goodness... We're saved.\""
+                            ],
+                            "_original": "\\SE[2]「おお、良かった…助かった」"
                         },
                         {
                             "code": 101,
@@ -6105,15 +6111,17 @@
                                 0,
                                 0,
                                 2,
-                                "高校生くらいの少女"
-                            ]
+                                "Girl in a Sundress"
+                            ],
+                            "_original": "高校生くらいの少女"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「今からこの村の村長を呼んでくるから待っててね」"
-                            ]
+                                "\\SE[1]\"I'm gonna go get the village chief now, so wait here,\nokay?\""
+                            ],
+                            "_original": "\\SE[1]「今からこの村の村長を呼んでくるから待っててね」"
                         },
                         {
                             "code": 357,
@@ -6206,15 +6214,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん、ありがとう…そういえばあなたのお名前は？」"
-                            ]
+                                "\\SE[2]\"Okay, thank you... Oh, by the way, what's your name?\""
+                            ],
+                            "_original": "\\SE[2]「うん、ありがとう…そういえばあなたのお名前は？」"
                         },
                         {
                             "code": 357,
@@ -6307,15 +6317,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「あ、言ってなかったね。私はことねです！」"
-                            ]
+                                "\\SE[2]\"Oh, I didn't tell you, did I? I'm Kotone!\""
+                            ],
+                            "_original": "\\SE[2]「あ、言ってなかったね。私はことねです！」"
                         },
                         {
                             "code": 101,
@@ -6325,15 +6337,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「お兄さんとお姉さんのお名前は？」"
-                            ]
+                                "\\SE[1]\"What are your names, Mister and Miss?\""
+                            ],
+                            "_original": "\\SE[1]「お兄さんとお姉さんのお名前は？」"
                         },
                         {
                             "code": 101,
@@ -6350,8 +6364,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「俺が\\N[1]で、」"
-                            ]
+                                "\\SE[2]\"I'm \\N[1], and...\""
+                            ],
+                            "_original": "\\SE[2]「俺が\\N[1]で、」"
                         },
                         {
                             "code": 357,
@@ -6444,15 +6459,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「私がいおりです、よろしくねことねちゃん」"
-                            ]
+                                "\\SE[5]\"I'm Iori. Nice to meet you, Kotone-chan.\""
+                            ],
+                            "_original": "\\SE[5]「私がいおりです、よろしくねことねちゃん」"
                         },
                         {
                             "code": 357,
@@ -6545,15 +6562,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うん！よろしく！それじゃあちょっと待っててね」"
-                            ]
+                                "\\SE[2]\"Yeah! Nice to meet you! Okay, wait here just a sec!\""
+                            ],
+                            "_original": "\\SE[2]「うん！よろしく！それじゃあちょっと待っててね」"
                         },
                         {
                             "code": 357,
@@ -6857,15 +6876,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「いい子だね、ことねちゃん」"
-                            ]
+                                "\\SE[2]\"She's a sweet girl, isn't she, Kotone-chan?\""
+                            ],
+                            "_original": "\\SE[2]「いい子だね、ことねちゃん」"
                         },
                         {
                             "code": 101,
@@ -6882,8 +6903,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ああ、健気でいい子だね」"
-                            ]
+                                "\\SE[2]\"Yeah, she's a good kid. Really earnest.\""
+                            ],
+                            "_original": "\\SE[2]「ああ、健気でいい子だね」"
                         },
                         {
                             "code": 101,
@@ -6893,15 +6915,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「村長ってどんな人なんだろ」"
-                            ]
+                                "\\SE[2]\"I wonder what the village chief is like.\""
+                            ],
+                            "_original": "\\SE[2]「村長ってどんな人なんだろ」"
                         },
                         {
                             "code": 101,
@@ -6918,8 +6942,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「まあ村長っていうくらいだからお爺さん？なんじゃない」"
-                            ]
+                                "\\SE[2]\"Well, if they're the chief, probably some old man? Don't\nyou think?\""
+                            ],
+                            "_original": "\\SE[2]「まあ村長っていうくらいだからお爺さん？なんじゃない」"
                         },
                         {
                             "code": 101,
@@ -6929,15 +6954,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「確かに、優しい人だといいね」"
-                            ]
+                                "\\SE[5]\"True. I hope he's a nice person.\""
+                            ],
+                            "_original": "\\SE[5]「確かに、優しい人だといいね」"
                         },
                         {
                             "code": 357,
@@ -7454,15 +7481,17 @@
                                 0,
                                 0,
                                 2,
-                                "ことね"
-                            ]
+                                "Kotone"
+                            ],
+                            "_original": "ことね"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「お待たせ～！村長連れてきました！」"
-                            ]
+                                "\\SE[2]\"Sorry for the wait～! I brought the village chief!\""
+                            ],
+                            "_original": "\\SE[2]「お待たせ～！村長連れてきました！」"
                         },
                         {
                             "code": 357,
@@ -7555,15 +7584,17 @@
                                 0,
                                 0,
                                 2,
-                                "村長"
-                            ]
+                                "Village Chief"
+                            ],
+                            "_original": "村長"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「やあ、君たちか、事故に遭ったカップルっていうのは」"
-                            ]
+                                "\\SE[1]\"Hey there. So you two are the couple who got into the\naccident.\""
+                            ],
+                            "_original": "\\SE[1]「やあ、君たちか、事故に遭ったカップルっていうのは」"
                         },
                         {
                             "code": 357,
@@ -7656,15 +7687,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「こんにちは、…というかカップルじゃないです！」"
-                            ]
+                                "\\SE[1]\"Hello... and, um, we're not a couple!\""
+                            ],
+                            "_original": "\\SE[1]「こんにちは、…というかカップルじゃないです！」"
                         },
                         {
                             "code": 101,
@@ -7681,8 +7714,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「こんにちは」"
-                            ]
+                                "\\SE[2]\"Hello.\""
+                            ],
+                            "_original": "\\SE[2]「こんにちは」"
                         },
                         {
                             "code": 357,
@@ -7775,15 +7809,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]「はは、冗談冗談。私は村長のなぎ、よろしくな」"
-                            ]
+                                "\\SE[11]\"Haha, just kidding, just kidding. I'm Nagi, the village\nchief. Nice to meet you.\""
+                            ],
+                            "_original": "\\SE[11]「はは、冗談冗談。私は村長のなぎ、よろしくな」"
                         },
                         {
                             "code": 101,
@@ -7800,8 +7836,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「よろしくお願いします」"
-                            ]
+                                "\\SE[2]\"Nice to meet you.\""
+                            ],
+                            "_original": "\\SE[2]「よろしくお願いします」"
                         },
                         {
                             "code": 357,
@@ -7894,15 +7931,17 @@
                                 0,
                                 0,
                                 2,
-                                "いおり"
-                            ]
+                                "Iori"
+                            ],
+                            "_original": "いおり"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「よろしくお願いいたします」"
-                            ]
+                                "\\SE[2]\"It's a pleasure to meet you.\""
+                            ],
+                            "_original": "\\SE[2]「よろしくお願いいたします」"
                         },
                         {
                             "code": 357,
@@ -7995,15 +8034,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ああ、そんなにかしこまらなくて大丈夫、君たちとそんなに年も離れてないし」"
-                            ]
+                                "\\SE[1]\"Ah, no need to be so formal. I'm not that much older than\nyou two.\""
+                            ],
+                            "_original": "\\SE[1]「ああ、そんなにかしこまらなくて大丈夫、君たちとそんなに年も離れてないし」"
                         },
                         {
                             "code": 101,
@@ -8013,15 +8054,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「早速だが、小屋に案内しよう、着いてきてくれ」"
-                            ]
+                                "\\SE[4]\"Let's get right to it. I'll show you to the cabin. Follow\nme.\""
+                            ],
+                            "_original": "\\SE[4]「早速だが、小屋に案内しよう、着いてきてくれ」"
                         },
                         {
                             "code": 357,
@@ -8531,10 +8574,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "村長についていく",
+                                    "destination": "Follow the Village Chief",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "村長についていく"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,
@@ -8790,15 +8840,17 @@
                                 0,
                                 0,
                                 2,
-                                "なぎ"
-                            ]
+                                "Nagi"
+                            ],
+                            "_original": "なぎ"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]「ここだ、入ってくれ」"
-                            ]
+                                "\\SE[1]\"This is the place. Come on in.\""
+                            ],
+                            "_original": "\\SE[1]「ここだ、入ってくれ」"
                         },
                         {
                             "code": 357,

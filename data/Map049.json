@@ -1406,8 +1406,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「やること終わらせなきゃ…」"
-                            ]
+                                "\\SE[2]\"I've gotta finish what I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「やること終わらせなきゃ…」"
                         },
                         {
                             "code": 205,
@@ -1617,8 +1618,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「やること終わらせなきゃ…」"
-                            ]
+                                "\\SE[2]\"I've gotta finish what I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「やること終わらせなきゃ…」"
                         },
                         {
                             "code": 205,
@@ -1828,8 +1830,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「やること終わらせなきゃ…」"
-                            ]
+                                "\\SE[2]\"I've gotta finish what I need to do...\""
+                            ],
+                            "_original": "\\SE[2]「やること終わらせなきゃ…」"
                         },
                         {
                             "code": 205,
@@ -2269,15 +2272,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ども～っす！お兄さんが相撲に出る人ですよね？」"
-                            ]
+                                "\\SE[2]\"Heyyy～! You're the guy entering the sumo match, right,\nMister?\""
+                            ],
+                            "_original": "\\SE[2]「ども～っす！お兄さんが相撲に出る人ですよね？」"
                         },
                         {
                             "code": 101,
@@ -2294,8 +2299,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「うわ！びっくりした、あ…君が俺の準備を手伝ってくれる…」"
-                            ]
+                                "\\SE[2]\"Whoa! You startled me. Ah... so you're the one helping me\nget ready...\""
+                            ],
+                            "_original": "\\SE[2]「うわ！びっくりした、あ…君が俺の準備を手伝ってくれる…」"
                         },
                         {
                             "code": 101,
@@ -2305,33 +2311,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「そ！りんって言います！よろしくお願いしまっす！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「う、うん、よろしくね」"
-                            ]
+                                "\\SE[5]\"Yep! I'm Rin! Nice to meetcha!\""
+                            ],
+                            "_original": "\\SE[5]「そ！りんって言います！よろしくお願いしまっす！」"
                         },
                         {
                             "code": 101,
@@ -2348,26 +2338,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](なんだか元気いっぱいって感じの子だな、この村じゃ初めて会うタイプの子だ)"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "りん"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3]「そんじゃ～時間もないんで…さくっと脱いじゃいますかｗ」"
-                            ]
+                                "\\SE[2]\"Y-Yeah, nice to meet you.\""
+                            ],
+                            "_original": "\\SE[2]「う、うん、よろしくね」"
                         },
                         {
                             "code": 101,
@@ -2384,8 +2357,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「え、い、今？」"
-                            ]
+                                "\\SE[1](She seems really energetic. She's not like anyone else I've\nmet in this village.)"
+                            ],
+                            "_original": "\\SE[1](なんだか元気いっぱいって感じの子だな、この村じゃ初めて会うタイプの子だ)"
                         },
                         {
                             "code": 101,
@@ -2395,33 +2369,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「そ、今以外いつ脱ぐんすか？てか脱がないとまわしつけらんないし」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "りん"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3]「さ～さ～さっさと脱いでください～」"
-                            ]
+                                "\\SE[3]\"Okay～ we're short on time, so... let's just whip those\nclothes off real quick lol\""
+                            ],
+                            "_original": "\\SE[3]「そんじゃ～時間もないんで…さくっと脱いじゃいますかｗ」"
                         },
                         {
                             "code": 101,
@@ -2438,8 +2396,68 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[4]「う、うわっ！ちょっと待って…自分で脱ぐから！」"
+                                "\\SE[4]\"Huh? N-Now?\""
+                            ],
+                            "_original": "\\SE[4]「え、い、今？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Yeah, now. When else would you strip? Besides, I can't put\nthe mawashi on you if you don't.\""
+                            ],
+                            "_original": "\\SE[2]「そ、今以外いつ脱ぐんすか？てか脱がないとまわしつけらんないし」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3]\"C'mon, c'mon～ hurry up and strip～\""
+                            ],
+                            "_original": "\\SE[3]「さ～さ～さっさと脱いでください～」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[4]\"W-Whoa! Wait a sec... I'll take them off myself!\""
+                            ],
+                            "_original": "\\SE[4]「う、うわっ！ちょっと待って…自分で脱ぐから！」"
                         },
                         {
                             "code": 357,
@@ -2626,15 +2644,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「ふ～ん…ｗ」"
-                            ]
+                                "\\SE[3]\"Hmm～... lol\""
+                            ],
+                            "_original": "\\SE[3]「ふ～ん…ｗ」"
                         },
                         {
                             "code": 101,
@@ -2651,8 +2671,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7](うぅ…ジロジロ見られて恥ずかしい…こんな年下の子に…全部脱がされてしまった)"
-                            ]
+                                "\\SE[7](Ugh... she's staring right at me, it's so embarrassing... A\ngirl this much younger than me... stripped me of\neverything.)"
+                            ],
+                            "_original": "\\SE[7](うぅ…ジロジロ見られて恥ずかしい…こんな年下の子に…全部脱がされてしまった)"
                         },
                         {
                             "code": 101,
@@ -2662,51 +2683,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「あははｗマジで全裸だしｗ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[8]「だ、だってりんちゃんが脱げって…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "りん"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3]「しかも私に力負けしてたっすよ～？女の子に抵抗できないとか…ざっこｗ」"
-                            ]
+                                "\\SE[5]\"Ahaha lol You're seriously butt naked lol\""
+                            ],
+                            "_original": "\\SE[5]「あははｗマジで全裸だしｗ」"
                         },
                         {
                             "code": 101,
@@ -2723,8 +2710,29 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5](な、なんだよこの子…失礼な事ばっかり言ってくるな…)"
-                            ]
+                                "\\SE[8]\"W-Well, you told me to strip, Rin-chan...\""
+                            ],
+                            "_original": "\\SE[8]「だ、だってりんちゃんが脱げって…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3]\"And you couldn't even beat me in strength, huh～? Can't even\nresist a girl... what a loser lol\""
+                            ],
+                            "_original": "\\SE[3]「しかも私に力負けしてたっすよ～？女の子に抵抗できないとか…ざっこｗ」"
                         },
                         {
                             "code": 101,
@@ -2741,8 +2749,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[6]「は、早くまわしをつけてほしいな、時間もないみたいだし」"
-                            ]
+                                "\\SE[5](W-What's with this girl...? She keeps saying such rude\nthings...)"
+                            ],
+                            "_original": "\\SE[5](な、なんだよこの子…失礼な事ばっかり言ってくるな…)"
                         },
                         {
                             "code": 101,
@@ -2752,15 +2761,36 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「はいはい、分かりましたよ～ｗ」"
-                            ]
+                                "\\SE[6]\"I-I'd like you to put the mawashi on me already. Seems like\nwe're short on time.\""
+                            ],
+                            "_original": "\\SE[6]「は、早くまわしをつけてほしいな、時間もないみたいだし」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"Yeah, yeah, got it～ lol\""
+                            ],
+                            "_original": "\\SE[5]「はいはい、分かりましたよ～ｗ」"
                         },
                         {
                             "code": 357,
@@ -2855,15 +2885,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「じゃあまわしをつけますね～」"
-                            ]
+                                "\"Okay, let's get this mawashi on you～\""
+                            ],
+                            "_original": "「じゃあまわしをつけますね～」"
                         },
                         {
                             "code": 101,
@@ -2873,15 +2905,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「村の伝統神技の相撲なんでちゃんとした着け方しないと脱げちゃいますから」"
-                            ]
+                                "\"Sumo's the village's traditional sacred rite, so if I don't\nput it on properly, it'll slip right off.\""
+                            ],
+                            "_original": "「村の伝統神技の相撲なんでちゃんとした着け方しないと脱げちゃいますから」"
                         },
                         {
                             "code": 231,
@@ -2907,15 +2941,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「てか…もうちょっと堂々と立ってもらえません？ｗ」"
-                            ]
+                                "\"Also... could you stand up a little more confidently? lol\""
+                            ],
+                            "_original": "「てか…もうちょっと堂々と立ってもらえません？ｗ」"
                         },
                         {
                             "code": 101,
@@ -2925,15 +2961,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「中腰でへこつかせて情けなさすぎｗ」"
-                            ]
+                                "\"Hunching over and wiggling like that is way too pathetic\nlol\""
+                            ],
+                            "_original": "「中腰でへこつかせて情けなさすぎｗ」"
                         },
                         {
                             "code": 357,
@@ -2969,8 +3007,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「うぅ…だって…」"
-                            ]
+                                "\"Ugh... but...\""
+                            ],
+                            "_original": "「うぅ…だって…」"
                         },
                         {
                             "code": 231,
@@ -2996,15 +3035,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「いいからしゃきっと立てってｗうわ！お兄さん、ちんこちっちゃくなってません！？」"
-                            ]
+                                "\"Just stand up straight already lol Whoa! Mister, did your\ndick just shrink!?\""
+                            ],
+                            "_original": "「いいからしゃきっと立てってｗうわ！お兄さん、ちんこちっちゃくなってません！？」"
                         },
                         {
                             "code": 101,
@@ -3021,8 +3062,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だ、だって…」"
-                            ]
+                                "\"W-Well...\""
+                            ],
+                            "_original": "「だ、だって…」"
                         },
                         {
                             "code": 231,
@@ -3048,15 +3090,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「普通嘘でも立たせるもんっすよ！？ｗこんなちっちゃいちんこでよく相撲取ろうと思いましたねｗ」"
-                            ]
+                                "\"Normally a guy would at least fake getting it up, y'know!?\nlol Can't believe you thought you could do sumo with a dick\nthis tiny lol\""
+                            ],
+                            "_original": "「普通嘘でも立たせるもんっすよ！？ｗこんなちっちゃいちんこでよく相撲取ろうと思いましたねｗ」"
                         },
                         {
                             "code": 101,
@@ -3073,8 +3117,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そ、そんな近くで見ないで…」"
-                            ]
+                                "\"D-Don't look at it from so close...\""
+                            ],
+                            "_original": "「そ、そんな近くで見ないで…」"
                         },
                         {
                             "code": 101,
@@ -3084,15 +3129,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「雑魚～雑魚ちんこ～ｗじゃあちっちゃいちんこが見えないようにしっかりまわしつけますねｗ」"
-                            ]
+                                "\"Loser～ Loser dick～ lol Okay, I'll wrap the mawashi on nice\nand tight so nobody can see your tiny dick lol\""
+                            ],
+                            "_original": "「雑魚～雑魚ちんこ～ｗじゃあちっちゃいちんこが見えないようにしっかりまわしつけますねｗ」"
                         },
                         {
                             "code": 101,
@@ -3109,8 +3156,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そんな事言わないで…」"
-                            ]
+                                "\"Don't say stuff like that...\""
+                            ],
+                            "_original": "「そんな事言わないで…」"
                         },
                         {
                             "code": 231,
@@ -3136,15 +3184,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こうやって、まわしをくるっと回して…」"
-                            ]
+                                "\"Like this, you wrap the mawashi around...\""
+                            ],
+                            "_original": "「こうやって、まわしをくるっと回して…」"
                         },
                         {
                             "code": 231,
@@ -3170,15 +3220,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あら、ちんこがちっちゃいからスムーズにつけられましたねｗ」"
-                            ]
+                                "\"Oh my, your dick's so tiny it went on super smoothly lol\""
+                            ],
+                            "_original": "「あら、ちんこがちっちゃいからスムーズにつけられましたねｗ」"
                         },
                         {
                             "code": 101,
@@ -3188,15 +3240,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もうちょっと抵抗あってもいいのに～ｗ」"
-                            ]
+                                "\"It could've put up a little more resistance～ lol\""
+                            ],
+                            "_original": "「もうちょっと抵抗あってもいいのに～ｗ」"
                         },
                         {
                             "code": 231,
@@ -3222,15 +3276,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「女の子みたいなクリちんこだから簡単にまわしにはいっちゃいましたよ～？ｗ」"
-                            ]
+                                "\"It's like a little girly clit-dick, so it slipped right\ninto the mawashi, y'know～? lol\""
+                            ],
+                            "_original": "「女の子みたいなクリちんこだから簡単にまわしにはいっちゃいましたよ～？ｗ」"
                         },
                         {
                             "code": 101,
@@ -3247,8 +3303,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そ、そんな事…ないから…」"
-                            ]
+                                "\"Th-That's... not true...\""
+                            ],
+                            "_original": "「そ、そんな事…ないから…」"
                         },
                         {
                             "code": 231,
@@ -3274,15 +3331,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「え～？もうちょっと大きい声出してくださいよ～ｗちんこと一緒で小さくて聞こえないっすよｗ」"
-                            ]
+                                "\"Huh～? Speak up a little more～ lol It's tiny just like your\ndick, I can't hear it lol\""
+                            ],
+                            "_original": "「え～？もうちょっと大きい声出してくださいよ～ｗちんこと一緒で小さくて聞こえないっすよｗ」"
                         },
                         {
                             "code": 101,
@@ -3299,8 +3358,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(な、なんなんだよこの子…こんな年下に言いように言われて悔しい…)"
-                            ]
+                                "(Wh-What is with this girl...? Getting pushed around like\nthis by someone so much younger... it's so frustrating...)"
+                            ],
+                            "_original": "(な、なんなんだよこの子…こんな年下に言いように言われて悔しい…)"
                         },
                         {
                             "code": 231,
@@ -3326,15 +3386,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ、涙目になってきましたね、大丈夫っすか？ｗ」"
-                            ]
+                                "\"Oh, your eyes are getting all teary. You okay? lol\""
+                            ],
+                            "_original": "「あ、涙目になってきましたね、大丈夫っすか？ｗ」"
                         },
                         {
                             "code": 101,
@@ -3344,15 +3406,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「土俵に上がる前に泣いたら皆に笑われちゃいますよｗ」"
-                            ]
+                                "\"If you cry before you even step into the ring, everyone's\ngonna laugh at you lol\""
+                            ],
+                            "_original": "「土俵に上がる前に泣いたら皆に笑われちゃいますよｗ」"
                         },
                         {
                             "code": 101,
@@ -3362,15 +3426,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ちんこ小さいって言われて泣いたって言えないじゃないっすかｗ」"
-                            ]
+                                "\"You can't exactly tell people you cried 'cause someone\ncalled your dick small lol\""
+                            ],
+                            "_original": "「ちんこ小さいって言われて泣いたって言えないじゃないっすかｗ」"
                         },
                         {
                             "code": 101,
@@ -3387,8 +3453,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「そ、そんな事ないってば…！」"
-                            ]
+                                "\"Th-That's not it, I said...!\""
+                            ],
+                            "_original": "「そ、そんな事ないってば…！」"
                         },
                         {
                             "code": 101,
@@ -3398,15 +3465,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ん～、でもなんかちょっとポジションが…」"
-                            ]
+                                "\"Hmm～, but the positioning's kinda...\""
+                            ],
+                            "_original": "「ん～、でもなんかちょっとポジションが…」"
                         },
                         {
                             "code": 231,
@@ -3432,15 +3501,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「やっぱりちょっと位置調整しちゃいますね！」"
-                            ]
+                                "\"Yeah, I'm gonna adjust it a bit!\""
+                            ],
+                            "_original": "「やっぱりちょっと位置調整しちゃいますね！」"
                         },
                         {
                             "code": 101,
@@ -3457,8 +3528,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ん”っ！？お”ほっ！？」"
-                            ]
+                                "\"Nngh!? Oho!?\""
+                            ],
+                            "_original": "「ん”っ！？お”ほっ！？」"
                         },
                         {
                             "code": 101,
@@ -3468,15 +3540,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「きゃはは！何今のｗオホ声出ちゃってるじゃないっすかｗ」"
-                            ]
+                                "\"Kyahaha! What was that? lol You totally just let out an\n'oho' moan lol\""
+                            ],
+                            "_original": "「きゃはは！何今のｗオホ声出ちゃってるじゃないっすかｗ」"
                         },
                         {
                             "code": 231,
@@ -3502,15 +3576,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「黙って調整させて下さいよ、え～と、こうかな？」"
-                            ]
+                                "\"Just keep quiet and let me adjust it. Umm, like this,\nmaybe?\""
+                            ],
+                            "_original": "「黙って調整させて下さいよ、え～と、こうかな？」"
                         },
                         {
                             "code": 101,
@@ -3527,8 +3603,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あう”っ！ち、ちょっと…いきなり触らないでぇ…！」"
-                            ]
+                                "\"Ahh! H-Hey... don't just touch it out of nowhere...!\""
+                            ],
+                            "_original": "「あう”っ！ち、ちょっと…いきなり触らないでぇ…！」"
                         },
                         {
                             "code": 101,
@@ -3538,15 +3615,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「さっきからなんすか～ｗちんポジ調整してるだけじゃないっすか～ｗ」"
-                            ]
+                                "\"What's with you this whole time～? lol I'm just adjusting\nyour dick position～ lol\""
+                            ],
+                            "_original": "「さっきからなんすか～ｗちんポジ調整してるだけじゃないっすか～ｗ」"
                         },
                         {
                             "code": 231,
@@ -3572,15 +3651,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「やっぱりうまく調整できないんでちょっとまわし、引っ張りますね～」"
-                            ]
+                                "\"I still can't get it right, so I'm gonna tug on the mawashi\na bit～\""
+                            ],
+                            "_original": "「やっぱりうまく調整できないんでちょっとまわし、引っ張りますね～」"
                         },
                         {
                             "code": 101,
@@ -3597,8 +3678,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あう”っ！ひんっ！」"
-                            ]
+                                "\"Ahh! Hiiin!\""
+                            ],
+                            "_original": "「あう”っ！ひんっ！」"
                         },
                         {
                             "code": 101,
@@ -3608,15 +3690,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「食い込んじゃってますね～、動かないでくださいよ～？」"
-                            ]
+                                "\"It's digging in real tight～ Don't move, okay～?\""
+                            ],
+                            "_original": "「食い込んじゃってますね～、動かないでくださいよ～？」"
                         },
                         {
                             "code": 231,
@@ -3642,15 +3726,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「もう1回…それっ！」"
-                            ]
+                                "\"One more time... heave!\""
+                            ],
+                            "_original": "「もう1回…それっ！」"
                         },
                         {
                             "code": 101,
@@ -3667,8 +3753,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「へぅっ！」"
-                            ]
+                                "\"Heugh!\""
+                            ],
+                            "_original": "「へぅっ！」"
                         },
                         {
                             "code": 101,
@@ -3678,15 +3765,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「何情けない声だしてんすかｗ村の伝統をオホ声で汚さないでくださいよｗ」"
-                            ]
+                                "\"What's with that pathetic noise? lol Don't go defiling the\nvillage tradition with your oho moans lol\""
+                            ],
+                            "_original": "「何情けない声だしてんすかｗ村の伝統をオホ声で汚さないでくださいよｗ」"
                         },
                         {
                             "code": 101,
@@ -3703,8 +3792,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「も、もうやめてぇ…」"
-                            ]
+                                "\"P-Please, stop already...\""
+                            ],
+                            "_original": "「も、もうやめてぇ…」"
                         },
                         {
                             "code": 231,
@@ -3730,15 +3820,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あーあー、ちんこ出てきちゃったｗ」"
-                            ]
+                                "\"Aw, man, your dick popped out lol\""
+                            ],
+                            "_original": "「あーあー、ちんこ出てきちゃったｗ」"
                         },
                         {
                             "code": 231,
@@ -3764,15 +3856,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「てかお兄さんの雑魚ちんこ、勃起しちゃってるじゃないっすかｗ」"
-                            ]
+                                "\"Wait, Mister, your loser dick's totally hard, isn't it?\nlol\""
+                            ],
+                            "_original": "「てかお兄さんの雑魚ちんこ、勃起しちゃってるじゃないっすかｗ」"
                         },
                         {
                             "code": 101,
@@ -3782,15 +3876,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「年下の女の子にまわししめられて勃起するとか恥ずかしくないっすか？」"
-                            ]
+                                "\"Getting a boner from a younger girl tying your mawashi...\naren't you embarrassed?\""
+                            ],
+                            "_original": "「年下の女の子にまわししめられて勃起するとか恥ずかしくないっすか？」"
                         },
                         {
                             "code": 101,
@@ -3807,8 +3903,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅ、ご、ごめん…」"
-                            ]
+                                "\"Ah, s-sorry...\""
+                            ],
+                            "_original": "「あぅ、ご、ごめん…」"
                         },
                         {
                             "code": 231,
@@ -3834,15 +3931,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「え？謝り方それであってます？ｗちゃんと謝る気ありますか？」"
-                            ]
+                                "\"Huh? Is that how you apologize? lol Are you even trying to\nsay sorry properly?\""
+                            ],
+                            "_original": "「え？謝り方それであってます？ｗちゃんと謝る気ありますか？」"
                         },
                         {
                             "code": 101,
@@ -3859,8 +3958,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ご、ごめん…なさい…」"
-                            ]
+                                "\"I-I'm... very sorry...\""
+                            ],
+                            "_original": "「ご、ごめん…なさい…」"
                         },
                         {
                             "code": 101,
@@ -3870,15 +3970,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ぷぷっ笑年下の子に勃起して謝ってるｗウケますねｗ」"
-                            ]
+                                "\"Pfft, haha. You're apologizing with a boner to a younger\ngirl lol That's hilarious lol\""
+                            ],
+                            "_original": "「ぷぷっ笑年下の子に勃起して謝ってるｗウケますねｗ」"
                         },
                         {
                             "code": 101,
@@ -3888,15 +3990,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「てか急いでまわしの準備しなくちゃいけない状況なのに…」"
-                            ]
+                                "\"I mean, we're supposed to be rushing to get your mawashi\nready...\""
+                            ],
+                            "_original": "「てか急いでまわしの準備しなくちゃいけない状況なのに…」"
                         },
                         {
                             "code": 231,
@@ -3922,15 +4026,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「わざと勃起させてアピってません？ｗ」"
-                            ]
+                                "\"Are you getting hard on purpose to show off? lol\""
+                            ],
+                            "_original": "「わざと勃起させてアピってません？ｗ」"
                         },
                         {
                             "code": 101,
@@ -3947,8 +4053,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ち、ちが…そんな事ないってば…」"
-                            ]
+                                "\"N-No... I told you, that's not it...\""
+                            ],
+                            "_original": "「ち、ちが…そんな事ないってば…」"
                         },
                         {
                             "code": 101,
@@ -3958,15 +4065,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「嘘だ～、雑魚ちんこ勃起させて、僕は強いんだぞ！ってアピってるみたいっすよｗ」"
-                            ]
+                                "\"Liar～ It totally looks like you're getting your loser dick\nhard to go, 'Look how strong I am!' lol\""
+                            ],
+                            "_original": "「嘘だ～、雑魚ちんこ勃起させて、僕は強いんだぞ！ってアピってるみたいっすよｗ」"
                         },
                         {
                             "code": 231,
@@ -3999,8 +4108,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(悔しいのに…ちんぽが全然落ち着かない…！)"
-                            ]
+                                "(It's so frustrating... but my cock just won't calm\ndown...!)"
+                            ],
+                            "_original": "(悔しいのに…ちんぽが全然落ち着かない…！)"
                         },
                         {
                             "code": 101,
@@ -4017,8 +4127,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(それにさっきからぐいぐいまわしが食い込んで…刺激されて…まずい事になってるよ！)"
-                            ]
+                                "(And the mawashi keeps digging in tighter and tighter...\nit's stimulating me... this is getting really bad!)"
+                            ],
+                            "_original": "(それにさっきからぐいぐいまわしが食い込んで…刺激されて…まずい事になってるよ！)"
                         },
                         {
                             "code": 101,
@@ -4028,15 +4139,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こんな勃起させちゃって～、こんなんじゃまわしに入んないんすけど～！」"
-                            ]
+                                "\"Getting this hard～ It's not gonna fit in the mawashi like\nthis～!\""
+                            ],
+                            "_original": "「こんな勃起させちゃって～、こんなんじゃまわしに入んないんすけど～！」"
                         },
                         {
                             "code": 101,
@@ -4053,8 +4166,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「だ、だって…刺激するから…」"
-                            ]
+                                "\"B-But... it's because you keep stimulating it...\""
+                            ],
+                            "_original": "「だ、だって…刺激するから…」"
                         },
                         {
                             "code": 231,
@@ -4080,15 +4194,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「え～？私のせいなんすか～？お兄さんの雑魚ちんこの節操なさを私のせいにしないで下さい～」"
-                            ]
+                                "\"Huh～? So it's my fault～? Don't blame me for your loser dick\nhaving zero self-control～\""
+                            ],
+                            "_original": "「え～？私のせいなんすか～？お兄さんの雑魚ちんこの節操なさを私のせいにしないで下さい～」"
                         },
                         {
                             "code": 101,
@@ -4105,8 +4221,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "(まずい…ホントに限界かも…これ以上刺激を受けたら…出そうだっ！)"
-                            ]
+                                "(This is bad... I might really be at my limit... if she\nstimulates me any more... I'm gonna cum!)"
+                            ],
+                            "_original": "(まずい…ホントに限界かも…これ以上刺激を受けたら…出そうだっ！)"
                         },
                         {
                             "code": 101,
@@ -4116,15 +4233,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「しかしホント図々しいちんこっすね～ｗ」"
-                            ]
+                                "\"Seriously, what a shameless dick lol\""
+                            ],
+                            "_original": "「しかしホント図々しいちんこっすね～ｗ」"
                         },
                         {
                             "code": 101,
@@ -4134,15 +4253,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「自己主張ばっかやたら強いちんこには…」"
-                            ]
+                                "\"A dick that's always so pushy about showing itself off...\""
+                            ],
+                            "_original": "「自己主張ばっかやたら強いちんこには…」"
                         },
                         {
                             "code": 101,
@@ -4152,15 +4273,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「こうやって息でも吹きかけてあげますよ～ｗ」"
-                            ]
+                                "\"gets a little puff of breath like this～ lol\""
+                            ],
+                            "_original": "「こうやって息でも吹きかけてあげますよ～ｗ」"
                         },
                         {
                             "code": 231,
@@ -4186,15 +4309,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「ふぅ～～」"
-                            ]
+                                "\"Fuuu～～\""
+                            ],
+                            "_original": "「ふぅ～～」"
                         },
                         {
                             "code": 101,
@@ -4211,8 +4336,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あ…！待ってっ！それだめっ！」"
-                            ]
+                                "\"Ah...! Wait! Not that!\""
+                            ],
+                            "_original": "「あ…！待ってっ！それだめっ！」"
                         },
                         {
                             "code": 101,
@@ -4229,8 +4355,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「甘い刺激…されたらぁ…！！」"
-                            ]
+                                "\"If you tease me that sweetly...!!\""
+                            ],
+                            "_original": "「甘い刺激…されたらぁ…！！」"
                         },
                         {
                             "code": 231,
@@ -4282,8 +4409,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「んあぁぁぁ～～～～！！」"
-                            ]
+                                "\"Nnaaaaah～～～～!!\""
+                            ],
+                            "_original": "「んあぁぁぁ～～～～！！」"
                         },
                         {
                             "code": 231,
@@ -4309,15 +4437,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「え～！？ｗマジっすか～？ｗ息吹きかけただけで出てるしｗ」"
-                            ]
+                                "\"Whaaat!? lol Seriously～? lol You came just from me blowing\non it lol\""
+                            ],
+                            "_original": "「え～！？ｗマジっすか～？ｗ息吹きかけただけで出てるしｗ」"
                         },
                         {
                             "code": 101,
@@ -4327,15 +4457,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「しかもすげ～量ｗどんだけ興奮してたんすか～？」"
-                            ]
+                                "\"And it's a crazy amount lol Just how turned on were you～?\""
+                            ],
+                            "_original": "「しかもすげ～量ｗどんだけ興奮してたんすか～？」"
                         },
                         {
                             "code": 101,
@@ -4352,8 +4484,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「あぅ…ご、ごめんな…さいぃ…」"
-                            ]
+                                "\"Ahh... I-I'm so... sorryyy...\""
+                            ],
+                            "_original": "「あぅ…ご、ごめんな…さいぃ…」"
                         },
                         {
                             "code": 101,
@@ -4363,15 +4496,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「どびゅどびゅしながら謝るとか反省の色なしｗ」"
-                            ]
+                                "\"Apologizing while you're spurting everywhere? Zero remorse\nlol\""
+                            ],
+                            "_original": "「どびゅどびゅしながら謝るとか反省の色なしｗ」"
                         },
                         {
                             "code": 101,
@@ -4381,15 +4516,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "「お兄さん、変態がすぎますってｗ」"
-                            ]
+                                "\"Mister, you're way too much of a pervert lol\""
+                            ],
+                            "_original": "「お兄さん、変態がすぎますってｗ」"
                         },
                         {
                             "code": 122,
@@ -4570,15 +4707,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「…あ～マジで笑かしてくれましたねｗどびゅどびゅお兄さんｗ」"
-                            ]
+                                "\\SE[5]\"...Ahh, you seriously cracked me up lol Mister Spurty-Spurt\nlol\""
+                            ],
+                            "_original": "\\SE[5]「…あ～マジで笑かしてくれましたねｗどびゅどびゅお兄さんｗ」"
                         },
                         {
                             "code": 101,
@@ -4595,8 +4734,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[24]「そ、そんな名前で呼ばないで…」"
-                            ]
+                                "\\SE[24]\"D-Don't call me that...\""
+                            ],
+                            "_original": "\\SE[24]「そ、そんな名前で呼ばないで…」"
                         },
                         {
                             "code": 101,
@@ -4606,15 +4746,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「まぁ射精したから少しは雑魚らしく小さくなったし、これでまわしも締めやすくなりましたね」"
-                            ]
+                                "\\SE[2]\"Well, now that you've cum, it's shrunk down a bit like the\nloser it is, so the mawashi'll be easier to tie.\""
+                            ],
+                            "_original": "\\SE[2]「まぁ射精したから少しは雑魚らしく小さくなったし、これでまわしも締めやすくなりましたね」"
                         },
                         {
                             "code": 101,
@@ -4624,69 +4766,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「こうやって…ちょっと、まわしの中で射精しないでくださいよｗ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[24]「そ、そんな事しないし…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "りん"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3]「ホントかな～？相撲取ってる最中に興奮してびゅーびゅーしちゃうんじゃないっすか？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "りん"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「そしたら村の伝統を汚した罰を受ける事になると思うっすけどｗ」"
-                            ]
+                                "\\SE[3]\"Like this... hey, don't go cumming inside the mawashi,\nokay? lol\""
+                            ],
+                            "_original": "\\SE[3]「こうやって…ちょっと、まわしの中で射精しないでくださいよｗ」"
                         },
                         {
                             "code": 101,
@@ -4703,8 +4793,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「一体何をされちゃうの…？」"
-                            ]
+                                "\\SE[24]\"I-I wouldn't do that...\""
+                            ],
+                            "_original": "\\SE[24]「そ、そんな事しないし…」"
                         },
                         {
                             "code": 101,
@@ -4714,15 +4805,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「さ～？でもお兄さん、間違いなくドＭの変態さんだから逆にそっちの方がいいんじゃないっすか？ｗ」"
-                            ]
+                                "\\SE[3]\"Reaaally～? Aren't you gonna get all worked up in the middle\nof the sumo match and go spurt-spurt?\""
+                            ],
+                            "_original": "\\SE[3]「ホントかな～？相撲取ってる最中に興奮してびゅーびゅーしちゃうんじゃないっすか？」"
                         },
                         {
                             "code": 101,
@@ -4732,105 +4825,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「むしろ罰を受けるのがご褒美になったりｗ」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "\\N[1]"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[22]「うぅ…だ、だから変態なんかじゃ…」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "りん"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「はいはい、言い訳はいいっすから！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "りん"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[5]「これでまわしの準備はＯＫっすよ！」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "りん"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[2]「あ、精子臭いからちゃんと掃除してから行ってくださいね？」"
-                            ]
-                        },
-                        {
-                            "code": 101,
-                            "indent": 0,
-                            "parameters": [
-                                "",
-                                0,
-                                0,
-                                2,
-                                "りん"
-                            ]
-                        },
-                        {
-                            "code": 401,
-                            "indent": 0,
-                            "parameters": [
-                                "\\SE[3]「皆が使う公民館、精子まみれにしてそのまま行くつもりだったっすか？」"
-                            ]
+                                "\\SE[5]\"If you do, I bet you'll get punished for defiling the\nvillage tradition lol\""
+                            ],
+                            "_original": "\\SE[5]「そしたら村の伝統を汚した罰を受ける事になると思うっすけどｗ」"
                         },
                         {
                             "code": 101,
@@ -4847,8 +4852,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[24]「そんな事ないから！ちゃ、ちゃんと掃除するよ…」"
-                            ]
+                                "\\SE[22]\"What would they even do to me...?\""
+                            ],
+                            "_original": "\\SE[22]「一体何をされちゃうの…？」"
                         },
                         {
                             "code": 101,
@@ -4858,15 +4864,37 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]「くくく…マジで恥ずかしいっすね、ＳＮＳにあげてもいいっすか？」"
-                            ]
+                                "\\SE[3]\"Who knows～? But Mister, you're definitely a super-masochist\npervert, so wouldn't that actually be better for you? lol\""
+                            ],
+                            "_original": "\\SE[3]「さ～？でもお兄さん、間違いなくドＭの変態さんだから逆にそっちの方がいいんじゃないっすか？ｗ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"Getting punished might even be a reward lol\""
+                            ],
+                            "_original": "\\SE[5]「むしろ罰を受けるのがご褒美になったりｗ」"
                         },
                         {
                             "code": 101,
@@ -4883,8 +4911,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「だ、だめだよ！流出なんてしたら人生終わっちゃう…」"
-                            ]
+                                "\\SE[22]\"Ugh... l-like I said, I'm not a pervert...\""
+                            ],
+                            "_original": "\\SE[22]「うぅ…だ、だから変態なんかじゃ…」"
                         },
                         {
                             "code": 101,
@@ -4894,15 +4923,17 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
-                            ]
+                                "Rin"
+                            ],
+                            "_original": "りん"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]「もう大分終わってると思うんすけどｗ」"
-                            ]
+                                "\\SE[2]\"Yeah, yeah, enough with the excuses!\""
+                            ],
+                            "_original": "\\SE[2]「はいはい、言い訳はいいっすから！」"
                         },
                         {
                             "code": 101,
@@ -4912,15 +4943,155 @@
                                 0,
                                 0,
                                 2,
-                                "りん"
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"There, your mawashi's all set!\""
+                            ],
+                            "_original": "\\SE[5]「これでまわしの準備はＯＫっすよ！」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Oh, and it reeks of cum, so make sure you clean up before\nyou go, 'kay?\""
+                            ],
+                            "_original": "\\SE[2]「あ、精子臭いからちゃんと掃除してから行ってくださいね？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3]\"Were you planning to leave the Community Center everyone\nuses covered in cum and just walk off?\""
+                            ],
+                            "_original": "\\SE[3]「皆が使う公民館、精子まみれにしてそのまま行くつもりだったっすか？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「そんじゃ私は役目が終わったからこれで～！頑張って下さいね～！」"
+                                "\\SE[24]\"Of course not! I-I'll clean it up properly...\""
+                            ],
+                            "_original": "\\SE[24]「そんな事ないから！ちゃ、ちゃんと掃除するよ…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[5]\"Kukuku... this is seriously embarrassing. Mind if I post it\non social media?\""
+                            ],
+                            "_original": "\\SE[5]「くくく…マジで恥ずかしいっすね、ＳＮＳにあげてもいいっすか？」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "\\N[1]"
                             ]
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[22]\"N-no way! If that leaked, my life would be over...\""
+                            ],
+                            "_original": "\\SE[22]「だ、だめだよ！流出なんてしたら人生終わっちゃう…」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[3]\"Pretty sure it's already mostly over lol\""
+                            ],
+                            "_original": "\\SE[3]「もう大分終わってると思うんすけどｗ」"
+                        },
+                        {
+                            "code": 101,
+                            "indent": 0,
+                            "parameters": [
+                                "",
+                                0,
+                                0,
+                                2,
+                                "Rin"
+                            ],
+                            "_original": "りん"
+                        },
+                        {
+                            "code": 401,
+                            "indent": 0,
+                            "parameters": [
+                                "\\SE[2]\"Welp, my job's done, so I'm outta here～! Good luck～!\""
+                            ],
+                            "_original": "\\SE[2]「そんじゃ私は役目が終わったからこれで～！頑張って下さいね～！」"
                         },
                         {
                             "code": 357,
@@ -5158,8 +5329,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「…行っちゃった…あんな子も村にはいるんだな…」"
-                            ]
+                                "\\SE[22]\"...She's gone... So there are girls like that in the\nvillage too...\""
+                            ],
+                            "_original": "\\SE[22]「…行っちゃった…あんな子も村にはいるんだな…」"
                         },
                         {
                             "code": 101,
@@ -5176,8 +5348,9 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]「…掃除したら、神社に行こう…」"
-                            ]
+                                "\\SE[22]\"...Once I've cleaned up, I'll head to the shrine...\""
+                            ],
+                            "_original": "\\SE[22]「…掃除したら、神社に行こう…」"
                         },
                         {
                             "code": 357,
@@ -5229,10 +5402,17 @@
                                 "SET_DESTINATION",
                                 "目標設定",
                                 {
-                                    "destination": "相撲を取りに北の神社へ向かう",
+                                    "destination": "Head to the north shrine for sumo wrestling.",
                                     "icon": "0"
                                 }
-                            ]
+                            ],
+                            "_original": {
+                                "parameters": {
+                                    "3": {
+                                        "destination": "相撲を取りに北の神社へ向かう"
+                                    }
+                                }
+                            }
                         },
                         {
                             "code": 657,

@@ -4039,15 +4039,17 @@
                                 0,
                                 0,
                                 2,
-                                "つばき"
-                            ]
+                                "Tsubaki"
+                            ],
+                            "_original": "つばき"
                         },
                         {
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]「ふふ、また来ておくれやす」"
-                            ]
+                                "\\SE[2]\"Fufu, do come again, won't you?\""
+                            ],
+                            "_original": "\\SE[2]「ふふ、また来ておくれやす」"
                         },
                         {
                             "code": 0,
