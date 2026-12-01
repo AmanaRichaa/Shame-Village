@@ -8489,7 +8489,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Current Location: Village Entrance Straight: Village Right:\nRiver (Mixed Hot Spring beyond)"
+                                "Current Location: Village Entrance\nStraight: Village\nRight: River (Mixed Hot Spring beyond)"
                             ],
                             "_original": "現在地：村の入口\n直進：村\n右：川（奥に混浴温泉）"
                         },
@@ -8659,7 +8659,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]\"Ah, \\N[1]-oniisan! Are you looking around the village?\""
+                                "\\SE[7]\"Ah, Mister \\N[1]! Are you looking around the village?\""
                             ],
                             "_original": "\\SE[7]「あ、\\N[1]お兄さん！村、見て回ってるの？」"
                         },

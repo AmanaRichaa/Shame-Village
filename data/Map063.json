@@ -4115,7 +4115,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]\"\"A lot happened in this weird village, and we ended up\ndating\"... or something...?\""
+                                "\\SE[2]\"'A lot happened in this weird village, and we ended up\ndating'... or something...?\""
                             ],
                             "_original": "\\SE[2]「『変な村で色々あって付き合う事になった』…とか…？」"
                         },

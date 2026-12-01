@@ -215,7 +215,7 @@
     {
         "id": 8,
         "atypeId": 3,
-        "description": "[Light Gear]Armor made of sturdy cloth.",
+        "description": "[Light Gear] Armor made of sturdy cloth.",
         "etypeId": 4,
         "traits": [
             {
@@ -884,7 +884,7 @@
     {
         "id": 30,
         "atypeId": 5,
-        "description": "[Small Shield]A small shield made of mithril.",
+        "description": "[Small Shield] A small shield made of mithril.",
         "etypeId": 2,
         "traits": [
             {
@@ -1066,7 +1066,7 @@
     {
         "id": 36,
         "atypeId": 6,
-        "description": "[Large Shield]A large shield made of mithril.",
+        "description": "[Large Shield] A large shield made of mithril.",
         "etypeId": 2,
         "traits": [
             {
@@ -1642,7 +1642,7 @@
     {
         "id": 55,
         "atypeId": 3,
-        "description": "[Light Gear]A lightweight helmet reinforced with iron plates.",
+        "description": "[Light Gear] A lightweight helmet reinforced with iron plates.",
         "etypeId": 3,
         "traits": [
             {
@@ -1704,7 +1704,7 @@
     {
         "id": 57,
         "atypeId": 3,
-        "description": "[Light Gear]A lightweight helmet reinforced with dragon scales.",
+        "description": "[Light Gear] A lightweight helmet reinforced with dragon scales.",
         "etypeId": 3,
         "traits": [
             {

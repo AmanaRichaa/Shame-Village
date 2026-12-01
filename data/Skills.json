@@ -746,7 +746,7 @@
             "type": 1,
             "variance": 20
         },
-        "description": "Deals lightning damage to one enemy and inflicts Paralysis.",
+        "description": "Deals Thunder damage to one enemy and inflicts Paralysis.",
         "effects": [
             {
                 "code": 21,
@@ -1035,7 +1035,7 @@
         "message1": "%1 unleashed %2!",
         "message2": "",
         "mpCost": 0,
-        "name": "Eye Gouge",
+        "name": "Blinding Strike",
         "note": "",
         "occasion": 1,
         "repeats": 1,

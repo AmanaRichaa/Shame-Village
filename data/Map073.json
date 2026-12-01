@@ -5872,7 +5872,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Current Location: Village Center North: Shrine Upper Left:\nHut Upper Right: Cafe / General Store Lower Left: Beauty\nSalon Lower Right: Public Restroom"
+                                "Current Location: Village Center | North: Shrine\nUpper Left: Hut | Upper Right: Cafe / General Store\nLower Left: Beauty Salon | Lower Right: Public Restroom"
                             ],
                             "_original": "現在地：村中央部　　北：神社\n左上：小屋　    　　右上：カフェ・雑貨屋\n左下：美容院　　　　右下：公衆トイレ"
                         },

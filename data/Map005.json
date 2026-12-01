@@ -4833,7 +4833,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[3]\"How 'bout a little match with nee-san to go with my\ndrink～?\""
+                                "\\SE[3]\"How 'bout a little match with big sis to go with my\ndrink～?\""
                             ],
                             "_original": "\\SE[3]「お姉さんと酒のつまみに一勝負どうだ～？」"
                         },
@@ -5049,7 +5049,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[3]\"Just shut up and follow nee-san～\""
+                                "\\SE[3]\"Just shut up and follow big sis～\""
                             ],
                             "_original": "\\SE[3]「ここは黙ってお姉さんについてきなさ～い」"
                         },
@@ -5693,7 +5693,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\"I'm not losing this match to you, nee-san!\""
+                                "\"I'm not losing this match to you, big sis!\""
                             ],
                             "_original": "「お姉さんとの勝負、俺は負けません！」"
                         },

@@ -2470,7 +2470,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]\"Come on, come on～ You're not helping at all, so hurry up\nand change～\""
+                                "\\SE[1]\"Come on, come on～ You can't help out like that, so\nhurry up and change～\""
                             ],
                             "_original": "\\SE[1]「ほらほら～、お手伝いにならないからすぐに着替えてね～」"
                         },
@@ -3721,7 +3721,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\"\"Ahn,\" he says～ You sound just like a girl～\""
+                                "\"'Ahn,' he says～ You sound just like a girl～\""
                             ],
                             "_original": "「あんだって～、女の子みたいな声出てる～」"
                         },

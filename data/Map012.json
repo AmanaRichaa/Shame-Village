@@ -8981,7 +8981,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Current Location: East Village Bottom Left: Bathhouse Bottom\nRight: Community Center"
+                                "Current Location: East Village\nBottom Left: Bathhouse  Bottom Right: Community Center"
                             ],
                             "_original": "現在地：村東部\n左下：銭湯　　右下：公民館"
                         },
@@ -12784,7 +12784,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "・A male guest has arrived. Let the whole village extend its\nhospitality ・This week's events: Welcome Banquet, Sumo\nTournament, Naked Pilgrimage, the Offering Rite ・Never\nforget to give daily thanks to the kami"
+                                "- A male guest has arrived. Let us all show hospitality.\n- This week's events: Welcome Banquet, Sumo Tournament,\n  Naked Pilgrimage, the Offering Rite.\n- Never forget to give daily thanks to the kami."
                             ],
                             "_original": "・男性のお客様がいらっしゃいました。村をあげておもてなししましょう\n・今週の行事：歓迎の宴、相撲大会、全裸参り、奉納の儀\n・神様への感謝を日々忘れぬこと"
                         },

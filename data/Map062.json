@@ -4172,7 +4172,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](So this is the only hair salon in the village...)"
+                                "\\SE[1](So this is the only beauty salon in the village...)"
                             ],
                             "_original": "\\SE[1](ここが村で唯一の美容院か…)"
                         },
@@ -4248,7 +4248,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](And actually, this is the first I've ever heard of a hair\nsalon doing body shaving.)"
+                                "\\SE[1](And actually, this is the first I've ever heard of a beauty\nsalon doing body shaving.)"
                             ],
                             "_original": "\\SE[1](っていうか美容院で剃毛してくれるなんて初めて聞いたよ)"
                         },
@@ -4305,7 +4305,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Enter the hair salon?"
+                                "Enter the beauty salon?"
                             ],
                             "_original": "美容院に入りますか？"
                         },
@@ -9573,7 +9573,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"He's fully hard! Getting your weenie big from being\ninsulted... you really are a maso-dog.\""
+                                "\"He's fully hard! Getting his weenie big from being\ninsulted... he really is a maso-dog.\""
                             ],
                             "_original": "「フル勃起しちゃってる！罵声を浴びせられてちんちん大きくするとか本物のマゾ犬なんだね」"
                         },
@@ -11359,7 +11359,7 @@
                                     "waitSeconds": "3",
                                     "line1": "\\FS[25]One Possible Ending",
                                     "line2": "\\FS[25]",
-                                    "line3": "\\FS[35]Dog of Masochist Shame Village: The Start of a Life as the Village Pet, Milked of Sperm",
+                                    "line3": "　　　　　　　　　　　　　　　　\\FS[35]Dog of Masochist Shame Village: The Start of a Life as the Village Pet, Milked of Sperm",
                                     "line4": "",
                                     "background": "2",
                                     "positionType": "1"

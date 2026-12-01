@@ -6743,7 +6743,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]\"Alright then... ready, start!\""
+                                "\\SE[1]\"Alright then... ready, set, go!\""
                             ],
                             "_original": "\\SE[1]「それじゃ…用意スタート！」"
                         },
@@ -8439,7 +8439,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Current Location: East Village Bottom Left: Bathhouse Bottom\nRight: Community Center"
+                                "Current Location: East Village\nBottom Left: Bathhouse  Bottom Right: Community Center"
                             ],
                             "_original": "現在地：村東部\n左下：銭湯　　右下：公民館"
                         },

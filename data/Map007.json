@@ -4691,7 +4691,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]\"Hey, \\N[1]-oniisan.\""
+                                "\\SE[1]\"Hey, Mister \\N[1].\""
                             ],
                             "_original": "\\SE[1]「ねえ\\N[1]お兄さん」"
                         },

@@ -2191,7 +2191,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]\"And that you're getting your bikini area shaved at the\nsalon. Yeah, it'd be a disaster if hair poked out of your\nloincloth.\""
+                                "\\SE[5]\"And that you're getting your bikini area shaved at the\nsalon. Yeah, it'd be a disaster if hair poked out of your\nmawashi.\""
                             ],
                             "_original": "\\SE[5]「美容院でVIOの毛を剃るんだってね。確かに、まわしからハミ出たら大変だもんね」"
                         },
@@ -2863,7 +2863,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](Honestly, it was way more than just refreshing......)"
+                                "\\SE[1](Honestly, it was anything but refreshing...)"
                             ],
                             "_original": "\\SE[1]（正直さっぱりどころじゃなかったけど……）"
                         },
@@ -8119,7 +8119,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\\SE[1]\"Since the part where you went, \"Iori... nngh... my\nembarrassing pose... look at me more...\"\""
+                                "\\SE[1]\"Since the part where you went, 'Iori... ngh... look at\nme like this... look more...'\""
                             ],
                             "_original": "\\SE[1]「『いおり…くぅ…恥ずかしい恰好…もっと見て…』ってところから」"
                         },
@@ -10998,7 +10998,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]\"Mooorning! \\N[1]-Mister, are you up?\""
+                                "\\SE[2]\"Mooorning! Mister \\N[1], are you up?\""
                             ],
                             "_original": "\\SE[2]「おはよー！　\\N[1]お兄さん、起きてる？」"
                         },
@@ -11421,7 +11421,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]\"Yay! Iori-san can go wherever she likes, but you make sure\nto come, \\N[1]-Mister.\""
+                                "\\SE[2]\"Yay! Iori-san can go wherever she likes, but you make sure\nto come, Mister \\N[1].\""
                             ],
                             "_original": "\\SE[2]「うん！　いおりさんはどこ行ってもいいけど、\\N[1]お兄さんはちゃんと来てね」"
                         },
@@ -17753,7 +17753,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]\"Morning, \\N[1]-oniisan! We're getting ready for today's sumo at\nthe Community Center, so come by!\""
+                                "\\SE[2]\"Morning, Mister \\N[1]! We're getting ready for today's sumo at\nthe Community Center, so come by!\""
                             ],
                             "_original": "\\SE[2]「おはよう\\N[1]お兄さん！今日の相撲、公民館で準備するから来てね！」"
                         },

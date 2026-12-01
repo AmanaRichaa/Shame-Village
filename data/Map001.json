@@ -5006,7 +5006,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](So this is the only hair salon in the village...)"
+                                "\\SE[1](So this is the only beauty salon in the village...)"
                             ],
                             "_original": "\\SE[1](ここが村で唯一の美容院か…)"
                         },
@@ -5082,7 +5082,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1](And actually, this is the first I've ever heard of a hair\nsalon doing body shaving.)"
+                                "\\SE[1](And actually, this is the first I've ever heard of a beauty\nsalon doing body shaving.)"
                             ],
                             "_original": "\\SE[1](っていうか美容院で剃毛してくれるなんて初めて聞いたよ)"
                         },
@@ -5139,7 +5139,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Enter the hair salon?"
+                                "Enter the beauty salon?"
                             ],
                             "_original": "美容院に入りますか？"
                         },
@@ -14855,7 +14855,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Current Location: Village Center North: Shrine Upper Left:\nHut Upper Right: Cafe / General Store Lower Left: Beauty\nSalon Lower Right: Public Restroom"
+                                "Current Location: Village Center | North: Shrine\nUpper Left: Hut | Upper Right: Cafe / General Store\nLower Left: Beauty Salon | Lower Right: Public Restroom"
                             ],
                             "_original": "現在地：村中央部　　北：神社\n左上：小屋　    　　右上：カフェ・雑貨屋\n左下：美容院　　　　右下：公衆トイレ"
                         },
@@ -17562,7 +17562,7 @@
                             "code": 401,
                             "indent": 1,
                             "parameters": [
-                                "\"And here I was showing you where to go, 'cause you said you\nneeded to pee.\""
+                                "\"And here I was teaching you how, 'cause you said you needed\nto pee.\""
                             ],
                             "_original": "「しかもおしっこするって言ったから私、教えてあげてたのに」"
                         },
@@ -19538,7 +19538,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]\"Runnin' the whole course stark naked... my, that truly is\nsomethin'.\""
+                                "\\SE[2]\"Running the whole course stark naked... my, that truly is\nsomething.\""
                             ],
                             "_original": "\\SE[2]「全裸で完走するなんて、ほんまにすごいわぁ」"
                         },
@@ -20130,7 +20130,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]\"Oh my, how lovely. I was just thinkin' I'd like to take one\ntoo.\""
+                                "\\SE[2]\"Oh my, how lovely. I was just thinking I'd like to take one\ntoo.\""
                             ],
                             "_original": "\\SE[2]「あら、ええねぇ、私も撮りたいと思っとったんよぉ」"
                         },
@@ -21539,7 +21539,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"\\N[1]-han, you looked ever so dashing while you were runnin'.\nThis here's your reward...\""
+                                "\"\\N[1]-han, you looked ever so dashing while you were running.\nThis is your reward...\""
                             ],
                             "_original": "「\\N[1]はん、ホンマに走ってる時かっこよかったわぁ、これはご褒美…」"
                         },
@@ -21756,7 +21756,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"And yet it don't seem like you want me to stop with your\nnipples or your cock, now does it?\""
+                                "\"And yet it doesn't seem as though you want me to stop\nwith your nipples or your cock, does it?\""
                             ],
                             "_original": "「でも乳首もおちんぽもやめてほしくなさそうやねぇ」"
                         },
@@ -22004,7 +22004,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"That's right. If it's all twitchin' like that, we can't\ntake the photo, can we?\""
+                                "\"That's right. If it's all twitching like that, we can't\ntake the photo, can we?\""
                             ],
                             "_original": "「そうやねぇ、ビクビクしてたら記念撮影もできへんし」"
                         },
@@ -22137,7 +22137,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"Mmfu, it just won't stop twitchin' and spasmin'.\""
+                                "\"Mmfu, it just won't stop twitching and spasming.\""
                             ],
                             "_original": "「んふ、ビクビク痙攣が止まらへんねぇ」"
                         },
@@ -22359,7 +22359,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"Catchin' the cum flyin' straight out like that...\nSayako-chan, you're a real photographer.\""
+                                "\"Catching the cum flying straight out like that...\nSayako-chan, you're a real photographer.\""
                             ],
                             "_original": "「まっすぐ精子が飛んでるところを撮るなんて…さやこちゃんは写真家やねぇ」"
                         },
@@ -22732,7 +22732,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[5]\"Fufu, I've truly been shown nothin' but lovely things\ntoday.\""
+                                "\\SE[5]\"Fufu, I've truly been shown nothing but lovely things\ntoday.\""
                             ],
                             "_original": "\\SE[5]「ふふ、ホンマに今日はええものばっかり見せてもらいましたわぁ」"
                         },
@@ -27170,7 +27170,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]\"Huh, \\N[1]-oniisan. Where are you going at this hour?\""
+                                "\\SE[7]\"Huh, Mister \\N[1]. Where are you going at this hour?\""
                             ],
                             "_original": "\\SE[7]「あれ、\\N[1]お兄さん。こんな時間にどこ行くの？」"
                         },

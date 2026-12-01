@@ -114,7 +114,7 @@
     {
         "id": 4,
         "animationId": 6,
-        "description": "[Sword]A longsword made of mithril.",
+        "description": "[Sword] A longsword made of mithril.",
         "etypeId": 1,
         "traits": [
             {
@@ -1093,7 +1093,7 @@
     {
         "id": 31,
         "animationId": 1,
-        "description": "[Glove]A fighting glove with spikes on the knuckles.",
+        "description": "[Glove] A fighting glove with spikes on the knuckles.",
         "etypeId": 1,
         "traits": [
             {
@@ -1509,7 +1509,7 @@
     {
         "id": 41,
         "animationId": 11,
-        "description": "[Bow]A combat longbow made from a dragon's whiskers.",
+        "description": "[Bow] A combat longbow made from a dragon's whiskers.",
         "etypeId": 1,
         "traits": [
             {
@@ -1616,7 +1616,7 @@
     {
         "id": 44,
         "animationId": 6,
-        "description": "[Dagger]A short blade used in close combat.",
+        "description": "[Dagger] A short blade used in close combat.",
         "etypeId": 1,
         "traits": [
             {

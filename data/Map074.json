@@ -6267,7 +6267,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "Current Location: West Village Top Left: School Top Right:\nVillage Office Bottom Right: Storehouse"
+                                "Current Location: West Village\nTop Left: School    Top Right: Village Office\n                    Bottom Right: Storehouse"
                             ],
                             "_original": "現在地：村西部\n左上：学校　　右上：役場\n　　　　　　　右下：倉庫"
                         },

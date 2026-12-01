@@ -4373,7 +4373,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[3]\"That loincloth looks good on you～, I can see your whole\nbutt～\""
+                                "\\SE[3]\"That mawashi looks good on you～, I can see your whole\nbutt～\""
                             ],
                             "_original": "\\SE[3]「回し姿、似合ってるね～、お尻も全部丸見えだよ～」"
                         },
@@ -4411,7 +4411,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[22]\"Wearing a sumo loincloth is kinda embarrassing, but since\neveryone's here watching...\""
+                                "\\SE[22]\"Wearing a mawashi is kinda embarrassing, but since\neveryone's here watching...\""
                             ],
                             "_original": "\\SE[22]「ちょっとまわし姿は恥ずかしいけど、でもせっかく皆が見てくれてるしな…」"
                         },
@@ -4742,7 +4742,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[7]\"You've got your loincloth on properly, too. Showing\nyourself in front of everyone practically naked takes guts.\""
+                                "\\SE[7]\"You've got your mawashi on properly, too. Showing\nyourself in front of everyone practically naked takes guts.\""
                             ],
                             "_original": "\\SE[7]「しっかり回しもつけてるな、ほぼ裸同然で皆の前に姿を現すとはいい度胸だ」"
                         },
@@ -4761,7 +4761,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[24]\"W-When you put it like that, it's kind of embarrassing...\nB-But Nagi-san, you're not wearing a loincloth...\""
+                                "\\SE[24]\"W-When you put it like that, it's kind of embarrassing...\nB-But Nagi-san, you're not wearing a mawashi...\""
                             ],
                             "_original": "\\SE[24]「そ、そう言われるとなんだか照れるような…で、でもなぎさんは回しは…」"
                         },
@@ -4781,7 +4781,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[11]\"Huh? Gahahaha! As if a woman would bare her tits and wear a\nloincloth!\""
+                                "\\SE[11]\"Huh? Gahahaha! As if a woman would bare her tits and wear a\nmawashi!\""
                             ],
                             "_original": "\\SE[11]「はぁ？がっはっは！女が乳をさらして回し姿になるわけないだろ！」"
                         },
@@ -5577,7 +5577,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"W-Whoa! She grabbed my loincloth just like that!\""
+                                "\"W-Whoa! She grabbed my mawashi just like that!\""
                             ],
                             "_original": "「う、うわっ！回しを簡単に掴まれてるっ！」"
                         },
@@ -5688,7 +5688,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"Y-Yes... You're right, I wonder what happened... Nagi-san's\ngrinning and gripping his loincloth...\""
+                                "\"Y-Yes... You're right, I wonder what happened... Nagi-san's\ngrinning and gripping his mawashi...\""
                             ],
                             "_original": "「は、はい…確かに、何かあったのかな…なぎさん、ニヤニヤして回しを掴んで…」"
                         },
@@ -5876,7 +5876,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"Kyaaaah!? \\N[1]'s loincloth...!\""
+                                "\"Kyaaaah!? \\N[1]'s mawashi...!\""
                             ],
                             "_original": "「きゃぁぁぁ！？\\N[1]の回しが…！」"
                         },
@@ -5931,7 +5931,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"Ahh! N-Nagi-san! Please wait! My loincloth!\""
+                                "\"Ahh! N-Nagi-san! Please wait! My mawashi!\""
                             ],
                             "_original": "「あぅっ！な、なぎさんっ！待ってください！回しがっ！」"
                         },
@@ -6268,7 +6268,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"Hahaha, haha. Even a girl would push harder than this,\nhaha.\""
+                                "\"Hahaha! Even a girl would push harder than this,\nhaha.\""
                             ],
                             "_original": "「ははは笑まだ女の子の方が少しは押してくるんだがな笑」"
                         },
@@ -6640,7 +6640,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"You're the first one ever to hump his hips in front of\neveryone on the Holy sumo ring, haha.\""
+                                "\"You're the first one ever to hump his hips in front of\neveryone on the holy sumo ring, haha.\""
                             ],
                             "_original": "「皆の前で、神聖な土俵の上で腰をヘコつかせるのはお前が初めてだぞ笑」"
                         },
@@ -6899,7 +6899,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\"Spurting your mess everywhere in front of everyone in such\na Holy place. Must be nice, haha.\""
+                                "\"Spurting your mess everywhere in front of everyone in such\na holy place. Must be nice, haha.\""
                             ],
                             "_original": "「こんな神聖な場所でどびゅどびゅ皆の前でお漏らしとは、いいご身分だ笑」"
                         },
@@ -10332,7 +10332,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]\"Wow, Mister \\N[1], you look sooo good in that sumo belt!\""
+                                "\\SE[2]\"Wow, Mister \\N[1], you look sooo good in that mawashi!\""
                             ],
                             "_original": "\\SE[2]「わ、\\N[1]お兄さんのまわし姿、すっごく似合ってるよ！」"
                         },
@@ -10834,7 +10834,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]\"You'd better make sure your loincloth isn't loose～\""
+                                "\\SE[1]\"You'd better make sure your mawashi isn't loose～\""
                             ],
                             "_original": "\\SE[1]「まわし、ゆるくないかだけ確認しときなよ～？」"
                         },
@@ -11316,7 +11316,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[1]\"...And don't let that loincloth come off halfway through,\ngot it? I couldn't stand to watch.\""
+                                "\\SE[1]\"...And don't let that mawashi come off halfway through,\ngot it? I couldn't stand to watch.\""
                             ],
                             "_original": "\\SE[1]「…途中でまわしが取れたりするなよ？見てられんからな」"
                         },
@@ -11771,7 +11771,7 @@
                             "code": 401,
                             "indent": 0,
                             "parameters": [
-                                "\\SE[2]\"Oh, you actually came without running away! Just like I\nsaid, I saved you a front-row spot! Haha\""
+                                "\\SE[2]\"Oh, you actually came without running away! Just like I\nsaid, I grabbed a front-row spot! Haha.\""
                             ],
                             "_original": "\\SE[2]「おっ、ほんとに逃げずに来たね！言った通り最前列取っといたから！笑」"
                         },

@@ -373,7 +373,7 @@
                 "code": 655,
                 "indent": 0,
                 "parameters": [
-                    "$gameVariables.setValue(4, day + \"Day\" + timeText);"
+                    "$gameVariables.setValue(4, \"Day \" + day + \" \" + timeText);"
                 ],
                 "_original": "$gameVariables.setValue(4, day + \"日目　\" + timeText);"
             },
@@ -1443,7 +1443,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "Are you sure you want to choose \"Stand against the village's\ncustoms\"?"
+                    "Are you sure you want to choose \"Stand up to the village's\ncustoms\"?"
                 ],
                 "_original": "「村の因習に立ち向かう」で本当に良いですか？"
             },
@@ -1452,7 +1452,7 @@
                 "indent": 1,
                 "parameters": [
                     [
-                        "Confront it",
+                        "Stand up to them",
                         "Reconsider"
                     ],
                     -1,
@@ -3729,7 +3729,7 @@
                 "code": 401,
                 "indent": 7,
                 "parameters": [
-                    "\\SE[1](They told me to come to the hair salon today... I'm not\nlooking forward to it, but I have to go.)"
+                    "\\SE[1](They told me to come to the beauty salon today... I'm not\nlooking forward to it, but I have to go.)"
                 ],
                 "_original": "\\SE[1]（今日は美容院に来いって言われてたんだよな……気は重いけど、行かないと）"
             },
@@ -5461,7 +5461,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\\SE[2]\"Ah, so you're the \\N[1]-han everyone's talkin' about. A\npleasure.\""
+                    "\\SE[2]\"Ah, so you're the \\N[1]-han everyone's talking about. A\npleasure.\""
                 ],
                 "_original": "\\SE[2]「あぁ、あんさんが噂の\\N[1]はん、よろしゅう」"
             },
@@ -5501,7 +5501,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\\SE[2]\"I do hope we'll be gettin' along.\""
+                    "\\SE[2]\"I do hope we'll be getting along.\""
                 ],
                 "_original": "\\SE[2]「以後お見知りおきを」"
             },
@@ -5842,7 +5842,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\\SE[2]\"Oh, I know. If you've taken an interest in the falls, how\nabout tryin' some waterfall training?\""
+                    "\\SE[2]\"Oh, I know. If you've taken an interest in the falls, how\nabout trying some waterfall training?\""
                 ],
                 "_original": "\\SE[2]「そうや、滝に興味がありはるんなら滝行はいかがどすか？」"
             },
@@ -6367,7 +6367,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"Fufu, it's my first time seein' a man do waterfall\ntraining. How fun.\""
+                    "\"Fufu, it's my first time seeing a man do waterfall\ntraining. How fun.\""
                 ],
                 "_original": "「ふふ、滝行してる男の人、初めて見るさかい、楽しいなぁ」"
             },
@@ -6585,7 +6585,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"Puttin' on a show like that while cleansin' your\nimpurity... What a lewd one you are.\""
+                    "\"Putting on a show like that while cleansing your\nimpurity... What a lewd one you are.\""
                 ],
                 "_original": "「不浄を流すんにそんなアピールして、ホンマにスケベなお人やなぁ」"
             },
@@ -6769,7 +6769,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"Oh dear, oh dear, your loincloth's bein' carried away.\""
+                    "\"Oh dear, oh dear, your loincloth's being carried away.\""
                 ],
                 "_original": "「あーあー、褌が持っていかれてはる」"
             },
@@ -6898,7 +6898,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"Fufu, look, the spray from the falls is makin' his cock...\""
+                    "\"Fufu, look, the spray from the falls is making his cock...\""
                 ],
                 "_original": "「ふふ、見て、滝の水しぶきでおちんぽが…」"
             },
@@ -6954,7 +6954,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"\\N[1]-han, whatever are you showin' off for? Hehe.\""
+                    "\"\\N[1]-han, whatever are you showing off for? Hehe.\""
                 ],
                 "_original": "「\\N[1]はん、何を見せつけてはるんやろ笑」"
             },
@@ -7123,7 +7123,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"My, my, whatever could he be thinkin' about durin'\nwaterfall training?\""
+                    "\"My, my, whatever could he be thinking about during\nwaterfall training?\""
                 ],
                 "_original": "「あらあら、滝行中に何考えてはるんやろか」"
             },
@@ -7195,7 +7195,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"He was all covered up in foreskin, but now he's peekin' out\nlittle by little.\""
+                    "\"It was all covered up in foreskin, but now it's peeking out\nlittle by little.\""
                 ],
                 "_original": "「皮かぶりだったのに、少しずつ剥けてはるねぇ」"
             },
@@ -7250,7 +7250,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"At this rate, the impurity won't be comin' off easily.\""
+                    "\"At this rate, the impurity won't be coming off easily.\""
                 ],
                 "_original": "「これじゃなかなか不浄はとれへんやろうね」"
             },
@@ -7382,7 +7382,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"Could it be... he's gettin' excited from bein' watched?\""
+                    "\"Could it be... he's getting excited from being watched?\""
                 ],
                 "_original": "「もしかして…見られて興奮してるんとちゃうやろか」"
             },
@@ -7457,7 +7457,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"Still... it's swingin' about in the water, boing boing.\nRather a funny sight, isn't it?\""
+                    "\"Still... it's swinging about in the water, boing boing.\nRather a funny sight, isn't it?\""
                 ],
                 "_original": "「でも…ぶるんぶるんって水で揺れてなんだか面白い状態になってはるねぇ」"
             },
@@ -7947,7 +7947,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\\SE[2]\"Waterfall training does get the blood flowin' all through\nthe body, you see.\""
+                    "\\SE[2]\"Waterfall training does get the blood flowing all through\nthe body, you see.\""
                 ],
                 "_original": "\\SE[2]「滝行は全身の血流をよくしてくれますさかい」"
             },
@@ -10882,7 +10882,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\"And here I was showing you where to go, 'cause you said you\nneeded to pee.\""
+                    "\"And here I was teaching you how, 'cause you said you needed\nto pee.\""
                 ],
                 "_original": "「しかもおしっこするって言ったから私、教えてあげてたのに」"
             },
@@ -19076,7 +19076,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[1](She has to know Iori's here, but she still said \"your\"\nwelcome party...)"
+                    "\\SE[1](She has to know Iori's here, but she still said a welcome\nparty \"for you\"...)"
                 ],
                 "_original": "\\SE[1](いおりがいるってわかってるはずなのにあなたの…なんて)"
             },
@@ -21177,7 +21177,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Then... try beggin' me, \"Please let me cum\"～\""
+                    "\"Then... try beggin' me, 'Please let me cum'～\""
                 ],
                 "_original": "「それなら…『イかせて下さい』ってお願いしてみるんだな～」"
             },
@@ -21644,7 +21644,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[2]\"Huh... Didn't you not know how to get home?\""
+                    "\\SE[2]\"Huh... I thought you didn't know how to get home?\""
                 ],
                 "_original": "\\SE[2]「え…帰り方がわからないんじゃないですか？」"
             },
@@ -28229,7 +28229,7 @@
                 "code": 401,
                 "indent": 1,
                 "parameters": [
-                    "\\SE[12]\"Even me can't tell what'd happen if people found out!\""
+                    "\\SE[12]\"Even I can't tell what'd happen if people found out!\""
                 ],
                 "_original": "\\SE[12]「バレたらどうなるかあ～しも分かんないから！」"
             },
@@ -28841,7 +28841,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[1]\"I just huuuate people who lie.\""
+                    "\\SE[1]\"I just haaaate people who lie.\""
                 ],
                 "_original": "\\SE[1]「私、嘘つく人はだーいきらいなの」"
             },
@@ -28900,7 +28900,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[1]\"When a Mister does bad things, you know?\""
+                    "\\SE[1]\"When Mister does bad things, you know?\""
                 ],
                 "_original": "\\SE[1]「悪い事するお兄さんにはね？」"
             },
@@ -28979,7 +28979,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[2]\"From now on, I'm gonna teach you lots and lots, okay?\""
+                    "\\SE[2]\"Now I'm gonna teach you lots and lots, okay?\""
                 ],
                 "_original": "\\SE[2]「これからお兄さんに、いっぱい教えてあげるね？」"
             },
@@ -37676,7 +37676,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[1](So this is the only hair salon in the village...)"
+                    "\\SE[1](So this is the only beauty salon in the village...)"
                 ],
                 "_original": "\\SE[1](ここが村で唯一の美容院か…)"
             },
@@ -37752,7 +37752,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[1](Actually, I've never even heard of a hair salon doing that\nkind of shave.)"
+                    "\\SE[1](Actually, I've never even heard of a beauty salon doing\nthat kind of shave.)"
                 ],
                 "_original": "\\SE[1](っていうか美容院で剃毛してくれるなんて初めて聞いたよ)"
             },
@@ -37790,7 +37790,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "Enter the hair salon?"
+                    "Enter the beauty salon?"
                 ],
                 "_original": "美容院に入りますか？"
             },
@@ -46175,7 +46175,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Nope, not again～\""
+                    "\"Aaand, nope again～\""
                 ],
                 "_original": "「はい、まただめ～」"
             },
@@ -46384,7 +46384,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Kuuh... nooo... my hips are melting...!"
+                    "\"Kuuh... nooo... my hips are melting...!\""
                 ],
                 "_original": "「くぅ…だめぇ…腰溶けちゃうぅ…！"
             },
@@ -46781,7 +46781,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Nfufu, my hand and your face are all sticky. Musta felt\nreeeal good, huh～?\""
+                    "\"Nfufu, my hands and face are all sticky. Musta felt\nreeeal good, huh～?\""
                 ],
                 "_original": "「んふふ、手も顔もべたべた、よっぽど気持ちよかったんだな～？」"
             },
@@ -46827,7 +46827,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[4]\"Feelin' refreshed～? You're givin' off a reeeal strong\ngrassy stink～\""
+                    "\\SE[4]\"Feelin' refreshed～? You're givin' off a reeeal strong\nmusky stink～\""
                 ],
                 "_original": "\\SE[4]「さっぱりしたか～？青臭い匂いむんむんさせてるな～」"
             },
@@ -48325,7 +48325,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"So cute... I've been wantin' to wash you nice and clean\nthis whole time, \\N[1]-han...\""
+                    "\"So cute... I've been wanting to wash you nice and clean\nthis whole time, \\N[1]-han...\""
                 ],
                 "_original": "「可愛い…ずっと\\N[1]はんの事、綺麗にしてあげたい思てましたんえ…」"
             },
@@ -48419,7 +48419,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Your nipples are standin' up so stiff too... what a truly\nadorable boy...\""
+                    "\"Your nipples are standing up so stiff too... what a truly\nadorable boy...\""
                 ],
                 "_original": "「乳首もビンビンに勃起してぇ…ホンマに可愛い子…」"
             },
@@ -48455,7 +48455,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Your glans is already swollen tight, you know...? And your\nballs... so plump, they look downright tasty...\""
+                    "\"The tip is already swollen tight, you know...? And your\nballs... so plump, they look ever so tasty...\""
                 ],
                 "_original": "「もう亀頭がパンパンになってますえ…？金玉も…ぼってりしてておいしそ…」"
             },
@@ -48549,7 +48549,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"I reckon it'd feel ever so good to spurt your cock juice\nout right now...\""
+                    "\"I imagine it'd feel ever so good to spurt your cock\njuice out right now...\""
                 ],
                 "_original": "「今ちんぽ汁びゅーびゅーしたら気持ちええやろなぁ…」"
             },
@@ -48738,7 +48738,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"'I wanna cum already... I wanna spurt and spurt...' That's\nwhat your cock's sayin', ain't it...\""
+                    "\"'I wanna cum already... I wanna spurt and spurt...' That's\nwhat your cock is saying, isn't it...\""
                 ],
                 "_original": "「もうイきたいよぉ…どびゅどびゅしたいよぉ…ちんぽが言うとりますなぁ…」"
             },
@@ -48852,7 +48852,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Holdin' it in feels better, don't it...? There now,\nstroke-stroke again...\""
+                    "\"Holding it in feels better, doesn't it...? There now,\nstroke-stroke again...\""
                 ],
                 "_original": "「我慢した方が気持ちええやろぉ…？ほら、またしーこしーこ…」"
             },
@@ -49180,7 +49180,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Oh my, oh my, how amazin'... you're cummin' like your balls\nare gettin' emptied right out, you know...?\""
+                    "\"Oh my, oh my, how amazing... you're cumming like your balls\nare getting emptied right out, you know...?\""
                 ],
                 "_original": "「あーあー、すっごい…金玉空っぽになるみたいな射精してはりますよぉ…？」"
             },
@@ -49947,7 +49947,7 @@
                 "indent": 0,
                 "parameters": [
                     [
-                        "Search the shed",
+                        "Search the hut",
                         "Don't search the shed"
                     ],
                     -1,
@@ -52141,7 +52141,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Haha! You actually apologized, haha.\""
+                    "\"Haha! You actually said it, haha.\""
                 ],
                 "_original": "「はは笑ホントに謝ってるし笑」"
             },
@@ -57873,7 +57873,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"How about 'Thank you for giving me raccoon-dog balls'?\""
+                    "\"How about 'Thank you for giving me tanuki balls'?\""
                 ],
                 "_original": "「狸の金玉にして頂いてありがとうございますは？」"
             },
@@ -57908,7 +57908,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Aguh... thank you... for giving me... raccoon-dog balls...\""
+                    "\"Aguh... thank you... for giving me... tanuki balls...\""
                 ],
                 "_original": "「あぐぅ…狸の…金玉にして頂いて…ありがとう…ございますぅ…」"
             },
@@ -62663,7 +62663,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"C'mon, stand up straight! If you don't take your\npunishment, we're calling the cops～?\""
+                    "\"C'mon, stand up straight! If you don't take your\npunishment, we're reporting you～?\""
                 ],
                 "_original": "「ほら、ちゃんと立って！罰ゲーム受けないと通報だよ～？」"
             },
@@ -63325,7 +63325,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Pervert♡ If you don't hold back your spurts, we're calling\nthe cops～?\""
+                    "\"Pervert♡ If you don't hold back your spurts, we're reporting\nyou～?\""
                 ],
                 "_original": "「変態さん♡びゅっびゅ我慢しないと通報だよ～？」"
             },
@@ -63344,7 +63344,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Kuh... not the cops... but... the cum's rising up from my\nballs...\""
+                    "\"Kuh... don't report me... but... the cum's rising up\nfrom my balls...\""
                 ],
                 "_original": "「くぅ…通報はいやぁ…でも…金玉から精子が昇ってきてるぅ…」"
             },
@@ -64913,7 +64913,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[2]\"Huh, my ass...?\""
+                    "\\SE[2]\"Huh, your ass...?\""
                 ],
                 "_original": "\\SE[2]「え、尻って…」"
             },
@@ -69097,7 +69097,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"B-but earlier you said I had a hot dick...\""
+                    "\"B-but earlier you said I had a hunk of a dick...\""
                 ],
                 "_original": "「さ、さっきはイケチンって言ってくれてたのに…」"
             },
@@ -69899,7 +69899,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[3]\"Nobody's ever come during the sacred rite and then came\nagain while making the commemorative mold lol\""
+                    "\\SE[3]\"Nobody's ever cummed during the Sacred Games and then\ncummed again while making the commemorative mold lol\""
                 ],
                 "_original": "\\SE[3]「神技中に射精して、記念の型どりの時まで射精する人なんてこれまでいなかったんでｗ」"
             },
@@ -70311,7 +70311,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[2]\"Runnin' the whole course stark naked... my, that truly is\nsomethin'.\""
+                    "\\SE[2]\"Running the whole course stark naked... my, that truly is\nsomething.\""
                 ],
                 "_original": "\\SE[2]「全裸で完走するなんて、ほんまにすごいわぁ」"
             },
@@ -70488,7 +70488,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[2]\"Oh my, how lovely. I was just thinkin' I'd like to take one\ntoo.\""
+                    "\\SE[2]\"Oh my, how lovely. I was just thinking I'd like to take one\ntoo.\""
                 ],
                 "_original": "\\SE[2]「あら、ええねぇ、私も撮りたいと思っとったんよぉ」"
             },
@@ -71351,7 +71351,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"\\N[1]-han, you looked ever so dashing while you were runnin'.\nThis here's your reward...\""
+                    "\"\\N[1]-han, you looked ever so dashing while you were running.\nThis is your reward...\""
                 ],
                 "_original": "「\\N[1]はん、ホンマに走ってる時かっこよかったわぁ、これはご褒美…」"
             },
@@ -71556,7 +71556,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"And yet it don't seem like you want me to stop with your\nnipples or your cock, now does it?\""
+                    "\"And yet it doesn't seem as though you want me to stop\nwith your nipples or your cock, does it?\""
                 ],
                 "_original": "「でも乳首もおちんぽもやめてほしくなさそうやねぇ」"
             },
@@ -71792,7 +71792,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"That's right. If it's all twitchin' like that, we can't\ntake the photo, can we?\""
+                    "\"That's right. If it's all twitching like that, we can't\ntake the photo, can we?\""
                 ],
                 "_original": "「そうやねぇ、ビクビクしてたら記念撮影もできへんし」"
             },
@@ -71913,7 +71913,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Mmfu, it just won't stop twitchin' and spasmin'.\""
+                    "\"Mmfu, it just won't stop twitching and spasming.\""
                 ],
                 "_original": "「んふ、ビクビク痙攣が止まらへんねぇ」"
             },
@@ -72139,7 +72139,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Catchin' the cum flyin' straight out like that...\nSayako-chan, you're a real photographer.\""
+                    "\"Catching the cum flying straight out like that...\nSayako-chan, you're a real photographer.\""
                 ],
                 "_original": "「まっすぐ精子が飛んでるところを撮るなんて…さやこちゃんは写真家やねぇ」"
             },
@@ -72336,7 +72336,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[5]\"Fufu, I've truly been shown nothin' but lovely things\ntoday.\""
+                    "\\SE[5]\"Fufu, I've truly been shown nothing but lovely things\ntoday.\""
                 ],
                 "_original": "\\SE[5]「ふふ、ホンマに今日はええものばっかり見せてもらいましたわぁ」"
             },
@@ -73449,7 +73449,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"The pressure from her knees is tighter than a hand... it\nfeels so good...!\""
+                    "\"The pressure from your knees is tighter than a hand...\nit feels so good...!\""
                 ],
                 "_original": "「膝の圧迫感が手よりも強くて…気持ちいい…っ」"
             },
@@ -73838,7 +73838,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Kuah...! She's squeezing me so tight it's practically\nmaking a creaking sound...\""
+                    "\"Kuah...! You're squeezing me so tight it's practically\nmaking a creaking sound...\""
                 ],
                 "_original": "「くぁっ…みちみちって音がするくらい強く締めあげられてる…」"
             },
@@ -74660,7 +74660,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Ah! So fast... And my nipples... she's pulling them so hard\nthey might come off...\""
+                    "\"Ah! So fast... And my nipples... you're pulling them so hard\nthey might come off...\""
                 ],
                 "_original": "「あっ！早い…それに…乳首…撮れちゃうくらい強く引っ張られて…」"
             },
@@ -75000,7 +75000,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Hah! Ngh... I just came... and she's still stroking me...\nKuuh...\""
+                    "\"Hah! Ngh... I just came... and you're still stroking me...\nKuuh...\""
                 ],
                 "_original": "「はぁっ！くぅ…イったばっかりなのに…ずっとシコシコされて…くぅ…」"
             },
@@ -77378,7 +77378,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Hgh! Nkuh! She's making a ring with her fingers... and\nworking the tip...\""
+                    "\"Hgh! Nkuh! You're making a ring with your fingers... and\nworking the tip...\""
                 ],
                 "_original": "「ひぎっ！んくぅっ！手でわっか作って…カリの部分刺激してるぅ…」"
             },
@@ -80260,7 +80260,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"I'll squeeze your cock with my pussy so tight you won't\neven dream of leaving me... okay?\""
+                    "\"I'll squeeze you with my pussy so tight you won't\neven dream of leaving me... okay?\""
                 ],
                 "_original": "「私から離れるなんて考えが出ないくらい…おまんこ締め付けてあげるね…？」"
             },
@@ -80733,7 +80733,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[2]\"Kusu... your belly's all sloshing full now, isn't it?\""
+                    "\\SE[2]\"Kusu... my belly's all sloshing full now, you know?\""
                 ],
                 "_original": "\\SE[2]「くす…もうおなかたぷたぷになっちゃったよぉ？」"
             },
@@ -85312,7 +85312,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Aah! N-Nagi-san! Please wait! My loincloth!\""
+                    "\"Aah! N-Nagi-san! Please wait! My mawashi!\""
                 ],
                 "_original": "「あぅっ！ま、まことさんっ！待ってください！回しがっ！」"
             },
@@ -86212,7 +86212,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"\\N[1], he looks like it feels sooo good, and... so much is\ncoming out...\""
+                    "\"\\N[1], you look like it feels sooo good, and... so much is\ncoming out...\""
                 ],
                 "_original": "「\\N[1]、すっごい気持ちよさそう、それに…すごい量が出てるよぉ…」"
             },
@@ -88296,7 +88296,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\"Wh... what...! No way... is he... is he gonna come out!?\""
+                    "\"Wh... what...! No way... is he... g-gonna come!?\""
                 ],
                 "_original": "「え…え…！嘘…もしかして…で、出ちゃうの！？」"
             },
@@ -88710,7 +88710,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[1]\"Since the part where you went, 'Iori... ngh... look at my\nshameful state... look more...'\""
+                    "\\SE[1]\"Since the part where you went, 'Iori... ngh... see me like\nthis... look more...'\""
                 ],
                 "_original": "\\SE[1]「『いおり…くぅ…恥ずかしい恰好…もっと見て…』ってところから」"
             },
@@ -100418,7 +100418,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[1]\"\\N[1]-san, I hear you're visiting the hair salon today.\""
+                    "\\SE[1]\"\\N[1]-san, I hear you're visiting the beauty salon today.\""
                 ],
                 "_original": "\\SE[1]「\\N[1]さん、今日は美容院にいらっしゃるとか」"
             },
@@ -101075,7 +101075,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[4]\"Don't make that face～? Nee-san's not scary～\""
+                    "\\SE[4]\"Don't make that face～ Big sis isn't scary～\""
                 ],
                 "_original": "\\SE[4]「そんな顔しないでよ～？お姉さんは怖くないぞ～」"
             },
@@ -101192,7 +101192,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[1]\"Oh, and by the way, when Nee-san gets drunk, she kinda\nwanders around at night～\""
+                    "\\SE[1]\"Oh, and by the way, when big sis gets drunk, I kinda wander\naround at night～\""
                 ],
                 "_original": "\\SE[1]「あ、ちなみにお姉さん、酔っぱらうと夜フラフラしちゃうんだよね～」"
             },
@@ -105295,7 +105295,7 @@
                 "code": 401,
                 "indent": 0,
                 "parameters": [
-                    "\\SE[2]\"Wow, \\N[1]-Mister, you look sooo good in that mawashi!\""
+                    "\\SE[2]\"Wow, Mister \\N[1], you look sooo good in that mawashi!\""
                 ],
                 "_original": "\\SE[2]「わ、\\N[1]お兄さんのまわし姿、すっごく似合ってるよ！」"
             },
